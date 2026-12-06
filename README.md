@@ -1,6 +1,6 @@
 # AI Research & Development Links
 
-A curated, dated index of 1194 links for AI research and development (486 repositories, 326 papers, 195 web pages, 81 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1195 links for AI research and development (487 repositories, 326 papers, 195 web pages, 81 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
 
 **Search it in the browser:** [https://mat-yz-e.github.io/-/](https://mat-yz-e.github.io/-/)
 
@@ -12,7 +12,7 @@ A curated, dated index of 1194 links for AI research and development (486 reposi
 
 ## Models
 
-[3D](topics/3d.md) (34) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (40) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (28) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
+[3D](topics/3d.md) (34) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (40) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (29) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
 
 ## Training & Inference
 
@@ -46,6 +46,7 @@ A curated, dated index of 1194 links for AI research and development (486 reposi
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
 - [AI tackles 50-year-old challenge in soil science – a new approach to discovering complex Earth processes](https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/ai-tackles-50-year-old-challenge-in-soil-science--a-new-approach-to-discovering-complex-earth-processes/): web · added 2026-12-06
+- [ncm: NCM: Next Concept Modeling](https://github.com/HazyResearch/ncm): repo · added 2026-12-06 · ★2134 · NCM: Next Concept Modeling
 - [LiteRT: Google's on-device runtime for high-performance ML & GenAI on edge platforms](https://github.com/google-ai-edge/LiteRT): repo · added 2026-12-06 · ★3650 · LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
 - [Goedel-Prover-V3](https://princeton-pli.github.io/Goedel-Prover-V3/): web · added 2026-12-05
 - [Scalable AI](https://scalable-ai.eecs.berkeley.edu/F2026/): course · added 2026-12-02
@@ -58,7 +59,6 @@ A curated, dated index of 1194 links for AI research and development (486 reposi
 - [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26 · ★516 · :sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research.
 - [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24 · ★2723 · eBPF-based security platform
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
-- [Neural operators for scientific machine learning](https://zenteiq-research.github.io/scirex/): web · added 2026-11-23
 
 ## Adding a link
 

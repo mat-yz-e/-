@@ -19546,6 +19546,24 @@
    "why": null,
    "summary": null,
    "status": "ok"
+  },
+  {
+   "id": "gh:hazyresearch/ncm",
+   "title": "ncm: NCM: Next Concept Modeling",
+   "url": "https://github.com/HazyResearch/ncm",
+   "type": "repo",
+   "section": "Models",
+   "topics": [
+    "Transformer Architectures"
+   ],
+   "added": "2026-12-06",
+   "why": null,
+   "summary": "NCM: Next Concept Modeling",
+   "status": "ok",
+   "repo": "HazyResearch/ncm",
+   "stars": 2134,
+   "archived": false,
+   "last_push": "2026-12-06"
   }
  ]
 }

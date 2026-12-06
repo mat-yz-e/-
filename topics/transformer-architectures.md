@@ -1,7 +1,8 @@
 # Transformer Architectures
 
-> Models · 28 links, newest first · last added 2026-11-26 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Models · 29 links, newest first · last added 2026-12-06 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
+- [ncm: NCM: Next Concept Modeling](https://github.com/HazyResearch/ncm): repo · added 2026-12-06 · ★2134 · NCM: Next Concept Modeling
 - [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26 · ★516 · :sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research.
 - [Sparser, Faster, Lighter Transformer Language Models](https://github.com/SakanaAI/sparser-faster-llms): repo · added 2026-06-16 · ★263 · Cuda kernels for leveraging LLM sparsity to improve throughput and decrease the memory requirements during inference and training.
 - [LT2: Linear-Time Looped Transformers](https://charlesdddd.github.io/lt2/): web · added 2026-05-28
