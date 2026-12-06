@@ -137,7 +137,7 @@ def main():
     rd += ["## Recently added", ""] + [line(e) for e in live[:15]] + ["",
            "## Adding a link", "",
            f"- **On GitHub (any browser or phone):** [New issue → Add a link]({REPO_URL}/issues/new?template=add-link.yml). "
-           "Paste one or more URLs, pick a topic, submit. A bot adds them, publishes the site and closes the issue.",
+           "Paste one or more URLs, pick a topic, submit. A bot adds them, publishes the site and closes the issue; you can retitle the issue freely.",
            "- **From a clone:** `python scripts/add.py <url> --topic \"<Topic>\" [--why \"your note\"]`. "
            "It fills in the rest, checks the index and rebuilds the pages; then commit and push.",
            "- **With an agent:** ask it to add the link; [AGENTS.md](AGENTS.md) tells it how.", ""]

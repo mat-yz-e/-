@@ -5,7 +5,7 @@
     python scripts/add.py https://github.com/owner/repo --topic Biology --why "Good baseline for X"
     python scripts/add.py URL1 URL2 URL3 --topic "World Models"     # several links, same topic
     python scripts/add.py --list-topics
-    python scripts/add.py --from-issue      # used by the add-link workflow: reads $ISSUE_BODY
+    python scripts/add.py --from-issue issue.json   # used by the add-link workflow (GitHub issue JSON)
 
 Everything else is filled in for you: id, type, section, today's date, and the title and
 summary from arXiv, GitHub or the page itself (pass --title to override, --no-fetch to stay
@@ -81,7 +81,7 @@ def fetch_meta(url):
     return meta
 
 
-def add_one(data, url, topic, title=None, why=None, fetch=True, today=None):
+def add_one(data, url, topic, title=None, why=None, fetch=True, today=None, fallback_title=None):
     """Returns a one-line markdown report."""
     url = url.strip().strip("<>")
     if url.startswith("http://"):
@@ -111,6 +111,8 @@ def add_one(data, url, topic, title=None, why=None, fetch=True, today=None):
     final_title = clean(title) if title else meta.pop("title", None)
     meta.pop("title", None)
     flags = []
+    if not final_title and fallback_title:
+        final_title = clean(fallback_title)
     if not final_title:
         final_title, flags = (f"arXiv:{arx.group(1)}" if arx else derive_title(url)), ["title_derived"]
     sections = topic_sections(data)
@@ -161,7 +163,8 @@ def main():
     ap.add_argument("--title", help="only when adding a single link")
     ap.add_argument("--why", help="your own one-line note on why the link matters")
     ap.add_argument("--no-fetch", action="store_true", help="do not look up titles online")
-    ap.add_argument("--from-issue", action="store_true", help="read the issue form from $ISSUE_BODY")
+    ap.add_argument("--from-issue", nargs="?", const="-", metavar="ISSUE_JSON",
+                    help="read an 'Add a link' issue: a GitHub issue JSON file, or $ISSUE_BODY/$ISSUE_TITLE")
     ap.add_argument("--list-topics", action="store_true")
     ap.add_argument("--no-build", action="store_true", help="skip validate.py and build.py")
     a = ap.parse_args()
@@ -170,10 +173,18 @@ def main():
         for s, ts in data["sections"].items():
             print(f"{s}: " + ", ".join(ts))
         return 0
+    issue_title = None
     if a.from_issue:
-        form = parse_issue(os.environ.get("ISSUE_BODY", ""))
+        if a.from_issue != "-":
+            issue = json.load(open(a.from_issue, encoding="utf-8"))
+            body, issue_title = issue.get("body") or "", issue.get("title") or ""
+        else:
+            body, issue_title = os.environ.get("ISSUE_BODY", ""), os.environ.get("ISSUE_TITLE", "")
+        form = parse_issue(body)
         a.urls, a.topic = form["urls"], form["topic"]
         a.title, a.why = form["title"] or None, form["why"] or None
+        if len(a.urls) != 1 or issue_title.strip().lower().startswith("add link"):
+            issue_title = None  # the issue title names the link only when there is one link
     if not a.urls:
         raise SystemExit("No URL given.")
     if not a.topic:
@@ -182,7 +193,7 @@ def main():
     if a.title and len(a.urls) > 1:
         raise SystemExit("--title works with a single link only.")
     before = open(LINKS, encoding="utf-8").read()
-    report = [add_one(data, u, topic, a.title, a.why, fetch=not a.no_fetch) for u in a.urls]
+    report = [add_one(data, u, topic, a.title, a.why, fetch=not a.no_fetch, fallback_title=issue_title) for u in a.urls]
     data["updated"] = datetime.date.today().isoformat()
     save(data)
     if not a.no_build:

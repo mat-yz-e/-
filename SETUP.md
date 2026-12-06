@@ -14,7 +14,7 @@ These are repository settings that only the owner can change. Everything else ru
 
 ## Adding links
 
-- **From any browser or your phone:** New issue → **Add a link** (https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste URLs, pick a topic, submit; a bot adds them, publishes the site and closes the issue. Only issues you open are processed.
+- **From any browser or your phone:** New issue → **Add a link** (https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste URLs, pick a topic, submit; a bot adds them, publishes the site and closes the issue. It acts on issues opened by the repo's owners, organization members and collaborators; to retry one, use Actions → add-link → Run workflow with the issue number.
 - **From a clone:** `python scripts/add.py <url> --topic "<Topic>" [--why "your note"]`, then commit and push.
 
 ## Using it
