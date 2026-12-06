@@ -10,7 +10,10 @@ A curated, dated index of AI research and development links (papers, repositorie
 |---|---|---|
 | `links.json` | All links as data (schema below) | yes |
 | `topics/*.md`, `README.md`, `llms.txt`, `llms-full.txt`, `.github/ISSUE_TEMPLATE/add-link.yml` | Rendered pages for people and agents, and the "Add a link" issue form | no, run `scripts/build.py` |
-| `index.html` | Searchable web page over `links.json`, published with GitHub Pages | yes |
+| `lab.json` | The lab website's content: name, mission, research themes, people, publications, news; `"draft": true` shows a sample-content banner | yes |
+| `site/` | Website templates and assets: `site.css`, `hero.js` (the elastic-network animation), `library.js` (search), `library.html`, fonts | yes |
+| `scripts/build_site.py` | Builds the website into `_site/` from `lab.json`, `links.json` and `site/` | |
+| `scripts/make_hero.py` | One-off: computes the home page's KRAS elastic network (`site/assets/enm.json`) from `site/data/kras-4obe-ca.txt`; needs numpy | |
 | `scripts/add.py` | Add links: fills in id, type, section, date, title and summary, then validates and rebuilds | |
 | `scripts/query.py` | Search the index | |
 | `scripts/validate.py` | Schema and duplicate checks | |
@@ -31,13 +34,14 @@ python scripts/add.py <url> [<url> ...] --topic "World Models" [--why "maintaine
 python scripts/add.py --list-topics
 python scripts/validate.py                       # must print "0 errors"
 python scripts/build.py                          # regenerate pages after any change to links.json
+python scripts/build_site.py                     # build the website into _site/ (open _site/index.html through a local server)
 python scripts/query.py "world model" robot      # each argument is one term; all must match
 python scripts/query.py diffusion memorization --any --pack --limit 30   # starter pack by slot
 python scripts/query.py --topic "World Models" --since 2026-09           # what's new in a topic
 python scripts/query.py koopman --json           # machine-readable results
 ```
 
-Python 3.10+, standard library only. Search ignores case, hyphens and a plural "s", so `flow-matching` finds "Flow Matching". The same search runs in the browser at https://mat-yz-e.github.io/-/ (`index.html`).
+Python 3.10+, standard library only. Search ignores case, hyphens and a plural "s", so `flow-matching` finds "Flow Matching". The same search runs in the browser at https://mat-yz-e.github.io/-/library/ (part of the lab website at https://mat-yz-e.github.io/-/).
 
 ## Entry schema
 
