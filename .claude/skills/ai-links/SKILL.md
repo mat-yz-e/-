@@ -1,6 +1,6 @@
 ---
 name: ai-links
-description: Use the curated AI research link index in mat-yz-e/- (about 1,200 dated papers, repos, courses and tools, strongest in AI for science) as the starting point for a research or engineering project. Use it to find prior work and code on a topic, build a reading list or starter pack, see what is new in an area, or add a link to the index.
+description: Use the curated AI research link index in mat-yz-e/- (about 1,200 dated papers, repos, courses and tools, covering all areas of AI) as the starting point for a research or engineering project. Use it to find prior work and code on a topic, build a reading list or starter pack, see what is new in an area, or add a link to the index.
 ---
 
 # Starting from the AI links index
@@ -14,7 +14,7 @@ Fields: `id, title, url, type, section, topics, added, why, summary, status` (fu
 
 ## Build a starter pack for a project
 
-1. Turn the question into 3–6 search terms, including synonyms. Search matches only titles, summaries, topics and URLs (ignoring case, hyphens and plural "s"), so `"molecular dynamics" "conformational ensemble" protein "normal mode"` finds more than one term alone.
+1. Turn the question into 3–6 search terms, including synonyms. Search matches only titles, summaries, topics and URLs (ignoring case, hyphens and plural "s"), so `"world model" "video prediction" simulator` finds more than one term alone.
 2. Run `python scripts/query.py <terms> --any --pack --limit 30`, then open the one or two matching topic pages under `topics/` and scan them too.
 3. Choose, in this order:
    - **Orient:** 1–2 books, courses, surveys or explainers

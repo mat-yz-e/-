@@ -37,6 +37,8 @@ def sample_tag(item):
 
 
 def theme_link(theme, prefix):
+    if theme.get("section"):
+        return f"{prefix}library/#section=" + quote(theme["section"], safe="")
     h = "topics=" + quote("|".join(theme["topics"]), safe="") + "&theme=" + quote(theme["title"], safe="")
     return f"{prefix}library/#{h}"
 
@@ -138,7 +140,15 @@ def main():
     lab = json.load(open(os.path.join(ROOT, "lab.json"), encoding="utf-8"))
     links = json.load(open(os.path.join(ROOT, "links.json"), encoding="utf-8"))
     known = {t for ts in links["sections"].values() for t in ts}
-    errors = [f'theme "{t["title"]}": unknown library topic "{x}"' for t in lab.get("themes", []) for x in t["topics"] if x not in known]
+    errors = []
+    for t in lab.get("themes", []):  # a theme covers a whole library area ("section") or a list of topics
+        if t.get("section"):
+            if t["section"] in links["sections"]:
+                t["topics"] = list(links["sections"][t["section"]])
+            else:
+                errors.append(f'theme "{t["title"]}": unknown library area "{t["section"]}"; areas: {", ".join(links["sections"])}')
+                t["topics"] = []
+    errors += [f'theme "{t["title"]}": unknown library topic "{x}"' for t in lab.get("themes", []) for x in t["topics"] if x not in known]
     for k in ("name", "mission", "themes", "people", "publications", "news"):
         if k not in lab:
             errors.append(f'lab.json is missing "{k}"')
@@ -162,8 +172,30 @@ def main():
         os.makedirs(os.path.dirname(full), exist_ok=True)
         open(full, "w", encoding="utf-8").write(text)
 
-    # Home
-    enm = open(os.path.join(SITE, "assets", "enm.json"), encoding="utf-8").read()
+    # Home: the hero is a map of the library (every link a dot, by topic and area of AI)
+    sec_of = {t: s for s, ts in links["sections"].items() for t in ts}
+    areas = [s for s in links["sections"] if s not in ("Learning Resources", "Off-topic & Misc")]
+    labels = [next((t["title"] for t in lab["themes"] if t.get("section") == a), a) for a in areas]
+    in_areas = [x for x in live if any(sec_of.get(t) in areas for t in x["topics"])]
+    d0 = datetime.date.fromisoformat(min(x["added"] for x in in_areas))
+    d1 = datetime.date.fromisoformat(max(x["added"] for x in in_areas))
+    span = max(1, (d1 - d0).days)
+    per_topic = {t: [] for a in areas for t in links["sections"][a]}
+    for x in in_areas:  # newest first, so each topic keeps its newest links at its center
+        primary = next(t for t in x["topics"] if sec_of.get(t) in areas)
+        per_topic[primary].append(round((datetime.date.fromisoformat(x["added"]) - d0).days / span, 2))
+    map_topics = [{"n": t, "a": areas.index(sec_of[t]), "f": f} for t, f in per_topic.items() if f]
+    index = {t["n"]: i for i, t in enumerate(map_topics)}
+    shared = {}
+    for x in in_areas:
+        ts = sorted({index[t] for t in x["topics"] if t in index})
+        for i in range(len(ts)):
+            for j in range(i + 1, len(ts)):
+                shared[(ts[i], ts[j])] = shared.get((ts[i], ts[j]), 0) + 1
+    map_data = {"areas": areas, "labels": labels, "topics": map_topics, "base": "library/",
+                "bridges": [[i, j, w] for (i, j), w in sorted(shared.items())]}
+    map_json = json.dumps(map_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    n_dots = sum(len(t["f"]) for t in map_topics)
     themes_html = "".join(
         f'<li><h3>{e(t["title"])}</h3><p>{e(t["summary"])}</p>'
         f'<p class="count"><a href="{e(theme_link(t, ""))}">{len(in_theme(t))} links in the library</a></p></li>'
@@ -171,7 +203,7 @@ def main():
     home = f"""
 <script>if(/^#(q|section|topic|topics|type|since|sort|dead)=/.test(location.hash))location.replace("library/"+location.hash);</script>
 <section class="hero" aria-labelledby="lab-name">
- <canvas id="enm" role="img" aria-label="An elastic network model of the KRAS protein: 169 residues joined by springs, moving along its slowest vibrations and colored from rigid blue to mobile amber."></canvas>
+ <canvas id="map" role="img" aria-label="A map of our library: {n_dots:,} links in {len(map_topics)} topics across {len(areas)} areas of AI, colored by when each was added."></canvas>
  <div class="wrap hero-inner">
   <h1 id="lab-name">{e(lab["name"])}</h1>
   <p class="descriptor">{e(lab.get("descriptor", ""))}</p>
@@ -179,9 +211,10 @@ def main():
   <div class="actions"><a class="button primary" href="library/">Search the library</a><a class="button quiet" href="research/">Read about our research</a></div>
  </div>
  <div class="figure-note">
-  <p>KRAS (PDB 4OBE) as an elastic network: 169 residues, with springs between those closer than 7.5&nbsp;Å.
-  It moves along its slowest normal modes. Switch I and switch II, the most mobile regions, glow amber. Push it with your pointer.</p>
-  <div class="legend" aria-hidden="true"><span>Rigid</span><i></i><span>Mobile</span></div>
+  <p>Our library as a map. Each dot is one of the {n_dots:,} papers, repositories and tools we have collected, grouped by
+  topic and by area of AI; lines join topics that share links. Color shows when we added each one.
+  Point at a topic to see its name, and select it to open it.</p>
+  <div class="legend" aria-hidden="true"><span>{fmt_date(d0.isoformat()[:7])}</span><i></i><span>{fmt_date(d1.isoformat()[:7])}</span></div>
  </div>
 </section>
 <div class="wrap">
@@ -199,7 +232,7 @@ def main():
  <section class="section about" aria-labelledby="h-about"><h2 id="h-about">About</h2>
   <div><p>{e(lab.get("about", ""))}</p><p><a href="people/">Meet the people</a></p></div></section>
 </div>
-<script type="application/json" id="enm-data">{enm}</script>"""
+<script type="application/json" id="map-data">{map_json}</script>"""
     write("index.html", layout(lab, title="", body=home, over=True, canonical=site_url,
                                scripts='<script src="assets/hero.js" defer></script>'))
 
@@ -241,7 +274,7 @@ def main():
     lib = open(os.path.join(SITE, "library.html"), encoding="utf-8").read()
     lib = lib.replace("{{count}}", f"{len(live):,}").replace("{{since}}", fmt_date(first[:7]))
     write("library/index.html", layout(lab, title="Library", body=lib, current="library/", prefix=p,
-                                       description=f"Search {len(live):,} curated, dated links on AI research, strongest in AI for science.",
+                                       description=f"Search {len(live):,} curated, dated links across all areas of AI research.",
                                        canonical=site_url + "library/", scripts=f'<script src="{p}assets/library.js" defer></script>'))
 
     # 404 (served for any missing path, so it uses absolute links)
@@ -251,8 +284,7 @@ def main():
     write("404.html", layout(lab, title="Page not found", body=body, prefix=base))
 
     # Assets and data files
-    shutil.copytree(os.path.join(SITE, "assets"), os.path.join(out, "assets"),
-                    ignore=shutil.ignore_patterns("enm.json"))
+    shutil.copytree(os.path.join(SITE, "assets"), os.path.join(out, "assets"))
     for f in ("links.json", "llms.txt", "llms-full.txt", "README.md", "AGENTS.md", ".nojekyll"):
         if os.path.exists(os.path.join(ROOT, f)):
             shutil.copy2(os.path.join(ROOT, f), os.path.join(out, f))
