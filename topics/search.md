@@ -2,24 +2,24 @@
 
 > Agents & Tools · 21 links, newest first · last added 2026-11-23 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Search From the Start: Search-Native Pretraining for Language Models](https://arxiv.org/abs/2611.26809): paper · added 2026-11-23
-- [AI search engine and MCP server for bots and agents](https://github.com/xerj-org/xerj): repo · added 2026-11-11
-- [Endee.io – A high-performance vector database](https://github.com/endee-io/endee): repo · added 2026-07-13
-- [Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses](https://arxiv.org/abs/2606.02373): paper · added 2026-06-11
-- [AI-powered job search system](https://github.com/santifer/career-ops): repo · added 2026-04-20
-- [Super fast clustering for high-dimensional vectors](https://github.com/cwida/SuperKMeans): repo · added 2026-03-29
-- [The fastest and the most accurate file search toolkit for AI agents](https://github.com/dmtrKovalenko/fff.nvim): repo · added 2026-03-16
-- [Revisiting Text Ranking in Deep Research](https://github.com/ChuanMeng/text-ranking-in-deep-research): repo · added 2026-02-27
-- [Zvec is an open-source, in-process vector database](https://github.com/alibaba/zvec): repo · added 2026-02-10
-- [Hybrid Search Evaluation Tool](https://github.com/machinelearningZH/hybrid-search-eval): repo · added 2026-01-18
-- [MCGI: Manifold-Consistent Graph Indexing for Billion-Scale Disk-Resident Vector Search](https://arxiv.org/abs/2601.01930v1): paper · added 2026-01-07
-- [Curator: Efficient Vector Search with Low-Selectivity Filters](https://arxiv.org/abs/2601.01291): paper · added 2026-01-07
-- [OceanBase seekdb - The AI-Native Search Database](https://github.com/oceanbase/seekdb): repo · added 2025-11-28
+- [Search From the Start: Search-Native Pretraining for Language Models](https://arxiv.org/abs/2611.26809): paper · added 2026-11-23 · Modern language models (LMs) are increasingly deployed with access to search tools at inference. Yet pretraining remains predominantly focused on predicting static text, with search capabilities typically introduced during post-training.
+- [AI search engine and MCP server for bots and agents](https://github.com/xerj-org/xerj): repo · added 2026-11-11 · ★25031 · AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+- [Endee.io – A high-performance vector database](https://github.com/endee-io/endee): repo · added 2026-07-13 · ★1282 · Endee.io – A high-performance vector database, designed to handle up to 1B vectors on a single node, delivering significant performance gains through optimized indexing and execution. Also available in the cloud at https://endee.io and under the Endee Enterprise license.
+- [Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses](https://arxiv.org/abs/2606.02373): paper · added 2026-06-11 · Search agents are often trained as policies over growing transcripts: the model must decide how to search while also remembering what it has seen, which evidence is useful, which constraints remain open, and which claims have actually been checked.
+- [AI-powered job search system](https://github.com/career-ops-hq/career-ops): repo · added 2026-04-20 · ★86666 · Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit.
+- [Super fast clustering for high-dimensional vectors](https://github.com/cwida/SuperKMeans): repo · added 2026-03-29 · ★114 · ⚡ Super fast clustering for high-dimensional vectors on CPUs (x86, ARM) and GPUs — for Python and C++. Faster clustering of vector embeddings than FAISS
+- [The fastest and the most accurate file search toolkit for AI agents](https://github.com/dmtrKovalenko/fff): repo · added 2026-03-16 · ★11312 · The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C, Python, Bun and NodeJS
+- [Revisiting Text Ranking in Deep Research](https://github.com/ChuanMeng/text-ranking-in-deep-research): repo · added 2026-02-27 · ★208 · Official repository for the SIGIR 2026 paper "Revisiting Text Ranking in Deep Research"
+- [Zvec is an open-source, in-process vector database](https://github.com/alibaba/zvec): repo · added 2026-02-10 · ★16320 · A lightweight, lightning-fast, in-process vector database
+- [Hybrid Search Evaluation Tool](https://github.com/machinelearningZH/hybrid-search-eval): repo · added 2026-01-18 · ★40 · A framework for benchmarking embedding models in hybrid search scenarios (BM25 + vector search) using Weaviate.
+- [MCGI: Manifold-Consistent Graph Indexing for Billion-Scale Disk-Resident Vector Search](https://arxiv.org/abs/2601.01930v1): paper · added 2026-01-07 · Graph-based Approximate Nearest Neighbor (ANN) search often suffers from performance degradation in high-dimensional spaces due to the Euclidean-Geodesic mismatch, where greedy routing diverges from the underlying data manifold.
+- [Curator: Efficient Vector Search with Low-Selectivity Filters](https://arxiv.org/abs/2601.01291): paper · added 2026-01-07 · Embedding-based dense retrieval has become the cornerstone of many critical applications, where approximate nearest neighbor search (ANNS) queries are often combined with filters on labels such as dates and price ranges.
+- [OceanBase seekdb - The AI-Native Search Database](https://github.com/oceanbase/seekdb): repo · added 2025-11-28 · ★3269 · The AI-Native Search Database. Best for agent storage, it unifies vector, text, structured, and semi-structured data into a single engine. This all-in-one database makes agents smarter, easier to run, and more stable.
 - [Enhancing GPU-Accelerated Vector Search in Faiss with NVIDIA cuVS](https://developer.nvidia.com/blog/enhancing-gpu-accelerated-vector-search-in-faiss-with-nvidia-cuvs/): blog · added 2025-11-11
 - [How Instacart Built a Modern Search Infrastructure on Postgres](https://tech.instacart.com/how-instacart-built-a-modern-search-infrastructure-on-postgres-c528fa601d54): web · added 2025-10-19
-- [Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine](https://github.com/zaidmukaddam/scira): repo · added 2025-10-19
-- [ZeroSearch: Incentivize the Search Capability of LLMs without Searching](https://github.com/Alibaba-NLP/ZeroSearch): repo · added 2025-10-19
+- [Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine](https://github.com/zaidmukaddam/scira): repo · added 2025-10-19 · ★11974 · Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK!
+- [ZeroSearch: Incentivize the Search Capability of LLMs without Searching](https://github.com/Alibaba-NLP/ZeroSearch): repo · added 2025-10-19 · ★1312 · ZeroSearch: Incentivize the Search Capability of LLMs without Searching
 - [Building a web search engine from scratch in two months with 3 billion neural embeddings](https://blog.wilsonl.in/search-engine/): blog · added 2025-10-12
-- [SearchLM](https://github.com/mangopy/SearchLM): repo · added 2025-10-12
-- [ASearcher: An Open-Source Large-Scale Reinforcement Learning Project for Search Agents](https://github.com/inclusionAI/ASearcher): repo · added 2025-10-12
-- [Fireplexity v2 - AI search engine with web, news, and images](https://github.com/firecrawl/fireplexity): repo · added 2025-10-12
+- [SearchLM](https://github.com/mangopy/SearchLM): repo · added 2025-10-12 · ★214 · Official code for NeurIPS2025 "Iterative Self-Incentivization Empowers Large Language Models as Agentic Searchers"
+- [ASearcher: An Open-Source Large-Scale Reinforcement Learning Project for Search Agents](https://github.com/inclusionAI/ASearcher): repo · added 2025-10-12 · ★615 · An Open-Source Large-Scale Reinforcement Learning Project for Search Agents
+- [Fireplexity v2 - AI search engine with web, news, and images](https://github.com/firecrawl/fireplexity): repo · added 2025-10-12 · ★1980 · 🔥 Open Source Perplexity like AI search engine with real-time citations, streaming responses, and live data powered by Firecrawl

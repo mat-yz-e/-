@@ -16,25 +16,25 @@
 - [Europe's record heatwave: does the continent have a new climate? (Nature news)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
 - [Kaldırım taşları tarihe karışıyor: Betonun yerine geliştirildi (Sözcü)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
 - [Groasis: Waterboxx planting cocoon for growing trees in arid land with far less water](https://www.groasis.com/en): web · added 2026-07-13
-- [Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases](https://github.com/iamgio/quarkdown): repo · added 2026-05-20
+- [Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases](https://github.com/iamgio/quarkdown): repo · added 2026-05-20 · ★16427 · 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.
 - [Fondation Dar Si Hmad: fog water harvesting and agro-ecology projects in Southwest Morocco](https://darsihmad.org/our-projects/): web · added 2026-05-19
 - [OSS Insight](https://ossinsight.io/): web · added 2026-04-15
 - [Parameter Estimation for a Li-ion Battery Cell](https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html): blog · added 2026-04-15
-- [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo): repo · added 2026-04-15
-- [Browser-based visual editor for building WebGL, WebGPU, WebXR apps](https://github.com/playcanvas/editor): repo · added 2026-04-01
+- [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo): repo · added 2026-04-15 · ★3487 · This repository contains the OpenTelemetry Astronomy Shop, a microservice-based distributed system intended to illustrate the implementation of OpenTelemetry in a near real-world environment.
+- [Browser-based visual editor for building WebGL, WebGPU, WebXR apps](https://github.com/playcanvas/editor): repo · added 2026-04-01 · ★1386 · Browser-based visual editor for building WebGL, WebGPU, WebXR apps
 - [A large-scale coherent 4D imaging sensor](https://www.nature.com/articles/s41586-026-10183-6): paper · added 2026-03-16
 - [A neutral cyclic aluminium (I) trimer](https://www.nature.com/articles/s41467-026-68432-1): paper · added 2026-03-13
-- [SearXNG is a free internet metasearch engine](https://github.com/searxng/searxng): repo · added 2026-03-10
+- [SearXNG is a free internet metasearch engine](https://github.com/searxng/searxng): repo · added 2026-03-10 · ★40233 · SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 - [Ionic liquids slow perovskite degradation](https://techxplore.com/news/2025-12-ionic-liquids-perovskite-degradation-solar.html): web · added 2026-03-03
 - [Backend from first principles](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1): video · added 2025-11-01
 - [Beautiful, Modern & Opinionated Linux by DHH](https://dhh.dk/): web · added 2025-11-01
 - [Building a Simple HTTP Server from Scratch](https://devlogs.xyz/blog/simple-http-server): blog · added 2025-11-01
-- [TypeScript Astrodynamics Software for Non-Engineers](https://github.com/thkruz/keeptrack.space): repo · added 2025-11-01
-- [Geospatial Rendering in Three.js](https://github.com/takram-design-engineering/three-geospatial): repo · added 2025-11-01
-- [Ghidra is a software reverse engineering (SRE) framework](https://github.com/NationalSecurityAgency/ghidra): repo · added 2025-11-01
-- [OpenFreeMap lets you display custom maps on your website and apps for free](https://github.com/hyperknot/openfreemap): repo · added 2025-11-01
-- [A Compiler Writing Journey](https://github.com/DoctorWkt/acwj): repo · added 2025-11-01
-- [Campfire is a web-based chat application](https://github.com/basecamp/once-campfire): repo · added 2025-11-01
-- [A powerful and user-friendly binary analysis platform](https://github.com/angr/angr): repo · added 2025-11-01
-- [Truly independent web browser](https://github.com/LadybirdBrowser/ladybird): repo · added 2025-10-25
-- [Stirling-PDF is a robust, locally hosted web-based PDF manipulation tool using Docker](https://github.com/Stirling-Tools/Stirling-PDF): repo · added 2025-10-13 · also in: Tools
+- [TypeScript Astrodynamics Software for Non-Engineers](https://github.com/thkruz/keeptrack.space): repo · added 2025-11-01 · ★1645 · 🌎📡 TypeScript Astrodynamics Software for Non-Engineers. 3D Visualization of satellite data and the sensors that track them.
+- [Geospatial Rendering in Three.js](https://github.com/takram-design-engineering/three-geospatial): repo · added 2025-11-01 · ★1807 · Geospatial Rendering in Three.js
+- [Ghidra is a software reverse engineering (SRE) framework](https://github.com/NationalSecurityAgency/ghidra): repo · added 2025-11-01 · ★102270 · Ghidra is a software reverse engineering (SRE) framework
+- [OpenFreeMap lets you display custom maps on your website and apps for free](https://github.com/hyperknot/openfreemap): repo · added 2025-11-01 · ★6577 · Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data
+- [A Compiler Writing Journey](https://github.com/DoctorWkt/acwj): repo · added 2025-11-01 · ★13554 · A Compiler Writing Journey
+- [Campfire is a web-based chat application](https://github.com/basecamp/once-campfire): repo · added 2025-11-01 · ★4867 · Super simple group chat, without a subscription
+- [A powerful and user-friendly binary analysis platform](https://github.com/angr/angr): repo · added 2025-11-01 · ★9465 · A powerful and user-friendly binary analysis platform!
+- [Truly independent web browser](https://github.com/LadybirdBrowser/ladybird): repo · added 2025-10-25 · ★70670 · Truly independent web browser
+- [Stirling-PDF is a robust, locally hosted web-based PDF manipulation tool using Docker](https://github.com/Stirling-Tools/Stirling-PDF): repo · added 2025-10-13 · ★98214 · #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere · also in: Tools

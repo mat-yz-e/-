@@ -4,39 +4,39 @@
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
-- [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28
-- [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02
+- [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28 · Continuous flow language models offer a path to parallel generation with tools for control and acceleration unavailable to discrete diffusion, yet effective techniques for building them at the billion-parameter scale remain less established.
+- [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02 · ★956 · Official repository for "Context Language Models"
 - [Contrastive Language Models](https://contrastive-lm.notion.site/): blog · added 2026-09-24
 - [nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4): model · added 2026-06-15
 - [Meridian: Augmenting Language Models with a Deterministic WASM Coprocessor via Cross-Attention](https://nnrepl.replit.app/ffn-interpreter-slides/): web · added 2026-04-15
-- [The Illusion of Stochasticity in LLMs](https://arxiv.org/abs/2604.06543): paper · added 2026-04-10
+- [The Illusion of Stochasticity in LLMs](https://arxiv.org/abs/2604.06543): paper · added 2026-04-10 · In this work, we demonstrate that reliable stochastic sampling is a fundamental yet unfulfilled requirement for Large Language Models (LLMs) operating as agents.
 - [nvidia/Gemma-4-31B-IT-NVFP4](https://huggingface.co/nvidia/Gemma-4-31B-IT-NVFP4): model · added 2026-04-07
 - [1-bit Bonsai: The First Commercially Viable 1-bit LLMs](https://prismml.com/news/bonsai-8b): web · added 2026-04-03
 - [Training Language Models via Neural Cellular Automata](https://hanseungwook.github.io/blog/nca-pre-pre-training/): blog · added 2026-03-13
 - [Olmo Hybrid and future LLM architectures](https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures): web · added 2026-03-07
-- [Reversing Large Language Models for Efficient Training and Fine-Tuning](https://arxiv.org/abs/2512.02056): paper · added 2026-03-02
-- [CALM: Continuous Autoregressive Language Models](https://github.com/shaochenze/calm): repo · added 2026-02-26
+- [Reversing Large Language Models for Efficient Training and Fine-Tuning](https://arxiv.org/abs/2512.02056): paper · added 2026-03-02 · Large Language Models (LLMs) are known for their expensive and time-consuming training. Thus, oftentimes, LLMs are fine-tuned to address a specific task, given the pretrained weights of a pre-trained LLM considered a foundation model.
+- [CALM: Continuous Autoregressive Language Models](https://github.com/shaochenze/calm): repo · added 2026-02-26 · ★826 · Official implementation of "Continuous Autoregressive Language Models"
 - [Distilled models ready for local deployment](https://teichai.com/models): web · added 2026-02-22
-- [One-step Language Modeling via Continuous Denoising](https://arxiv.org/abs/2602.16813): paper · added 2026-02-22
-- [LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss](https://arxiv.org/abs/2602.12005): paper · added 2026-02-14
-- [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10
-- [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01
-- [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03
+- [One-step Language Modeling via Continuous Denoising](https://arxiv.org/abs/2602.16813): paper · added 2026-02-22 · Language models based on discrete diffusion have attracted widespread interest for their potential to provide faster generation than autoregressive models.
+- [LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss](https://arxiv.org/abs/2602.12005): paper · added 2026-02-14 · Language models have consistently grown to compress more world knowledge into their parameters, but the knowledge that can be pretrained into them is upper-bounded by their parameter size. Especially the capacity of Small Language Models (SLMs) is limited, leading to factually incorrect generations.
+- [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10 · Understanding how transformer components operate in LLMs is important, as it is at the core of recent technological advances in artificial intelligence.
+- [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01 · ★42709 · Official inference framework for 1-bit LLMs
+- [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03 · We study allowing large language models (LLMs) to process arbitrarily long prompts through the lens of inference-time scaling.
 - [FunctionGemma: Bringing bespoke function calling to the edge](https://blog.google/technology/developers/functiongemma/): blog · added 2025-12-20
 - [Tokenization in Transformers v5: Simpler, Clearer, and More Modular](https://huggingface.co/blog/tokenizers): blog · added 2025-12-20
 - [NVIDIA Nemotron 3 Family of Models](https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942): web · added 2025-12-17
-- [MiniMax-M2, a model built for Max coding & agentic workflows](https://github.com/MiniMax-AI/MiniMax-M2): repo · added 2025-12-17
+- [MiniMax-M2, a model built for Max coding & agentic workflows](https://github.com/MiniMax-AI/MiniMax-M2): repo · added 2025-12-17 · ★2604 · MiniMax-M2, a model built for Max coding & agentic workflows.
 - [Continuous Autoregressive Language Models](https://huggingface.co/papers/2510.27688): paper · added 2025-11-04
-- [Belief in the Machine: Investigating Epistemological Blind Spots of Language Models](https://github.com/suzgunmirac/belief-in-the-machine): repo · added 2025-11-04
+- [Belief in the Machine: Investigating Epistemological Blind Spots of Language Models](https://github.com/suzgunmirac/belief-in-the-machine): repo · added 2025-11-04 · ★35 · Belief in the Machine: Investigating Epistemological Blind Spots of Language Models
 - [Language Models are Injective and Hence Invertible](https://huggingface.co/papers/2510.15511): paper · added 2025-11-02
-- [Less is More: Recursive Reasoning with Tiny Networks](https://github.com/SamsungSAILMontreal/TinyRecursiveModels): repo · added 2025-11-02
-- [Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning](https://arxiv.org/abs/2509.13351): paper · added 2025-11-01
-- [Extracting alignment data in open models](https://arxiv.org/abs/2510.18554): paper · added 2025-10-25
-- [Understanding In-context Learning of Addition via Activation Subspaces](https://arxiv.org/abs/2505.05145): paper · added 2025-10-17
+- [Less is More: Recursive Reasoning with Tiny Networks](https://github.com/SamsungSAILMontreal/TinyRecursiveModels): repo · added 2025-11-02 · ★6539
+- [Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning](https://arxiv.org/abs/2509.13351): paper · added 2025-11-01 · Large language models (LLMs) have demonstrated impressive capabilities across diverse tasks, yet their ability to perform structured symbolic planning remains limited, particularly in domains requiring formal representations like the Planning Domain Definition Language (PDDL).
+- [Extracting alignment data in open models](https://arxiv.org/abs/2510.18554): paper · added 2025-10-25 · In this work, we show that it is possible to extract significant amounts of alignment training data from a post-trained model -- useful to steer the model to improve certain capabilities such as long-context reasoning, safety, instruction following, and maths.
+- [Understanding In-context Learning of Addition via Activation Subspaces](https://arxiv.org/abs/2505.05145): paper · added 2025-10-17 · To perform few-shot learning, language models extract signals from a few input-label pairs, aggregate them into a learned prediction rule, and apply this rule to new inputs. How is this implemented in the forward pass of modern transformer models?
 - [Prompt optimization can enable AI control research](https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research): blog · added 2025-10-12 · also in: Prompt Optimization
-- [RND1: Scaling Diffusion Language Models](https://github.com/RadicalNumerics/RND1): repo · added 2025-10-12
-- [GEPA: System Optimization through Reflective Text Evolution](https://github.com/gepa-ai/gepa): repo · added 2025-10-12
-- [Learning to Reason for Hallucination Span Detection](https://arxiv.org/abs/2510.02173): paper · added 2025-10-12 · also in: Trustworthiness & Hallucination
-- [Regression Language Models for Code](https://arxiv.org/abs/2509.26476): paper · added 2025-10-12
-- [LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures](https://arxiv.org/abs/2509.14252): paper · added 2025-10-12
+- [RND1: Scaling Diffusion Language Models](https://github.com/RadicalNumerics/RND1): repo · added 2025-10-12 · ★192 · RND1: Scaling Diffusion Language Models
+- [GEPA: System Optimization through Reflective Text Evolution](https://github.com/gepa-ai/gepa): repo · added 2025-10-12 · ★7715 · Optimize prompts, code, and more with AI-powered Reflective Optimization
+- [Learning to Reason for Hallucination Span Detection](https://arxiv.org/abs/2510.02173): paper · added 2025-10-12 · Large language models (LLMs) often generate hallucinations -- unsupported content that undermines reliability. While most prior works frame hallucination detection as a binary task, many real-world applications require identifying hallucinated spans, which is a multi-step decision making process. · also in: Trustworthiness & Hallucination
+- [Regression Language Models for Code](https://arxiv.org/abs/2509.26476): paper · added 2025-10-12 · We study code-to-metric regression: predicting numeric outcomes of code executions, a challenging task due to the open-ended nature of programming languages.
+- [LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures](https://arxiv.org/abs/2509.14252): paper · added 2025-10-12 · Large Language Model (LLM) pretraining, finetuning, and evaluation rely on input-space reconstruction and generative capabilities.
 - [CS 329X: Human-Centered LLMs](https://web.stanford.edu/class/cs329x): web · added 2025-10-11

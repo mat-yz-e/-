@@ -2,34 +2,34 @@
 
 > Foundations & Methods · 31 links, newest first · last added 2026-10-09 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Exploy: EXport and dePLOY Reinforcement Learning policies](https://github.com/rai-opensource/exploy): repo · added 2026-10-09
+- [Exploy: EXport and dePLOY Reinforcement Learning policies](https://github.com/rai-opensource/exploy): repo · added 2026-10-09 · ★207 · Exploy: EXport and dePLOY Reinforcement Learning policies
 - [Modern Reinforcement Learning in Practice — From Code to Theory](https://walkinglabs.github.io/hands-on-modern-rl/en/): web · added 2026-08-11
 - [Finding the Time to Think in Real-Time RL](https://aneeshers.github.io/realtime-rl/): web · added 2026-07-01
-- [Hands-On Modern Reinforcement Learning](https://github.com/walkinglabs/hands-on-modern-rl): repo · added 2026-05-27
-- [Delightful Policy Gradient](https://arxiv.org/abs/2603.14608v1): paper · added 2026-04-15
-- [Stable Deep Reinforcement Learning via Isotropic Gaussian Representations](https://arxiv.org/abs/2602.19373): paper · added 2026-04-15
-- [Understanding and Improving Hyperbolic Deep Reinforcement Learning](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl): repo · added 2026-04-07
-- [FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control](https://github.com/Holiday-Robot/FlashSAC): repo · added 2026-04-07
-- [KL-Regularized Reinforcement Learning is Designed to Mode Collapse](https://arxiv.org/abs/2510.20817): paper · added 2026-04-04
-- [What Does Flow Matching Bring To TD Learning?](https://arxiv.org/abs/2603.04333): paper · added 2026-03-07
-- [Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty](https://arxiv.org/abs/2602.18312): paper · added 2026-03-07
-- [Gradient Regularization for RLHF/RLVR in TRL](https://github.com/JohannesAck/gradientregularization_trl): repo · added 2026-02-25
-- [Spectral Bellman Method: Unifying Representation and Exploration in RL](https://arxiv.org/abs/2507.13181): paper · added 2026-02-25
-- [SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling](https://arxiv.org/abs/2509.25756): paper · added 2026-02-16
-- [Maximum Likelihood Reinforcement Learning](https://arxiv.org/abs/2602.02710): paper · added 2026-02-08
-- [Q-learning with Adjoint Matching](https://github.com/colinqiyangli/qam): repo · added 2026-02-03
+- [Hands-On Modern Reinforcement Learning](https://github.com/walkinglabs/hands-on-modern-rl): repo · added 2026-05-27 · ★5026 · 🚀 An open-source, hands-on curriculum bridging the gap from basic RL concepts to LLM alignment, RLVR, and advanced Agentic systems.
+- [Delightful Policy Gradient](https://arxiv.org/abs/2603.14608v1): paper · added 2026-04-15 · Standard policy gradients weight each sampled action by advantage alone, regardless of how likely that action was under the current policy. This creates two pathologies: within a single decision context (e.g.
+- [Stable Deep Reinforcement Learning via Isotropic Gaussian Representations](https://arxiv.org/abs/2602.19373): paper · added 2026-04-15 · Deep reinforcement learning systems often suffer from unstable training dynamics due to non-stationarity, where learning objectives and data distributions evolve over time. We show that under non-stationary targets, isotropic Gaussian embeddings are provably advantageous.
+- [Understanding and Improving Hyperbolic Deep Reinforcement Learning](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl): repo · added 2026-04-07 · ★12 · Code for our ICLR 2026 paper "Understanding and Improving Hyperbolic Deep Reinforcement Learning"
+- [FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control](https://github.com/Holiday-Robot/FlashSAC): repo · added 2026-04-07 · ★527 · FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control
+- [KL-Regularized Reinforcement Learning is Designed to Mode Collapse](https://arxiv.org/abs/2510.20817): paper · added 2026-04-04 · It is commonly believed that optimizing the reverse KL divergence results in "mode seeking", while optimizing forward KL results in "mass covering", with the latter being preferred if the goal is to sample from multiple diverse modes.
+- [What Does Flow Matching Bring To TD Learning?](https://arxiv.org/abs/2603.04333): paper · added 2026-03-07 · Recent work shows that flow matching can be effective for scalar Q-value function estimation in reinforcement learning (RL), but it remains unclear why or how this approach differs from standard critics.
+- [Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty](https://arxiv.org/abs/2602.18312): paper · added 2026-03-07 · Reinforcement learning provides a framework for learning control policies that can reproduce diverse motions for simulated characters.
+- [Gradient Regularization for RLHF/RLVR in TRL](https://github.com/JohannesAck/gradientregularization_trl): repo · added 2026-02-25 · ★12 · Implementation for our paper "Gradient Regularization prevents Reward Hacking in RLHF and RLVR". Implemented TRL and for Huggingface Transformers
+- [Spectral Bellman Method: Unifying Representation and Exploration in RL](https://arxiv.org/abs/2507.13181): paper · added 2026-02-25 · Representation learning is critical to the empirical and theoretical success of reinforcement learning. However, many existing methods are induced from model-learning aspects, misaligning them with the RL task in hand.
+- [SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling](https://arxiv.org/abs/2509.25756): paper · added 2026-02-16 · Training expressive flow-based policies with off-policy reinforcement learning is notoriously unstable due to gradient pathologies in the multi-step action sampling process.
+- [Maximum Likelihood Reinforcement Learning](https://arxiv.org/abs/2602.02710): paper · added 2026-02-08 · Reinforcement learning (RL) is the method of choice for training models in setups where the objective function can only be evaluated by sampling from the model. Our key observation is that when the feedback is terminal and binary, models implicitly induce a likelihood over correct rollouts.
+- [Q-learning with Adjoint Matching](https://github.com/colinqiyangli/qam): repo · added 2026-02-03 · ★136 · Q-learning with Adjoint Matching
 - [Variance Reduction for Long-Horizon LLM-RL](https://yingru.notion.site/The-Optimal-Token-Baseline-399211a558b782cfa936014c0d42dfb8): blog · added 2025-12-28
 - [1000 Layer Networks for Self-Supervised RL](https://wang-kevin3290.github.io/scaling-crl): web · added 2025-12-13
-- [LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios](https://github.com/opendilab/LightZero): repo · added 2025-12-13
-- [Normalizing Flows are Capable Models for RL](https://arxiv.org/abs/2505.23527): paper · added 2025-12-13
-- [Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp.](https://github.com/rewarped/rewarped): repo · added 2025-12-12
+- [LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios](https://github.com/opendilab/LightZero): repo · added 2025-12-13 · ★1666 · [NeurIPS 2023 Spotlight] LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios (awesome MCTS)
+- [Normalizing Flows are Capable Models for RL](https://arxiv.org/abs/2505.23527): paper · added 2025-12-13 · Modern reinforcement learning (RL) algorithms have found success by using powerful probabilistic models, such as transformers, energy-based models, and diffusion/flow-based models.
+- [Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp.](https://github.com/rewarped/rewarped): repo · added 2025-12-12 · ★201 · Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp.
 - [Parallelised Q-Network for Continuous Action Spaces](https://mttga.github.io/posts/pqn_continuous/): blog · added 2025-11-16
-- [Tianshouis a reinforcement learning library based on pure PyTorch and Gymnasium](https://github.com/thu-ml/tianshou): repo · added 2025-11-10
-- [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models](https://arxiv.org/abs/2505.24864): paper · added 2025-11-07
-- [Training Critics via Flow-Matching for Scaling Compute In Value-Based RL](https://github.com/CMU-AIRe/floq): repo · added 2025-11-02
-- [Value Flows](https://arxiv.org/abs/2510.07650): paper · added 2025-11-02
-- [An interface library for RL post training with environments](https://github.com/meta-pytorch/OpenEnv): repo · added 2025-10-25 · also in: Model Training
-- [Democratizing Reinforcement Learning for LLMs](https://github.com/rllm-org/rllm): repo · added 2025-10-17
-- [Dual Goal Representations](https://arxiv.org/abs/2510.06714): paper · added 2025-10-17
-- [floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL](https://arxiv.org/abs/2509.06863): paper · added 2025-10-12
-- [Flow Matching Policy Gradients](https://arxiv.org/abs/2507.21053): paper · added 2025-10-12
+- [Tianshouis a reinforcement learning library based on pure PyTorch and Gymnasium](https://github.com/thu-ml/tianshou): repo · added 2025-11-10 · ★11064 · An elegant PyTorch deep reinforcement learning library.
+- [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models](https://arxiv.org/abs/2505.24864): paper · added 2025-11-07 · Recent advances in reasoning-centric language models have highlighted reinforcement learning (RL) as a promising method for aligning models with verifiable rewards.
+- [Training Critics via Flow-Matching for Scaling Compute In Value-Based RL](https://github.com/CMU-AIRe/floq): repo · added 2025-11-02 · ★48 · Code Release for floq: Training Critics via Flow-Matching for Scaling Compute In Value-Based RL
+- [Value Flows](https://arxiv.org/abs/2510.07650): paper · added 2025-11-02 · While most reinforcement learning methods today flatten the distribution of future returns to a single scalar value, distributional RL methods exploit the return distribution to provide stronger learning signals and to enable applications in exploration and safe RL.
+- [An interface library for RL post training with environments](https://github.com/openenv/OpenEnv): repo · added 2025-10-25 · ★2943 · An interface library for RL post training with environments. · also in: Model Training
+- [Democratizing Reinforcement Learning for LLMs](https://github.com/rllm-org/rllm): repo · added 2025-10-17 · ★5936 · Democratizing Reinforcement Learning for LLMs
+- [Dual Goal Representations](https://arxiv.org/abs/2510.06714): paper · added 2025-10-17 · In this work, we introduce dual goal representations for goal-conditioned reinforcement learning (GCRL).
+- [floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL](https://arxiv.org/abs/2509.06863): paper · added 2025-10-12 · A hallmark of modern large-scale machine learning techniques is the use of training objectives that provide dense supervision to intermediate computations, such as teacher forcing the next token in language models or denoising step-by-step in diffusion models.
+- [Flow Matching Policy Gradients](https://arxiv.org/abs/2507.21053): paper · added 2025-10-12 · Flow-based generative models, including diffusion models, excel at modeling continuous distributions in high-dimensional spaces. In this work, we introduce Flow Policy Optimization (FPO), a simple on-policy reinforcement learning algorithm that brings flow matching into the policy gradient framework…

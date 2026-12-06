@@ -1,6 +1,6 @@
 # AI Research & Development Links
 
-A curated, dated index of 1197 links for AI research and development (490 repositories, 322 papers, 198 web pages, 80 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1192 links for AI research and development (485 repositories, 322 papers, 198 web pages, 80 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
 
 **Search it in the browser:** [https://mat-yz-e.github.io/-/](https://mat-yz-e.github.io/-/)
 
@@ -12,7 +12,7 @@ A curated, dated index of 1197 links for AI research and development (490 reposi
 
 ## Models
 
-[3D](topics/3d.md) (33) · [Computer Vision](topics/computer-vision.md) (29) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (38) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (28) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
+[3D](topics/3d.md) (33) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (38) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (28) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
 
 ## Training & Inference
 
@@ -20,7 +20,7 @@ A curated, dated index of 1197 links for AI research and development (490 reposi
 
 ## Agents & Tools
 
-[Agents](topics/agents.md) (55) · [AI Software](topics/ai-software.md) (47) · [Computer Use](topics/computer-use.md) (6) · [Document Extraction](topics/document-extraction.md) (5) · [Knowledge Graphs](topics/knowledge-graphs.md) (4) · [Prompt Optimization](topics/prompt-optimization.md) (10) · [RAG](topics/rag.md) (12) · [Search](topics/search.md) (21) · [Tools](topics/tools.md) (13)
+[Agents](topics/agents.md) (54) · [AI Software](topics/ai-software.md) (46) · [Computer Use](topics/computer-use.md) (5) · [Document Extraction](topics/document-extraction.md) (5) · [Knowledge Graphs](topics/knowledge-graphs.md) (4) · [Prompt Optimization](topics/prompt-optimization.md) (10) · [RAG](topics/rag.md) (12) · [Search](topics/search.md) (21) · [Tools](topics/tools.md) (13)
 
 ## Evaluation & Safety
 
@@ -28,7 +28,7 @@ A curated, dated index of 1197 links for AI research and development (490 reposi
 
 ## AI for Science
 
-[AI Scientists & Research Agents](topics/ai-scientists-and-research-agents.md) (19) · [Biology](topics/biology.md) (38) · [Chemistry](topics/chemistry.md) (24) · [Drug Discovery](topics/drug-discovery.md) (3) · [Earth, Agriculture & Geo](topics/earth-agriculture-and-geo.md) (17) · [Engineering & Dynamics](topics/engineering-and-dynamics.md) (35) · [Finance](topics/finance.md) (1) · [Healthcare](topics/healthcare.md) (14) · [Materials](topics/materials.md) (4) · [Molecular Dynamics](topics/molecular-dynamics.md) (6) · [Neuroscience](topics/neuroscience.md) (1) · [PDEs & Simulation](topics/pdes-and-simulation.md) (34) · [Physics](topics/physics.md) (17)
+[AI Scientists & Research Agents](topics/ai-scientists-and-research-agents.md) (19) · [Biology](topics/biology.md) (37) · [Chemistry](topics/chemistry.md) (24) · [Drug Discovery](topics/drug-discovery.md) (3) · [Earth, Agriculture & Geo](topics/earth-agriculture-and-geo.md) (17) · [Engineering & Dynamics](topics/engineering-and-dynamics.md) (35) · [Finance](topics/finance.md) (1) · [Healthcare](topics/healthcare.md) (14) · [Materials](topics/materials.md) (4) · [Molecular Dynamics](topics/molecular-dynamics.md) (6) · [Neuroscience](topics/neuroscience.md) (1) · [PDEs & Simulation](topics/pdes-and-simulation.md) (34) · [Physics](topics/physics.md) (17)
 
 ## Robotics & Embodied
 
@@ -45,17 +45,17 @@ A curated, dated index of 1197 links for AI research and development (490 reposi
 ## Recently added
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
-- [LiteRT: Google's on-device runtime for high-performance ML & GenAI on edge platforms](https://github.com/google-ai-edge/LiteRT): repo · added 2026-12-06
+- [LiteRT: Google's on-device runtime for high-performance ML & GenAI on edge platforms](https://github.com/google-ai-edge/LiteRT): repo · added 2026-12-06 · ★3650 · LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
 - [Goedel-Prover-V3](https://princeton-pli.github.io/Goedel-Prover-V3/): web · added 2026-12-05
 - [Scalable AI](https://scalable-ai.eecs.berkeley.edu/F2026/): course · added 2026-12-02
-- [Laminar is an open-source observability platform purpose-built for AI agents.](https://github.com/lmnr-ai/lmnr): repo · added 2026-12-02
+- [Laminar is an open-source observability platform purpose-built for AI agents.](https://github.com/lmnr-ai/lmnr): repo · added 2026-12-02 · ★3555 · Laminar - open-source observability platform purpose-built for AI agents. YC S24.
 - [Dive into Deep Learning](https://d2l.ai/): book · added 2026-12-01
 - [Probability and Statistics for Data Science](https://www.ps4ds.net/): book · added 2026-11-30
 - [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key): blog · added 2026-11-30
-- [An embeddable, portable, branchable virtual machine to safely run Agents locally.](https://github.com/smol-machines/smolvm): repo · added 2026-11-30
-- [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30
-- [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26
-- [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24
+- [An embeddable, portable, branchable virtual machine to safely run Agents locally.](https://github.com/smol-machines/smolvm): repo · added 2026-11-30 · ★7307 · An embeddable, portable, branchable virtual machine to safely run Agents locally.
+- [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30 · Learning the continuous-time evolution of nonlinear dynamical systems relies on trajectory-based objectives, which require simulating the learned dynamics during training and backpropagating through the numerical scheme, at a cost that grows with the rollout horizon.
+- [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26 · ★516 · :sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research.
+- [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24 · ★2723 · eBPF-based security platform
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
 - [Neural operators for scientific machine learning](https://zenteiq-research.github.io/scirex/): web · added 2026-11-23
 - [Pre-QED: Environment Specifications for Agentic Verification](https://pre-qed.github.io/): web · added 2026-11-23

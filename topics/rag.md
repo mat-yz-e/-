@@ -2,15 +2,15 @@
 
 > Agents & Tools · 12 links, newest first · last added 2026-06-15 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation](https://github.com/StarTrail-org/PixelRAG): repo · added 2026-06-15
-- [RAGFlowis a leading open-source Retrieval-Augmented Generation](https://github.com/infiniflow/ragflow): repo · added 2026-03-09
-- [MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers](https://arxiv.org/abs/2601.00926): paper · added 2026-01-07
-- [CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning](https://github.com/apple/ml-clara): repo · added 2025-12-13
-- [RAG-Anything: All-in-One RAG Framework](https://github.com/HKUDS/RAG-Anything): repo · added 2025-11-17
-- [FlashRAG: A Python Toolkit for Efficient RAG Research](https://github.com/RUC-NLPIR/FlashRAG): repo · added 2025-11-02
-- [LATTICE: LLM-guided Hierarchical Retrieval](https://github.com/nilesh2797/lattice): repo · added 2025-11-02
-- [The no-nonsense ultra-light RAG pipeline that CHONKs, refines, and ships your texts](https://github.com/chonkie-inc/chonkie): repo · added 2025-11-02
-- [The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more](https://github.com/agentset-ai/agentset): repo · added 2025-11-02
-- [LangExtract is a Python library that uses LLMs to extract structured information](https://github.com/google/langextract): repo · added 2025-10-19
-- [PageIndex: Document Index for Vectorless, Reasoning-based RAG](https://github.com/VectifyAI/PageIndex): repo · added 2025-10-12
-- [REFRAG: Rethinking RAG based Decoding](https://arxiv.org/abs/2509.01092): paper · added 2025-10-12
+- [PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation](https://github.com/StarTrail-org/PixelRAG): repo · added 2026-06-15 · ★11435 · https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/
+- [RAGFlowis a leading open-source Retrieval-Augmented Generation](https://github.com/infiniflow/ragflow): repo · added 2026-03-09 · ★95215 · RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+- [MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers](https://arxiv.org/abs/2601.00926): paper · added 2026-01-07 · Modern enterprise retrieval systems must handle short, underspecified queries such as ``foreign transaction fee refund'' and ``recent check status''. In these cases, semantic nuance and metadata matter but per-query large language model (LLM) re-ranking and manual labeling are costly.
+- [CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning](https://github.com/apple-aiml-research/ml-clara): repo · added 2025-12-13 · ★1153
+- [RAG-Anything: All-in-One RAG Framework](https://github.com/HKUDS/RAG-Anything): repo · added 2025-11-17 · ★25486 · "RAG-Anything: All-in-One RAG Framework"
+- [FlashRAG: A Python Toolkit for Efficient RAG Research](https://github.com/RUC-NLPIR/FlashRAG): repo · added 2025-11-02 · ★3626 · ⚡FlashRAG: A Python Toolkit for Efficient RAG Research (WWW2025 Resource)
+- [LATTICE: LLM-guided Hierarchical Retrieval](https://github.com/nilesh2797/llm-guided-hierarchical-search): repo · added 2025-11-02 · ★41 · LATTICE turns retrieval into an LLM-driven navigation problem over a semantic scaffold
+- [The no-nonsense ultra-light RAG pipeline that CHONKs, refines, and ships your texts](https://github.com/feyninc/chonkie): repo · added 2025-11-02 · ★4860 · 🦛 CHONK docs with Chonkie ✨ — The lightweight ingestion library for fast, efficient and robust RAG pipelines
+- [The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more](https://github.com/agentset-ai/agentset): repo · added 2025-11-02 · ★2137 · The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more.
+- [LangExtract is a Python library that uses LLMs to extract structured information](https://github.com/google/langextract): repo · added 2025-10-19 · ★39492 · A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [PageIndex: Document Index for Vectorless, Reasoning-based RAG](https://github.com/VectifyAI/PageIndex): repo · added 2025-10-12 · ★40885 · 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
+- [REFRAG: Rethinking RAG based Decoding](https://arxiv.org/abs/2509.01092): paper · added 2025-10-12 · Large Language Models (LLMs) have demonstrated remarkable capabilities in leveraging extensive external knowledge to enhance responses in multi-turn and agentic applications, such as retrieval-augmented generation (RAG).

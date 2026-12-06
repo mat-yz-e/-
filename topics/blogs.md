@@ -10,7 +10,7 @@
 - [A Hitchhiker’s Guide to ML Training Infrastructure](https://www.sei.cmu.edu/blog/a-hitchhikers-guide-to-ml-training-infrastructure/): blog · added 2026-06-08
 - [Inside the Transformer: The Life of a Token](https://www.aleksagordic.com/blog/transformer): blog · added 2026-05-29
 - [An Intuitive Introduction to Flow-Based Language Generation](https://flow-based-llms.github.io/): blog · added 2026-04-24
-- [Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2504.12501): paper · added 2026-04-10
+- [Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2504.12501): paper · added 2026-04-10 · Reinforcement learning from human feedback (RLHF) has become a crucial tool to build the latest machine learning systems at scale. The field grew around the core methods of RLHF into today's broader suite of post-training techniques.
 - [Optimizers and ODEs](https://jiha-kim.github.io/posts/optimizers-and-odes/): blog · added 2026-03-30
 - [Quantization from the ground up](https://ngrok.com/blog/quantization): blog · added 2026-03-29 · also in: Quantization
 - [JAX-LM: Language Modelling and Distributed Training in JAX](https://www.chuyishang.com/blog/2026/jax-lm/): blog · added 2026-03-27

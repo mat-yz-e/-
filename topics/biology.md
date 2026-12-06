@@ -1,42 +1,41 @@
 # Biology
 
-> AI for Science · 38 links, newest first · last added 2026-10-31 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> AI for Science · 37 links, newest first · last added 2026-10-31 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [BioEmu2 A foundation model for biomolecular structure and dynamics](https://github.com/microsoft/bioemu2): repo · added 2026-10-31
+- [BioEmu2 A foundation model for biomolecular structure and dynamics](https://github.com/microsoft/bioemu2): repo · added 2026-10-31 · ★564
 - [RFD4-Proteina](https://rfd4-proteina.org/#recycling-examples): web · added 2026-10-22
-- [Gen-COMPAS](https://github.com/Tangcyu/Gen-COMPAS): repo · added 2026-09-22
-- [Few-step Cofolding with All-Atom Flow Maps](https://arxiv.org/abs/2606.08375): paper · added 2026-06-15
+- [Gen-COMPAS](https://github.com/Tangcyu/Gen-COMPAS): repo · added 2026-09-22 · ★92 · The scripts for Gen-COMPAS framework
+- [Few-step Cofolding with All-Atom Flow Maps](https://arxiv.org/abs/2606.08375): paper · added 2026-06-15 · All-atom generative modeling of 3D biomolecular complexes has emerged as the dominant paradigm for predicting the structure of proteins and protein-ligand systems.
 - [The fastest open-source foundation model for DNA](https://huggingface.co/spaces/HuggingFaceBio/carbon-demo): demo · added 2026-05-20
 - [Mechanisms of AI Protein Folding in ESMFold](https://folding.baulab.info/): web · added 2026-04-19
 - [Teaching AI to Invent Enzymes Nature Never Imagined](https://disco-design.github.io/): web · added 2026-04-15
-- [BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning](https://github.com/bowang-lab/BioReason-Pro): repo · added 2026-04-15
+- [BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning](https://github.com/bowang-lab/BioReason-Pro): repo · added 2026-04-15 · ★132 · BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning
 - [Co-designing sequence and structure of functional de novo enzymes with EnzyGen2](https://www.biorxiv.org/content/10.64898/2026.03.02.709205v2.full.pdf): paper · added 2026-04-07
-- [Feynman-Kac steering for controllable protein diffusion](https://github.com/ErikHartman/FK-RFdiffusion): repo · added 2026-04-07
+- [Feynman-Kac steering for controllable protein diffusion](https://github.com/ErikHartman/FK-RFdiffusion): repo · added 2026-04-07 · ★39 · Feynman-Kac steering for controllable protein diffusion
 - [AI protein design for everyone](https://evedesign.bio/): web · added 2026-04-01
-- [CellVoyager](https://github.com/zou-group/CellVoyager): repo · added 2026-03-18
-- [Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute](https://github.com/NVIDIA-Digital-Bio/Proteina-Complexa): repo · added 2026-03-17
+- [CellVoyager](https://github.com/zou-group/CellVoyager): repo · added 2026-03-18 · ★278
+- [Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute](https://github.com/NVIDIA-BioNeMo/Proteina-Complexa): repo · added 2026-03-17 · ★473 · Generative model for protein binder design for protein and small molecule targets. Combines a pretrained flow-based generative model (built on La-Proteina) with inference-time optimization.
 - [Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles](https://www.biorxiv.org/content/10.64898/2026.03.02.708991v2): paper · added 2026-03-16
-- [ProteinEBM](https://github.com/jproney/ProteinEBM): repo · added 2026-03-16
+- [ProteinEBM](https://github.com/jproney/ProteinEBM): repo · added 2026-03-16 · ★162
 - [PerturbGen predicts how gene perturbations reshape cell fate across development, disease, and engineered systems](https://cellatlas.io/perturbgen#datasets): web · added 2026-03-14
 - [Hematopoiesis Manifold Viewer](https://biodyn-ai.github.io/hema-manifold/): web · added 2026-03-14
-- [LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists](https://github.com/wu-yc/LabClaw): repo · added 2026-03-10 · also in: AI Scientists & Research Agents
-- [BAGEL: Protein Engineering via Exploration of an Energy Landscape](https://github.com/softnanolab/bagel): repo · added 2026-03-07
-- [Protein Diffusion Models as Statistical Potentials](https://github.com/AI-Universeity/AI-Track): repo · added 2026-03-02
-- [AlphaGenome Research](https://github.com/google-deepmind/alphagenome_research): repo · added 2026-01-29
+- [LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists](https://github.com/wu-yc/LabClaw): repo · added 2026-03-10 · ★1072 · LabClaw – Operating Layer for LabOS (Stanford-Princeton AI Co-Scientists) · also in: AI Scientists & Research Agents
+- [BAGEL: Protein Engineering via Exploration of an Energy Landscape](https://github.com/softnanolab/bagel): repo · added 2026-03-07 · ★149 · Protein Engineering via Exploration of an Energy Landscape
+- [Protein Diffusion Models as Statistical Potentials](https://github.com/mat-yz-e/-): repo · added 2026-03-02 · ★0
+- [AlphaGenome Research](https://github.com/google-deepmind/alphagenome_research): repo · added 2026-01-29 · ★942 · Research code accompanying AlphaGenome
 - [Training a discrete diffusion model on biological sequences](https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb): demo · added 2026-01-22
-- [squidiff: Predicting cellular development and responses to perturbations using a diffusion model](https://github.com/siyuh/Squidiff): repo · added 2026-01-18
-- [SeedFold: Scaling Biomolecular Structure Prediction](https://arxiv.org/abs/2512.24354): paper · added 2026-01-03
+- [squidiff: Predicting cellular development and responses to perturbations using a diffusion model](https://github.com/siyuh/Squidiff): repo · added 2026-01-18 · ★194
+- [SeedFold: Scaling Biomolecular Structure Prediction](https://arxiv.org/abs/2512.24354): paper · added 2026-01-03 · Highly accurate biomolecular structure prediction is a key component of developing biomolecular foundation models, and one of the most critical aspects of building foundation models is identifying the recipes for scaling the model.
 - [A DNA language model based on multispecies alignment predicts the effects of genome-wide variants](https://www.nature.com/articles/s41587-024-02511-w): paper · added 2025-12-17
-- [Protein design with Foundry](https://github.com/RosettaCommons/foundry): repo · added 2025-12-13
 - [BoltzGen: Toward Universal Binder Design](https://boltz.bio/boltzgen): web · added 2025-11-02
-- [OpenFold3-preview](https://github.com/aqlaboratory/openfold-3): repo · added 2025-11-02
-- [Umol - Universal molecular framework](https://github.com/patrickbryant1/Umol): repo · added 2025-10-25
-- [Cell2Sentence: Teaching Large Language Models the Language of Biology](https://github.com/vandijklab/cell2sentence): repo · added 2025-10-16
+- [OpenFold3-preview](https://github.com/aqlaboratory/openfold-3): repo · added 2025-11-02 · ★944 · A fully open source biomolecular structure prediction model based on AlphaFold3
+- [Umol - Universal molecular framework](https://github.com/patrickbryant1/Umol): repo · added 2025-10-25 · ★242 · Protein-ligand structure prediction
+- [Cell2Sentence: Teaching Large Language Models the Language of Biology](https://github.com/vandijklab/cell2sentence): repo · added 2025-10-16 · ★904 · Cell2Sentence: Teaching Large Language Models the Language of Biology
 - [ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design](https://www.pnas.org/doi/10.1073/pnas.2408737122): paper · added 2025-10-15
 - [Enzyme specificity prediction using cross attention graph neural networks](https://www.nature.com/articles/s41586-025-09697-2): paper · added 2025-10-15
-- [Let Physics Guide Your Protein Flows: Topology-aware Unfolding and Generation](https://arxiv.org/abs/2509.25379v1): paper · added 2025-10-15
+- [Let Physics Guide Your Protein Flows: Topology-aware Unfolding and Generation](https://arxiv.org/abs/2509.25379v1): paper · added 2025-10-15 · Protein structure prediction and folding are fundamental to understanding biology, with recent deep learning advances reshaping the field. Diffusion-based generative models have revolutionized protein design, enabling the creation of novel proteins.
 - [Molecular Simulations: The Fun Way to Predict Binding Affinity](https://blog.litefold.ai/mds): blog · added 2025-10-12
 - [How to go with the flow: flow matching in bioinformatics and computational biology](https://amorehead.github.io/assets/pdf/How_to_go_with_the_flow__flow_matching_in_bioinformatics_and_computational_biology.pdf): paper · added 2025-10-12
-- [Open-Source Neural Networks for Biomolecular Tasks](https://github.com/RosettaCommons/modelforge): repo · added 2025-10-12
-- [SO3krates and Universal Pairwise Force Field for Molecular Simulation](https://github.com/general-molecular-simulations/so3lr): repo · added 2025-10-12
-- [Transferable Generative Models Bridge Femtosecond to Nanosecond Time-Step Molecular Dynamics](https://arxiv.org/abs/2510.07589): paper · added 2025-10-11
+- [Open-Source Neural Networks for Biomolecular Tasks](https://github.com/RosettaCommons/foundry): repo · added 2025-10-12 · ★1066 · Central repository for biomolecular foundation models with shared trainers and pipeline components
+- [SO3krates and Universal Pairwise Force Field for Molecular Simulation](https://github.com/general-molecular-simulations/so3lr): repo · added 2025-10-12 · ★304 · SO3LR Tauri: machine-learned force fields for reactive (bio)molecular simulations, from H to At
+- [Transferable Generative Models Bridge Femtosecond to Nanosecond Time-Step Molecular Dynamics](https://arxiv.org/abs/2510.07589): paper · added 2025-10-11 · Understanding molecular structure, dynamics, and reactivity requires bridging processes that occur across widely separated time scales.
