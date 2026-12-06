@@ -1,0 +1,50 @@
+name: pages
+
+# Publishes the search page (index.html), links.json, llms.txt and the topic pages to
+# https://mat-yz-e.github.io/-/ . Needs Settings > Pages > Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths: ["index.html", "links.json", "scripts/build.py", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the Pages settings
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+      - name: Rebuild the pages from links.json
+        run: python3 scripts/validate.py && python3 scripts/build.py
+      - name: Collect the public files
+        run: |
+          mkdir _site
+          cp -r index.html links.json llms.txt llms-full.txt README.md AGENTS.md .nojekyll topics _site/
+          echo "Site files: $(find _site -type f | wc -l)"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -3,7 +3,7 @@
 These are repository settings that only the owner can change. Everything else runs by itself.
 
 1. **Let the weekly job open pull requests.** Settings → Actions → General → Workflow permissions: choose **Read and write permissions** and tick **Allow GitHub Actions to create and approve pull requests**. Until then, the weekly job still does its work, puts the result on the branch `bot/weekly-enrich`, and links to it in the run summary.
-2. **Publish the search page.** Settings → Pages → Build and deployment → Source: **Deploy from a branch**, Branch: **main**, folder **/ (root)**. The page appears at https://mat-yz-e.github.io/-/ within a few minutes, and `llms.txt` and `links.json` are served from the same address.
+2. **Publish the search page.** Settings → Pages → Build and deployment → Source: **GitHub Actions** (not "Deploy from a branch"). The `pages` workflow then publishes the site on every push to `main`; to publish right away, open Actions → **pages** → **Run workflow**. The page appears at https://mat-yz-e.github.io/-/, and `llms.txt` and `links.json` are served from the same address.
 3. **Describe the repo** (gear icon next to "About" on the repo's front page):
    - Description: *Curated, dated index of ~1,200 AI research links (papers, repos, courses, tools), strongest in AI for science. Agent-ready: links.json, llms.txt, AGENTS.md.*
    - Website: https://mat-yz-e.github.io/-/
