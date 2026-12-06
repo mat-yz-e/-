@@ -1,0 +1,75 @@
+name: add-link
+
+# Handles the "Add a link" issue form: adds the links to links.json, rebuilds the pages,
+# commits to main, publishes the site, then replies on the issue and closes it.
+# Only issues opened by the repository owner are processed.
+
+on:
+  issues:
+    types: [opened, reopened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: add-link
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: startsWith(github.event.issue.title, 'Add link') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+
+      - name: Add the links
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}   # passed as data, never run as code
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          python scripts/add.py --from-issue > report.md 2> errors.txt
+          code=$?
+          cat errors.txt >&2
+          if [ "$code" -ne 0 ] && [ ! -s report.md ]; then cat errors.txt > report.md; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push
+        if: steps.add.outputs.code == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add links.json README.md llms.txt llms-full.txt topics .github/ISSUE_TEMPLATE
+          if git diff --cached --quiet; then echo "Nothing new to add." >> report.md; exit 0; fi
+          git commit -m "Add links from #${{ github.event.issue.number }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "pushed=1" >> "$GITHUB_ENV"
+
+      - name: Publish the site
+        if: env.pushed == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run pages.yml --ref main
+
+      - name: Reply on the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+          OK: ${{ steps.add.outputs.code == '0' }}
+        run: |
+          [ -s report.md ] || echo "Something went wrong before the links were read; see the workflow run." > report.md
+          if [ "$OK" = "true" ]; then
+            { cat report.md; echo; echo "The site updates in a minute or two: https://mat-yz-e.github.io/-/"; } > reply.md
+            gh issue comment "$NUMBER" --body-file reply.md
+            gh issue close "$NUMBER"
+          else
+            { cat report.md; echo; echo "Nothing was added. Edit the issue, then close and reopen it to try again."; } > reply.md
+            gh issue comment "$NUMBER" --body-file reply.md
+          fi

@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    paths: ["index.html", "links.json", "scripts/build.py", ".github/workflows/pages.yml"]
+    paths: ["index.html", "links.json", "scripts/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:

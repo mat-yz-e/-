@@ -9,8 +9,9 @@ A curated, dated index of AI research and development links (papers, repositorie
 | Path | What it is | Edit by hand? |
 |---|---|---|
 | `links.json` | All links as data (schema below) | yes |
-| `topics/*.md`, `README.md`, `llms.txt`, `llms-full.txt` | Rendered pages for people and agents | no, run `scripts/build.py` |
+| `topics/*.md`, `README.md`, `llms.txt`, `llms-full.txt`, `.github/ISSUE_TEMPLATE/add-link.yml` | Rendered pages for people and agents, and the "Add a link" issue form | no, run `scripts/build.py` |
 | `index.html` | Searchable web page over `links.json`, published with GitHub Pages | yes |
+| `scripts/add.py` | Add links: fills in id, type, section, date, title and summary, then validates and rebuilds | |
 | `scripts/query.py` | Search the index | |
 | `scripts/validate.py` | Schema and duplicate checks | |
 | `scripts/build.py` | Render the pages from `links.json` | |
@@ -21,10 +22,13 @@ A curated, dated index of AI research and development links (papers, repositorie
 | `SETUP.md` | One-time repository setup for the maintainer | |
 | `.github/workflows/links.yml` | Checks pull requests, rebuilds pages on push, weekly enrichment and link check | |
 | `.github/workflows/pages.yml` | Publishes the site to GitHub Pages on every push to `main` | |
+| `.github/workflows/add-link.yml` | Turns the maintainer's "Add a link" issues into commits on `main` | |
 
 ## Commands
 
 ```bash
+python scripts/add.py <url> [<url> ...] --topic "World Models" [--why "maintainer's note"]   # add links
+python scripts/add.py --list-topics
 python scripts/validate.py                       # must print "0 errors"
 python scripts/build.py                          # regenerate pages after any change to links.json
 python scripts/query.py "world model" robot      # each argument is one term; all must match
@@ -58,11 +62,11 @@ Python 3.10+, standard library only. Search ignores case, hyphens and a plural "
 
 ## Adding or changing links
 
-1. **Search before adding** (`query.py` with a distinctive title word or the repo name). If the link exists and belongs under another topic too, append that topic to its `topics` instead of adding a second entry. `validate.py` rejects duplicate URLs.
-2. Fill every required field. Use today's date for `added`. Pick `type` from the list above.
+1. **Use `scripts/add.py`.** It checks for duplicates (a known URL only gains the new topic), fills every required field, fetches the title and summary, then runs `validate.py` and `build.py`. Edit `links.json` by hand only to fix an entry, and then run both scripts yourself.
+2. If you add an entry by hand: fill every required field, use today's date for `added`, and pick `type` from the list above.
 3. Use an existing topic. Add a new topic to `sections` only when at least three links will use it.
 4. Leave `why` as `null` unless the maintainer gave you the note. Do not write curator notes in their voice.
-5. Run `validate.py`, then `build.py`, and commit `links.json` together with the regenerated files. Open a pull request unless the maintainer told you to push to `main`.
+5. Commit `links.json` together with the regenerated files. Open a pull request unless the maintainer told you to push to `main`. (Links the maintainer submits through the "Add a link" issue form are committed to `main` by the `add-link` workflow.)
 
 ## Rules
 
