@@ -1,13 +1,14 @@
 name: pages
 
-# Publishes the search page (index.html), links.json, llms.txt and the topic pages to
-# https://mat-yz-e.github.io/-/ . Needs Settings > Pages > Source: "GitHub Actions".
+# Builds the lab website (scripts/build_site.py: lab.json + links.json + site/) and publishes it,
+# with links.json, llms.txt and the topic pages, to https://mat-yz-e.github.io/-/ .
+# Needs Settings > Pages > Source: "GitHub Actions".
 
 on:
   push:
     branches: [main]
   pull_request:
-    paths: ["index.html", "links.json", "scripts/**", ".github/workflows/pages.yml"]
+    paths: ["lab.json", "links.json", "site/**", "scripts/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -27,13 +28,10 @@ jobs:
       - name: Read the Pages settings
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6
-      - name: Rebuild the pages from links.json
+      - name: Rebuild the library pages from links.json
         run: python3 scripts/validate.py && python3 scripts/build.py
-      - name: Collect the public files
-        run: |
-          mkdir _site
-          cp -r index.html links.json llms.txt llms-full.txt README.md AGENTS.md .nojekyll topics _site/
-          echo "Site files: $(find _site -type f | wc -l)"
+      - name: Build the website from lab.json, links.json and site/
+        run: python3 scripts/build_site.py _site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
