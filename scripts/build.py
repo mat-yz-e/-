@@ -87,7 +87,7 @@ def main():
           "**Using it with an AI agent:** point the agent at this repo. "
           "[`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, "
           "[`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it "
-          "(for example `python scripts/query.py \"flow matching\" protein --pack`).", ""]
+          "(for example `python scripts/query.py \"molecular dynamics\" protein --any --pack`).", ""]
     for s, ts in sections:
         rd += [f"## {s}", ""]
         rd += [" · ".join(f"[{t}](topics/{slug(t)}.md) ({len(by_topic[t])})" for t in ts), ""]

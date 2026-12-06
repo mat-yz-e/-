@@ -22,7 +22,7 @@
 - [bloom: An Open Source Tool for Automated Behavior Evaluation of LLMs](https://github.com/safety-research/bloom): repo · added 2025-12-22 · ★1432 · bloom - evaluate any behavior immediately 🌸🌱
 - [Evaluating chain-of-thought monitorability](https://openai.com/index/evaluating-chain-of-thought-monitorability/): web · added 2025-12-20
 - [A Rosetta Stone for AI benchmarks](https://epoch.ai/blog/a-rosetta-stone-for-ai-benchmarks): blog · added 2025-12-12
-- [State of the Art](https://www.alphaxiv.org/state-of-the-art): web · added 2025-12-11
+- [State of the Art](https://www.alphaxiv.org/state-of-the-art): web · added 2025-12-11 · DEAD LINK · Returned 404 in the link check of 2026-12-06 (alphaXiv State of the Art page); no replacement found yet.
 - [Measuring what Matters: Construct Validity in Large Language Model Benchmarks](https://oxrml.com/measuring-what-matters/): web · added 2025-11-10
 - [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://github.com/CSU-JPG/VCode/tree/main): repo · added 2025-11-08
 - [Open Evals](https://open-evals.com/): web · added 2025-11-02

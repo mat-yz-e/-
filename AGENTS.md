@@ -25,7 +25,7 @@ A curated, dated index of AI research and development links (papers, repositorie
 ```bash
 python scripts/validate.py                       # must print "0 errors"
 python scripts/build.py                          # regenerate pages after any change to links.json
-python scripts/query.py "flow matching" protein  # each argument is one term; all must match
+python scripts/query.py "world model" robot      # each argument is one term; all must match
 python scripts/query.py diffusion memorization --any --pack --limit 30   # starter pack by slot
 python scripts/query.py --topic "World Models" --since 2026-09           # what's new in a topic
 python scripts/query.py koopman --json           # machine-readable results

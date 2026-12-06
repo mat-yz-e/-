@@ -6,10 +6,16 @@ Resolved since the import:
 - 21 of the 23 titles derived from URLs replaced with the pages' real titles.
 - OSGym: the code repository was removed, so the entry now links the paper (arXiv 2511.11672).
 - "Cursor for Minecraft": the real link is Steve (github.com/YuvDwi/Steve), added under Games.
-- The two remaining dead repos (math-inc/OpenGauss, AI-Universeity/Books) have no public replacement; kept with `status: dead` and a note.
+- "Protein Diffusion Models as Statistical Potentials" pointed at github.com/AI-Universeity/AI-Track (now this repository); it now links the bioRxiv paper.
+- Four wiki blocks held two unrelated links under one title; the second link of each is now its own entry: Hunyuan3D 2.1, kernel-oagi, T5Gemma 2, and Goodfire's "Interpreting Inkling 2 Mini".
+- The first enrichment found 41 renamed repositories; 5 of them now share a URL with another entry and were merged (old URLs kept in `alt_urls`).
+- Link check: four pages that moved now point to their stable homes (OpenAI Cookbook, and the arXiv papers for The Trojan Knowledge, CLTR's scheming report and FluidGym).
+
+Marked dead, with a note on each entry: math-inc/OpenGauss, AI-Universeity/Books, the alphaXiv State of the Art page, a notebook in the InstaDeepAI/ntv3 Space, and the "A short note on optimizing NNs" blog post.
 
 Still open (run `python scripts/validate.py` to list them):
 - 2 titles to confirm: a LinkedIn post that cannot be fetched, and a dunya.com gallery whose title was restored from its URL.
+- A few sites failed the link check with connection or certificate errors (blog.litefold.ai, devlogs.xyz, open-evals.com, teichai.com, mkmol.sh); the weekly check will show whether that lasts.
 
 The rest of this file is the original import log.
 

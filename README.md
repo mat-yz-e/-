@@ -1,10 +1,10 @@
 # AI Research & Development Links
 
-A curated, dated index of 1192 links for AI research and development (485 repositories, 322 papers, 198 web pages, 80 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1193 links for AI research and development (486 repositories, 326 papers, 194 web pages, 81 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
 
 **Search it in the browser:** [https://mat-yz-e.github.io/-/](https://mat-yz-e.github.io/-/)
 
-**Using it with an AI agent:** point the agent at this repo. [`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, [`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it (for example `python scripts/query.py "flow matching" protein --pack`).
+**Using it with an AI agent:** point the agent at this repo. [`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, [`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it (for example `python scripts/query.py "molecular dynamics" protein --any --pack`).
 
 ## Foundations & Methods
 
@@ -12,7 +12,7 @@ A curated, dated index of 1192 links for AI research and development (485 reposi
 
 ## Models
 
-[3D](topics/3d.md) (33) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (38) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (28) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
+[3D](topics/3d.md) (34) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (34) · [LLMs](topics/llms.md) (40) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (28) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
 
 ## Training & Inference
 
@@ -20,11 +20,11 @@ A curated, dated index of 1192 links for AI research and development (485 reposi
 
 ## Agents & Tools
 
-[Agents](topics/agents.md) (54) · [AI Software](topics/ai-software.md) (46) · [Computer Use](topics/computer-use.md) (5) · [Document Extraction](topics/document-extraction.md) (5) · [Knowledge Graphs](topics/knowledge-graphs.md) (4) · [Prompt Optimization](topics/prompt-optimization.md) (10) · [RAG](topics/rag.md) (12) · [Search](topics/search.md) (21) · [Tools](topics/tools.md) (13)
+[Agents](topics/agents.md) (54) · [AI Software](topics/ai-software.md) (46) · [Computer Use](topics/computer-use.md) (6) · [Document Extraction](topics/document-extraction.md) (5) · [Knowledge Graphs](topics/knowledge-graphs.md) (4) · [Prompt Optimization](topics/prompt-optimization.md) (10) · [RAG](topics/rag.md) (12) · [Search](topics/search.md) (21) · [Tools](topics/tools.md) (13)
 
 ## Evaluation & Safety
 
-[Benchmarks & Evaluation](topics/benchmarks-and-evaluation.md) (31) · [Human & AI](topics/human-and-ai.md) (2) · [Interpretability](topics/interpretability.md) (12) · [Security](topics/security.md) (17) · [Trustworthiness & Hallucination](topics/trustworthiness-and-hallucination.md) (11) · [Verification & Formal Methods](topics/verification-and-formal-methods.md) (22)
+[Benchmarks & Evaluation](topics/benchmarks-and-evaluation.md) (31) · [Human & AI](topics/human-and-ai.md) (2) · [Interpretability](topics/interpretability.md) (13) · [Security](topics/security.md) (17) · [Trustworthiness & Hallucination](topics/trustworthiness-and-hallucination.md) (11) · [Verification & Formal Methods](topics/verification-and-formal-methods.md) (22)
 
 ## AI for Science
 
@@ -58,7 +58,7 @@ A curated, dated index of 1192 links for AI research and development (485 reposi
 - [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24 · ★2723 · eBPF-based security platform
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
 - [Neural operators for scientific machine learning](https://zenteiq-research.github.io/scirex/): web · added 2026-11-23
-- [Pre-QED: Environment Specifications for Agentic Verification](https://pre-qed.github.io/): web · added 2026-11-23
+- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title.
 
 ## Adding a link
 

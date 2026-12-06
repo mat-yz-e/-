@@ -1,7 +1,8 @@
 # Interpretability
 
-> Evaluation & Safety · 12 links, newest first · last added 2026-05-27 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Evaluation & Safety · 13 links, newest first · last added 2026-11-23 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
+- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title. · also in: LLMs
 - [Parameter Decomposition](https://github.com/goodfire-ai/param-decomp): repo · added 2026-05-27 · ★159 · Parameter Decomposition
 - [Neuronpedia is an opensource interpretability platform](https://www.neuronpedia.org/): web · added 2026-05-10
 - [The Neural Geometry Series](https://www.goodfire.ai/research/neural-geometry#): web · added 2026-05-10

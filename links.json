@@ -463,12 +463,25 @@
    "summary": "[ICML 2026] WorldMirror: Fast and Universal 3D reconstruction model for versatile tasks",
    "status": "ok",
    "repo": "Tencent-Hunyuan/HunyuanWorld-Mirror",
-   "alt_urls": [
-    "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1"
-   ],
    "stars": 1242,
    "archived": false,
    "last_push": "2026-11-25"
+  },
+  {
+   "id": "gh:tencent-hunyuan/hunyuan3d-2.1",
+   "title": "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
+   "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+   "type": "repo",
+   "section": "Models",
+   "topics": [
+    "3D"
+   ],
+   "added": "2025-12-29",
+   "why": null,
+   "summary": null,
+   "status": "ok",
+   "repo": "Tencent-Hunyuan/Hunyuan3D-2.1",
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
   },
   {
    "id": "url:2fd9582b1e",
@@ -2881,7 +2894,8 @@
    "added": "2025-12-11",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "dead",
+   "note": "Returned 404 in the link check of 2026-12-06 (alphaXiv State of the Art page); no replacement found yet."
   },
   {
    "id": "url:55c7608622",
@@ -3332,25 +3346,19 @@
    "last_push": "2026-10-28"
   },
   {
-   "id": "gh:ai-universeity/ai-track",
+   "id": "url:e3013ff93a",
    "title": "Protein Diffusion Models as Statistical Potentials",
-   "url": "https://github.com/mat-yz-e/-",
-   "type": "repo",
+   "url": "https://www.biorxiv.org/content/10.64898/2025.12.09.693073",
+   "type": "paper",
    "section": "AI for Science",
    "topics": [
     "Biology"
    ],
    "added": "2026-03-02",
    "why": null,
-   "summary": null,
    "status": "ok",
-   "repo": "mat-yz-e/-",
-   "alt_urls": [
-    "https://github.com/AI-Universeity/AI-Track"
-   ],
-   "stars": 0,
-   "archived": false,
-   "last_push": "2026-12-06"
+   "summary": null,
+   "note": "The old wiki linked github.com/AI-Universeity/AI-Track (now this repository) by mistake; this is the paper by Roney, Ou and Ovchinnikov. Code: ProteinEBM."
   },
   {
    "id": "gh:google-deepmind/alphagenome_research",
@@ -3382,7 +3390,8 @@
    "added": "2026-01-22",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "dead",
+   "note": "Returned 404 in the link check of 2026-12-06 (notebook path in the InstaDeepAI/ntv3 Space); no replacement found yet."
   },
   {
    "id": "gh:siyuh/squidiff",
@@ -3894,7 +3903,8 @@
    "added": "2025-12-29",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "dead",
+   "note": "Returned 404 in the link check of 2026-12-06 (blog post); no replacement found yet."
   },
   {
    "id": "url:abdea9394e",
@@ -5112,12 +5122,27 @@
    "summary": "Training computer use agents requires full-featured OS sandboxes with GUI environments, which consume substantial hardware resources as the number of sandboxes scales.",
    "status": "ok",
    "alt_urls": [
-    "https://github.com/onkernel/kernel-oagi",
     "https://github.com/agiopen-org/osgym"
    ],
    "arxiv": "2511.11672",
    "note": "The code repository (agiopen-org/osgym) has been removed; this links the paper.",
    "published": "2025-11-11"
+  },
+  {
+   "id": "gh:onkernel/kernel-oagi",
+   "title": "kernel-oagi: OpenAGI's Lux computer-use models on Kernel serverless browsers",
+   "url": "https://github.com/onkernel/kernel-oagi",
+   "type": "repo",
+   "section": "Agents & Tools",
+   "topics": [
+    "Computer Use"
+   ],
+   "added": "2025-12-03",
+   "why": null,
+   "summary": null,
+   "status": "ok",
+   "repo": "onkernel/kernel-oagi",
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
   },
   {
    "id": "gh:microsoft/fara",
@@ -6943,10 +6968,10 @@
    "status": "ok"
   },
   {
-   "id": "url:8ad28478ad",
+   "id": "arxiv:2601.15015",
    "title": "Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control",
-   "url": "https://safe-autonomous-systems.github.io/fluidgym/",
-   "type": "web",
+   "url": "https://arxiv.org/abs/2601.15015",
+   "type": "paper",
    "section": "AI for Science",
    "topics": [
     "Engineering & Dynamics"
@@ -6954,7 +6979,12 @@
    "added": "2026-05-29",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "ok",
+   "alt_urls": [
+    "https://safe-autonomous-systems.github.io/fluidgym/"
+   ],
+   "arxiv": "2601.15015",
+   "note": "The FluidGym project page moved with the repository; linking the paper (ICML 2026)."
   },
   {
    "id": "url:d5109839e1",
@@ -10183,9 +10213,9 @@
    "last_push": "2026-12-04"
   },
   {
-   "id": "url:5769eb73a4",
+   "id": "url:9b44a1e86b",
    "title": "Temporal Agents with Knowledge Graphs",
-   "url": "https://cookbook.openai.com/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents_with_knowledge_graphs",
+   "url": "https://developers.openai.com/cookbook/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents",
    "type": "web",
    "section": "Agents & Tools",
    "topics": [
@@ -10194,7 +10224,11 @@
    "added": "2025-11-01",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "ok",
+   "alt_urls": [
+    "https://cookbook.openai.com/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents_with_knowledge_graphs"
+   ],
+   "note": "The OpenAI Cookbook moved to developers.openai.com; old URL kept in alt_urls."
   },
   {
    "id": "url:c725767d8d",
@@ -10222,10 +10256,23 @@
    "added": "2026-11-23",
    "why": null,
    "summary": null,
+   "status": "ok"
+  },
+  {
+   "id": "url:46298749a3",
+   "title": "Interpreting Inkling 2 Mini (Goodfire)",
+   "url": "https://www.goodfire.com/research/interpreting-inkling-2-mini/",
+   "type": "blog",
+   "section": "Models",
+   "topics": [
+    "LLMs",
+    "Interpretability"
+   ],
+   "added": "2026-11-23",
+   "why": null,
+   "summary": null,
    "status": "ok",
-   "alt_urls": [
-    "https://www.goodfire.com/research/interpreting-inkling-2-mini/"
-   ]
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
   },
   {
    "id": "arxiv:2610.28559",
@@ -10503,10 +10550,22 @@
    "added": "2025-12-20",
    "why": null,
    "summary": null,
+   "status": "ok"
+  },
+  {
+   "id": "url:bd0ee9bc45",
+   "title": "T5Gemma 2: The next generation of encoder-decoder models",
+   "url": "https://blog.google/technology/developers/t5gemma-2/",
+   "type": "blog",
+   "section": "Models",
+   "topics": [
+    "LLMs"
+   ],
+   "added": "2025-12-20",
+   "why": null,
+   "summary": null,
    "status": "ok",
-   "alt_urls": [
-    "https://blog.google/technology/developers/t5gemma-2/"
-   ]
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
   },
   {
    "id": "url:51d8cbf591",
@@ -13391,7 +13450,10 @@
    "added": "2025-10-13",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "ok",
+   "alt_urls": [
+    "https://engineering.unm.edu/news/2025/09/ai-tensor-network-based-computational-framework-cracks-a-100-year-old-physics-challenge.html"
+   ]
   },
   {
    "id": "gh:flowsnr/general-physics-transformer",
@@ -16558,10 +16620,10 @@
    "status": "ok"
   },
   {
-   "id": "url:387be9b3e0",
-   "title": "Report: CLTR finds a 5x increase in scheming-related AI incidents",
-   "url": "https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/",
-   "type": "web",
+   "id": "arxiv:2604.09104",
+   "title": "Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence (CLTR)",
+   "url": "https://arxiv.org/abs/2604.09104",
+   "type": "paper",
    "section": "Evaluation & Safety",
    "topics": [
     "Security"
@@ -16569,13 +16631,18 @@
    "added": "2026-03-29",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "ok",
+   "alt_urls": [
+    "https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/"
+   ],
+   "arxiv": "2604.09104",
+   "note": "The CLTR report page returns 404 (2026-12-06); linking the paper version. The report found a 4.9-fold rise in monthly incidents."
   },
   {
-   "id": "url:0016698d94",
+   "id": "arxiv:2512.01353",
    "title": "The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search",
-   "url": "https://cka-agent.github.io/",
-   "type": "web",
+   "url": "https://arxiv.org/abs/2512.01353",
+   "type": "paper",
    "section": "Evaluation & Safety",
    "topics": [
     "Security"
@@ -16583,7 +16650,12 @@
    "added": "2026-03-01",
    "why": null,
    "summary": null,
-   "status": "ok"
+   "status": "ok",
+   "alt_urls": [
+    "https://cka-agent.github.io/"
+   ],
+   "arxiv": "2512.01353",
+   "note": "Project site cka-agent.github.io went offline (404, 2026-12-06); linking the paper. Code: github.com/Graph-COM/CKA-Agent."
   },
   {
    "id": "gh:cisco-ai-defense/mcp-scanner",

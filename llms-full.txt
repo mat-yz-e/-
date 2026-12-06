@@ -1,6 +1,6 @@
 # AI Research & Development Links (full index)
 
-> All 1194 links, grouped by section and topic, newest first.
+> All 1198 links, grouped by section and topic, newest first.
 
 ## Foundations & Methods
 
@@ -207,6 +207,7 @@
 - [Utonia: Toward One Encoder for All Point Clouds](https://github.com/Pointcept/Utonia): repo · added 2026-03-09 · ★799 · [ICML'26] Official repository of Utonia: Toward One Encoder for All Point Clouds
 - [tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction](https://cwchenwang.github.io/tttLRM/): web · added 2026-02-26
 - [PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image](https://physx-anything.github.io): web · added 2026-02-21
+- [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1): repo · added 2025-12-29 · Split from the entry above it in the old wiki, where the two links shared one title.
 - [TRELLIS.2: Native and Compact Structured Latents for 3D](https://microsoft.github.io/TRELLIS.2/): web · added 2025-12-20
 - [MapAnything: Universal Feed-Forward Metric 3D Reconstruction](https://github.com/facebookresearch/map-anything): repo · added 2025-12-20 · ★3993 · MapAnything: Universal Feed-Forward Metric 3D Reconstruction
 - [Sharp Monocular View Synthesis in Less Than a Second](https://github.com/apple-aiml-research/ml-sharp): repo · added 2025-12-20 · ★9439 · Sharp Monocular View Synthesis in Less Than a Second
@@ -332,6 +333,7 @@
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
+- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title. · also in: Interpretability
 - [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28 · Continuous flow language models offer a path to parallel generation with tools for control and acceleration unavailable to discrete diffusion, yet effective techniques for building them at the billion-parameter scale remain less established.
 - [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02 · ★956 · Official repository for "Context Language Models"
 - [Contrastive Language Models](https://contrastive-lm.notion.site/): blog · added 2026-09-24
@@ -350,6 +352,7 @@
 - [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10 · Understanding how transformer components operate in LLMs is important, as it is at the core of recent technological advances in artificial intelligence.
 - [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01 · ★42709 · Official inference framework for 1-bit LLMs
 - [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03 · We study allowing large language models (LLMs) to process arbitrarily long prompts through the lens of inference-time scaling.
+- [T5Gemma 2: The next generation of encoder-decoder models](https://blog.google/technology/developers/t5gemma-2/): blog · added 2025-12-20 · Split from the entry above it in the old wiki, where the two links shared one title.
 - [FunctionGemma: Bringing bespoke function calling to the edge](https://blog.google/technology/developers/functiongemma/): blog · added 2025-12-20
 - [Tokenization in Transformers v5: Simpler, Clearer, and More Modular](https://huggingface.co/blog/tokenizers): blog · added 2025-12-20
 - [NVIDIA Nemotron 3 Family of Models](https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942): web · added 2025-12-17
@@ -739,6 +742,7 @@
 - [OpenClaw on Jetson](https://www.jetson-ai-lab.com/tutorials/openclaw/): web · added 2026-03-11
 - [Building pi-assistant: A Tool-Calling Voice Assistant for Raspberry Pi](https://alexfi.dev/blog/raspberry-pi-assistant): blog · added 2026-01-01
 - [Open-source library for AI agents to control native Android apps](https://github.com/ethanjlimgit/android-action-kernel): repo · added 2025-12-12 · ★1705
+- [kernel-oagi: OpenAGI's Lux computer-use models on Kernel serverless browsers](https://github.com/onkernel/kernel-oagi): repo · added 2025-12-03 · Split from the entry above it in the old wiki, where the two links shared one title.
 - [OSGym: Scalable Distributed Data Engine for Generalizable Computer Agents](https://arxiv.org/abs/2511.11672): paper · added 2025-12-03 · Training computer use agents requires full-featured OS sandboxes with GUI environments, which consume substantial hardware resources as the number of sandboxes scales.
 - [Fara-7B: An Efficient Agentic Model for Computer Use](https://github.com/microsoft/fara): repo · added 2025-11-28 · ★6259 · Fara1.5 – A family of frontier computer use agent models
 
@@ -754,7 +758,7 @@
 
 - [Docling Graph](https://github.com/docling-project/docling-graph): repo · added 2026-02-23 · ★1006 · Transform unstructured documents into validated, rich and queryable knowledge graphs.
 - [AdapTive and OptiMized Dynamic Temporal Knowledge Graph Construction Using LLMs](https://github.com/AuvaLab/itext2kg): repo · added 2025-11-02 · ★980 · We build KGs the way nature builds matter
-- [Temporal Agents with Knowledge Graphs](https://cookbook.openai.com/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents_with_knowledge_graphs): web · added 2025-11-01
+- [Temporal Agents with Knowledge Graphs](https://developers.openai.com/cookbook/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents): web · added 2025-11-01 · The OpenAI Cookbook moved to developers.openai.com; old URL kept in alt_urls.
 - [Build Real-Time Knowledge Graphs for AI Agents](https://github.com/getzep/graphiti): repo · added 2025-11-01 · ★33340 · Build Real-Time Knowledge Graphs for AI Agents
 
 ### Prompt Optimization
@@ -849,7 +853,7 @@
 - [bloom: An Open Source Tool for Automated Behavior Evaluation of LLMs](https://github.com/safety-research/bloom): repo · added 2025-12-22 · ★1432 · bloom - evaluate any behavior immediately 🌸🌱
 - [Evaluating chain-of-thought monitorability](https://openai.com/index/evaluating-chain-of-thought-monitorability/): web · added 2025-12-20
 - [A Rosetta Stone for AI benchmarks](https://epoch.ai/blog/a-rosetta-stone-for-ai-benchmarks): blog · added 2025-12-12
-- [State of the Art](https://www.alphaxiv.org/state-of-the-art): web · added 2025-12-11
+- [State of the Art](https://www.alphaxiv.org/state-of-the-art): web · added 2025-12-11 · DEAD LINK · Returned 404 in the link check of 2026-12-06 (alphaXiv State of the Art page); no replacement found yet.
 - [Measuring what Matters: Construct Validity in Large Language Model Benchmarks](https://oxrml.com/measuring-what-matters/): web · added 2025-11-10
 - [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://github.com/CSU-JPG/VCode/tree/main): repo · added 2025-11-08
 - [Open Evals](https://open-evals.com/): web · added 2025-11-02
@@ -868,6 +872,7 @@
 
 ### Interpretability
 
+- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title. · also in: LLMs
 - [Parameter Decomposition](https://github.com/goodfire-ai/param-decomp): repo · added 2026-05-27 · ★159 · Parameter Decomposition
 - [Neuronpedia is an opensource interpretability platform](https://www.neuronpedia.org/): web · added 2026-05-10
 - [The Neural Geometry Series](https://www.goodfire.ai/research/neural-geometry#): web · added 2026-05-10
@@ -887,9 +892,9 @@
 - [Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents](https://github.com/vercel-labs/deepsec/): repo · added 2026-08-13 · ★8691 · Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
 - [Can Language Models Solve Long-Horizon Software Security Tasks?](https://arxiv.org/pdf/2605.26548): paper · added 2026-06-16 · Finding a real vulnerability in complicated systems is a challenging, long-horizon task that demands reasoning across an entire codebase to produce a working proof-of-concept (PoC). However, such critical security problems remain understudied.
 - [Fully autonomous AI Agents system capable of performing complex penetration testing tasks](https://github.com/vxcontrol/pentagi): repo · added 2026-04-15 · ★35765 · Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-- [Report: CLTR finds a 5x increase in scheming-related AI incidents](https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/): web · added 2026-03-29
 - [Agents of Chaos](https://agentsofchaos.baulab.info/): web · added 2026-03-29
-- [The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search](https://cka-agent.github.io/): web · added 2026-03-01
+- [Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence (CLTR)](https://arxiv.org/abs/2604.09104): paper · added 2026-03-29 · The CLTR report page returns 404 (2026-12-06); linking the paper version. The report found a 4.9-fold rise in monthly incidents.
+- [The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search](https://arxiv.org/abs/2512.01353): paper · added 2026-03-01 · Project site cka-agent.github.io went offline (404, 2026-12-06); linking the paper. Code: github.com/Graph-COM/CKA-Agent.
 - [Scan MCP servers for potential threats & security findings](https://github.com/cisco-ai-defense/mcp-scanner): repo · added 2026-02-22 · ★1137 · Scan MCP servers for potential threats & security findings.
 - [RedAmon - An AI-powered agentic red team framework](https://github.com/samugit83/redamon): repo · added 2026-02-10 · ★3641 · Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds.
 - [Llama-3.1-FoundationAI-SecurityLLM-8B-Reasoning](https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning): model · added 2026-02-06
@@ -985,9 +990,9 @@
 - [Hematopoiesis Manifold Viewer](https://biodyn-ai.github.io/hema-manifold/): web · added 2026-03-14
 - [LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists](https://github.com/wu-yc/LabClaw): repo · added 2026-03-10 · ★1072 · LabClaw – Operating Layer for LabOS (Stanford-Princeton AI Co-Scientists) · also in: AI Scientists & Research Agents
 - [BAGEL: Protein Engineering via Exploration of an Energy Landscape](https://github.com/softnanolab/bagel): repo · added 2026-03-07 · ★149 · Protein Engineering via Exploration of an Energy Landscape
-- [Protein Diffusion Models as Statistical Potentials](https://github.com/mat-yz-e/-): repo · added 2026-03-02 · ★0
+- [Protein Diffusion Models as Statistical Potentials](https://www.biorxiv.org/content/10.64898/2025.12.09.693073): paper · added 2026-03-02 · The old wiki linked github.com/AI-Universeity/AI-Track (now this repository) by mistake; this is the paper by Roney, Ou and Ovchinnikov. Code: ProteinEBM.
 - [AlphaGenome Research](https://github.com/google-deepmind/alphagenome_research): repo · added 2026-01-29 · ★942 · Research code accompanying AlphaGenome
-- [Training a discrete diffusion model on biological sequences](https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb): demo · added 2026-01-22
+- [Training a discrete diffusion model on biological sequences](https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb): demo · added 2026-01-22 · DEAD LINK · Returned 404 in the link check of 2026-12-06 (notebook path in the InstaDeepAI/ntv3 Space); no replacement found yet.
 - [squidiff: Predicting cellular development and responses to perturbations using a diffusion model](https://github.com/siyuh/Squidiff): repo · added 2026-01-18 · ★194
 - [SeedFold: Scaling Biomolecular Structure Prediction](https://arxiv.org/abs/2512.24354): paper · added 2026-01-03 · Highly accurate biomolecular structure prediction is a key component of developing biomolecular foundation models, and one of the most critical aspects of building foundation models is identifying the recipes for scaling the model.
 - [A DNA language model based on multispecies alignment predicts the effects of genome-wide variants](https://www.nature.com/articles/s41587-024-02511-w): paper · added 2025-12-17
@@ -1067,7 +1072,7 @@
 - [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22 · Modern GPUs and software frameworks have made sampling-based methods, such as reinforcement learning and model predictive path integral control, increasingly popular in robotics. However, the logic these methods can execute per sample is limited to what has been implemented on the GPU.
 - [NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations](https://dsip-fbk.github.io/neuralgcm-torch/intro.html#): web · added 2026-06-21
 - [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12 · ★1548 · Reference code for the articraft paper.
-- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://safe-autonomous-systems.github.io/fluidgym/): web · added 2026-05-29
+- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://arxiv.org/abs/2601.15015): paper · added 2026-05-29 · The FluidGym project page moved with the repository; linking the paper (ICML 2026).
 - [eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures](https://e-flesh.com/): web · added 2026-04-29
 - [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15 · ★1096
 - [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03 · ★493 · Toolkit for the AI for Industry Challenge
@@ -1290,7 +1295,7 @@
 - [The Need For Speed: KV Cache and memory optimization at Inference](https://vectorsandverbs.com/posts/kv-cache/): blog · added 2026-01-22
 - [Optimizing diffusion inference for production-ready speeds - I](https://a-r-r-o-w.github.io/blog/3_blossom/00001_productionizing_diffusion-1): blog · added 2025-12-29
 - [A Gradient-Level Look at PPO/GRPO and CISPO](https://yumoxu.notion.site/a-gradient-level-look-at-ppo-grpo-and-cispo): blog · added 2025-12-29
-- [A short note on optimizing NNs](https://fracapuano.github.io/blog/optimizing-nns): blog · added 2025-12-29
+- [A short note on optimizing NNs](https://fracapuano.github.io/blog/optimizing-nns): blog · added 2025-12-29 · DEAD LINK · Returned 404 in the link check of 2026-12-06 (blog post); no replacement found yet.
 - [Understanding attention](https://mbernste.github.io/posts/attention/): blog · added 2025-12-22
 - [Can Transformers Do Everything, and Undo It Too?](https://astro-eric.github.io/blogs/surjective/): blog · added 2025-11-28
 - [How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html): blog · added 2025-11-16

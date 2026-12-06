@@ -1,9 +1,10 @@
 # LLMs
 
-> Models · 38 links, newest first · last added 2026-12-06 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Models · 40 links, newest first · last added 2026-12-06 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
+- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title. · also in: Interpretability
 - [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28 · Continuous flow language models offer a path to parallel generation with tools for control and acceleration unavailable to discrete diffusion, yet effective techniques for building them at the billion-parameter scale remain less established.
 - [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02 · ★956 · Official repository for "Context Language Models"
 - [Contrastive Language Models](https://contrastive-lm.notion.site/): blog · added 2026-09-24
@@ -22,6 +23,7 @@
 - [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10 · Understanding how transformer components operate in LLMs is important, as it is at the core of recent technological advances in artificial intelligence.
 - [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01 · ★42709 · Official inference framework for 1-bit LLMs
 - [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03 · We study allowing large language models (LLMs) to process arbitrarily long prompts through the lens of inference-time scaling.
+- [T5Gemma 2: The next generation of encoder-decoder models](https://blog.google/technology/developers/t5gemma-2/): blog · added 2025-12-20 · Split from the entry above it in the old wiki, where the two links shared one title.
 - [FunctionGemma: Bringing bespoke function calling to the edge](https://blog.google/technology/developers/functiongemma/): blog · added 2025-12-20
 - [Tokenization in Transformers v5: Simpler, Clearer, and More Modular](https://huggingface.co/blog/tokenizers): blog · added 2025-12-20
 - [NVIDIA Nemotron 3 Family of Models](https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942): web · added 2025-12-17

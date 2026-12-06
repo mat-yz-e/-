@@ -10,7 +10,7 @@
 - [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22 · Modern GPUs and software frameworks have made sampling-based methods, such as reinforcement learning and model predictive path integral control, increasingly popular in robotics. However, the logic these methods can execute per sample is limited to what has been implemented on the GPU.
 - [NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations](https://dsip-fbk.github.io/neuralgcm-torch/intro.html#): web · added 2026-06-21
 - [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12 · ★1548 · Reference code for the articraft paper.
-- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://safe-autonomous-systems.github.io/fluidgym/): web · added 2026-05-29
+- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://arxiv.org/abs/2601.15015): paper · added 2026-05-29 · The FluidGym project page moved with the repository; linking the paper (ICML 2026).
 - [eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures](https://e-flesh.com/): web · added 2026-04-29
 - [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15 · ★1096
 - [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03 · ★493 · Toolkit for the AI for Industry Challenge

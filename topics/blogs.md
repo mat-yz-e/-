@@ -20,7 +20,7 @@
 - [The Need For Speed: KV Cache and memory optimization at Inference](https://vectorsandverbs.com/posts/kv-cache/): blog · added 2026-01-22
 - [Optimizing diffusion inference for production-ready speeds - I](https://a-r-r-o-w.github.io/blog/3_blossom/00001_productionizing_diffusion-1): blog · added 2025-12-29
 - [A Gradient-Level Look at PPO/GRPO and CISPO](https://yumoxu.notion.site/a-gradient-level-look-at-ppo-grpo-and-cispo): blog · added 2025-12-29
-- [A short note on optimizing NNs](https://fracapuano.github.io/blog/optimizing-nns): blog · added 2025-12-29
+- [A short note on optimizing NNs](https://fracapuano.github.io/blog/optimizing-nns): blog · added 2025-12-29 · DEAD LINK · Returned 404 in the link check of 2026-12-06 (blog post); no replacement found yet.
 - [Understanding attention](https://mbernste.github.io/posts/attention/): blog · added 2025-12-22
 - [Can Transformers Do Everything, and Undo It Too?](https://astro-eric.github.io/blogs/surjective/): blog · added 2025-11-28
 - [How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html): blog · added 2025-11-16

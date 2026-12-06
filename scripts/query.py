@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Search links.json.  Each argument is one search term (quote phrases).
 
-    python scripts/query.py "flow matching" protein
+    python scripts/query.py "world model" robot
     python scripts/query.py "world model" --type paper --since 2026-01
     python scripts/query.py --section "AI for Science" --since 2026-10      # newest in a section
     python scripts/query.py "molecular dynamics" --pack                      # starter pack by slot
