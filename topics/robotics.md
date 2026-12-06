@@ -2,46 +2,46 @@
 
 > Robotics & Embodied · 43 links, newest first · last added 2026-10-25 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [HyperDrone Spy is the UI that lets you peek into HyperDrone environments](https://github.com/rl-tools/hyperdrone): repo · added 2026-10-25
-- [Denoising Multi-Robot Trajectories](https://github.com/proroklab/d4orm): repo · added 2026-10-23
-- [SANDO: Safe Autonomous Trajectory Planning for Dynamic Unknown Environments](https://github.com/mit-acl/sando): repo · added 2026-10-09
-- [CrazyFlow Simulation](https://github.com/learnsyslab/crazyflow): repo · added 2026-09-19
-- [Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial](https://arxiv.org/abs/2609.13295): paper · added 2026-09-19
-- [Isaac Lab-Arena](https://github.com/isaac-sim/IsaacLab-Arena): repo · added 2026-09-15
-- [MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots](https://github.com/mit-acl/mighty): repo · added 2026-08-09
-- [Fast Robot Kinematics and Dynamics in JAX](https://github.com/StanfordASL/frax): repo · added 2026-06-15
-- [Implicit Maximum Likelihood Estimation for Real-time Generative Model Predictive Control](https://arxiv.org/pdf/2603.13733): paper · added 2026-06-03
-- [MPC in JAX](https://github.com/iit-DLSLab/mpx): repo · added 2026-05-31 · also in: Control
+- [HyperDrone Spy is the UI that lets you peek into HyperDrone environments](https://github.com/rl-tools/hyperdrone): repo · added 2026-10-25 · ★100 · The fastest drone simulator. Made for RL.
+- [Denoising Multi-Robot Trajectories](https://github.com/proroklab/d4orm): repo · added 2026-10-23 · ★74 · [T-RO 2026] Denoising Multirobot Trajectories
+- [SANDO: Safe Autonomous Trajectory Planning for Dynamic Unknown Environments](https://github.com/mit-acl/sando): repo · added 2026-10-09 · ★185 · SANDO: Safe Autonomous Trajectory Planning for Dynamic Unknown Environments
+- [CrazyFlow Simulation](https://github.com/learnsyslab/crazyflow): repo · added 2026-09-19 · ★215 · Scalable drone simulation using JAX.
+- [Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial](https://arxiv.org/abs/2609.13295): paper · added 2026-09-19 · Diffusion learning leverages the statistical mechanism of diffusion processes for learning, reasoning, and inferring complex distributions from data.
+- [Isaac Lab-Arena](https://github.com/isaac-sim/IsaacLab-Arena): repo · added 2026-09-15 · ★678 · Isaac Lab - Arena is a robotics simulation framework that enhances NVIDIA Isaac Lab by providing a composable, scalable system for creating diverse simulation environments and evaluating robot learning policies.
+- [MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots](https://github.com/mit-acl/mighty): repo · added 2026-08-09 · ★442 · MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots (ROS 2). Accepted to IEEE RA-L.
+- [Fast Robot Kinematics and Dynamics in JAX](https://github.com/StanfordASL/frax): repo · added 2026-06-15 · ★798 · Fast Robot Kinematics and Dynamics in JAX
+- [Implicit Maximum Likelihood Estimation for Real-time Generative Model Predictive Control](https://arxiv.org/pdf/2603.13733): paper · added 2026-06-03 · Diffusion-based models have recently shown strong performance in trajectory planning, as they are capable of capturing diverse, multimodal distributions of complex behaviors. A key limitation of these models is their slow inference speed, which results from the iterative denoising process.
+- [MPC in JAX](https://github.com/iit-DLSLab/mpx): repo · added 2026-05-31 · ★283 · Model Predictive Control in JAX · also in: Control
 - [GTSAM in 5 minutes: pose-graph SLAM from scratch](https://limhyungtae.github.io/Easy_GTSAM_Tutorial/#top): web · added 2026-05-27
 - [RoboManipBaselines](https://isri-aist.github.io/RoboManipBaselines-ProjectPage): web · added 2026-04-20
-- [UW Lab builds upon the robust foundation established by Isaac Lab and NVIDIA Isaac Sim, expanding its framework to integrate a wider range of robotics algorithms, platforms, and environments](https://github.com/UW-Lab/UWLab): repo · added 2026-04-15
-- [URLab -- MuJoCo Physics in Unreal Engine](https://github.com/URLab-Sim/UnrealRoboticsLab): repo · added 2026-04-07
-- [Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers](https://github.com/proroklab/agile-mapf): repo · added 2026-04-07
-- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://github.com/capgym/cap-x): repo · added 2026-04-04
-- [Kimodo: Scaling Controllable Human Motion Generation](https://github.com/nv-tlabs/kimodo): repo · added 2026-03-29
+- [UW Lab builds upon the robust foundation established by Isaac Lab and NVIDIA Isaac Sim, expanding its framework to integrate a wider range of robotics algorithms, platforms, and environments](https://github.com/UW-Lab/UWLab): repo · added 2026-04-15 · ★363
+- [URLab -- MuJoCo Physics in Unreal Engine](https://github.com/URLab-Sim/UnrealRoboticsLab): repo · added 2026-04-07 · ★587 · A high-fidelity, open-source robotics simulator integrating Unreal Engine's photorealistic rendering with MuJoCo's precision physics.
+- [Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers](https://github.com/proroklab/agile-mapf): repo · added 2026-04-07 · ★53 · Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers (npj Robotics 2026)
+- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://github.com/capgym/cap-x): repo · added 2026-04-04 · ★963 · [ICML 2026] A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+- [Kimodo: Scaling Controllable Human Motion Generation](https://github.com/nv-tlabs/kimodo): repo · added 2026-03-29 · ★4520 · Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 - [MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation](https://allenai.github.io/MolmoBot/): web · added 2026-03-28
-- [Describe Anything, Anywhere, at Any Moment](https://github.com/MIT-SPARK/DAAAM): repo · added 2026-03-10
-- [MuJoco Simulation on Web Assembly with Neural netwroks](https://github.com/ttktjmt/mjswan): repo · added 2026-03-07
-- [Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching](https://github.com/NVlabs/Fast-FoundationStereo): repo · added 2026-03-07
+- [Describe Anything, Anywhere, at Any Moment](https://github.com/MIT-SPARK/DAAAM): repo · added 2026-03-10 · ★559 · Describe Anything, Anywhere, at Any Moment (DAAAM), a novel approach to real-time, large-scale, spatio-temporal memory
+- [MuJoco Simulation on Web Assembly with Neural netwroks](https://github.com/ttktjmt/mjswan): repo · added 2026-03-07 · ★376 · MuJoco Simulation on WebAssembly with Neural networks
+- [Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching](https://github.com/NVlabs/Fast-FoundationStereo): repo · added 2026-03-07 · ★1640 · [CVPR 2026] Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching
 - [Robotics codes from scratch](https://rcfs.ch): web · added 2026-03-02
-- [MimicKit - A lightweight suite of motion imitation methods for training controllers](https://github.com/xbpeng/MimicKit): repo · added 2026-02-01
-- [mjlab provides lightweight, modular abstractions for RL robotics research and sim-to-real deployment](https://github.com/mujocolab/mjlab): repo · added 2026-02-01
+- [MimicKit - A lightweight suite of motion imitation methods for training controllers](https://github.com/xbpeng/MimicKit): repo · added 2026-02-01 · ★2453 · A lightweight suite of motion imitation methods for training controllers.
+- [mjlab provides lightweight, modular abstractions for RL robotics research and sim-to-real deployment](https://github.com/mujocolab/mjlab): repo · added 2026-02-01 · ★3506 · Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research
 - [Project Instinct](https://project-instinct.github.io/): web · added 2026-01-22
-- [Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation](https://arxiv.org/abs/2508.21065): paper · added 2026-01-16
+- [Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation](https://arxiv.org/abs/2508.21065): paper · added 2026-01-16 · Learning control policies in simulation enables rapid, safe, and cost-effective development of advanced robotic capabilities.
 - [SimWorld An Open-ended Realistic Simulator for Autonomous Agents in Physical and Social Worlds](https://simworld.org): web · added 2025-12-29
-- [The Mesh Navigation Stack: Efficient Mobile Robot Navigation in Uneven Terrain](https://github.com/naturerobots/mesh_navigation): repo · added 2025-12-12
+- [The Mesh Navigation Stack: Efficient Mobile Robot Navigation in Uneven Terrain](https://github.com/naturerobots/mesh_navigation): repo · added 2025-12-12 · ★948 · The Mesh Navigation Stack: Efficient Mobile Robot Navigation in Uneven Terrain
 - [Robotic World Model](https://sites.google.com/view/roboticworldmodel/home): web · added 2025-11-29
-- [roboplan - Modern robot motion planning library based on Pinocchio](https://github.com/open-planning/roboplan): repo · added 2025-11-27
-- [A brief intro to SLAM with code](https://github.com/nstathou/hello-slam): repo · added 2025-11-27
+- [roboplan - Modern robot motion planning library based on Pinocchio](https://github.com/open-planning/roboplan): repo · added 2025-11-27 · ★487 · Modern robot motion planning library based on Pinocchio.
+- [A brief intro to SLAM with code](https://github.com/nstathou/hello-slam): repo · added 2025-11-27 · ★297 · A beginner-friendly SLAM mini-course with Jupyter notebooks — covering Bayes Filters, Kalman Filters, Particle Filters, and Graph-based SLAM with hands-on Python examples.
 - [MolmoAct: An Action Reasoning Model that reasons in 3D space](https://allenai.org/blog/molmoact): blog · added 2025-11-01
-- [SLAM Handbook](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release): repo · added 2025-11-01
-- [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server): repo · added 2025-11-01
-- [openpi robot foundation models](https://github.com/Physical-Intelligence/openpi): repo · added 2025-11-01
-- [ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training](https://github.com/geyan21/ManiFlow_Policy): repo · added 2025-11-01
-- [Robot Learning: A Tutorial](https://arxiv.org/abs/2510.12403): paper · added 2025-10-16
+- [SLAM Handbook](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release): repo · added 2025-11-01 · ★4703 · Release repo for our SLAM Handbook
+- [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server): repo · added 2025-11-01 · ★1554 · Connect AI models like Claude & GPT with robots using MCP and ROS.
+- [openpi robot foundation models](https://github.com/Physical-Intelligence/openpi): repo · added 2025-11-01 · ★14864
+- [ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training](https://github.com/geyan21/ManiFlow_Policy): repo · added 2025-11-01 · ★222 · [CoRL 2025] ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training
+- [Robot Learning: A Tutorial](https://arxiv.org/abs/2510.12403): paper · added 2025-10-16 · Robot learning is at an inflection point, driven by rapid advancements in machine learning and the growing availability of large-scale robotics data. This shift from classical, model-based methods to data-driven, learning-based paradigms is unlocking unprecedented capabilities in autonomous systems.
 - [Robot Learning 2025: Foundational Models for Robotics and Scaling DeepRL](https://youtube.com/playlist?list=PLMe2pHxzxHp-UJ1jd-uuGSGK7P7Phtm-f&si=cDL8WDj4PcvuAl1n): video · added 2025-10-15
-- [Neural Robot Dynamics](https://arxiv.org/pdf/2508.15755): paper · added 2025-10-15
-- [A Python based lightweight robot simulator for the development of algorithms in robotics navigation, control, and learning](https://github.com/hanruihua/ir-sim): repo · added 2025-10-12
-- [Safe Flow Matching: Robot Motion Planning with Control Barrier Functions](https://arxiv.org/abs/2504.08661): paper · added 2025-10-12
-- [Dynamics-aware Diffusion Models for Planning and Control](https://arxiv.org/abs/2504.00236): paper · added 2025-10-12
-- [FlowMP: Learning Motion Fields for Robot Planning with Conditional Flow Matching](https://arxiv.org/abs/2503.06135): paper · added 2025-10-12
+- [Neural Robot Dynamics](https://arxiv.org/pdf/2508.15755): paper · added 2025-10-15 · Accurate and efficient simulation of modern robots remains challenging due to their high degrees of freedom and intricate mechanisms.
+- [A Python based lightweight robot simulator for the development of algorithms in robotics navigation, control, and learning](https://github.com/hanruihua/ir-sim): repo · added 2025-10-12 · ★1247 · A Python-based lightweight robot simulator designed for navigation, control, and learning
+- [Safe Flow Matching: Robot Motion Planning with Control Barrier Functions](https://arxiv.org/abs/2504.08661): paper · added 2025-10-12 · Recent advances in generative modeling have led to promising results in robot motion planning, particularly through diffusion and flow matching (FM)-based models that capture complex, multimodal trajectory distributions.
+- [Dynamics-aware Diffusion Models for Planning and Control](https://arxiv.org/abs/2504.00236): paper · added 2025-10-12 · This paper addresses the problem of generating dynamically admissible trajectories for control tasks using diffusion models, particularly in scenarios where the environment is complex and system dynamics are crucial for practical application.
+- [FlowMP: Learning Motion Fields for Robot Planning with Conditional Flow Matching](https://arxiv.org/abs/2503.06135): paper · added 2025-10-12 · Prior flow matching methods in robotics have primarily learned velocity fields to morph one distribution of trajectories into another.

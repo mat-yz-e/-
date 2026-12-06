@@ -2,13 +2,13 @@
 
 > Foundations & Methods · 10 links, newest first · last added 2026-03-16 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Statistical Inference via Generative Models: Flow Matching and Causal Inference](https://arxiv.org/abs/2603.09009): paper · added 2026-03-16
-- [LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching](https://github.com/caicairay/LeapFactual): repo · added 2026-01-15
-- [Probabilistic Modelling is Sufficient for Causal Inference](https://arxiv.org/abs/2512.23408): paper · added 2026-01-03
-- [Causal Inference: A Tale of Three Frameworks](https://arxiv.org/abs/2511.21516): paper · added 2025-11-27
+- [Statistical Inference via Generative Models: Flow Matching and Causal Inference](https://arxiv.org/abs/2603.09009): paper · added 2026-03-16 · Generative AI has achieved remarkable empirical success, but from the perspective of statistics it often remains opaque: its predictions may be accurate, yet the underlying mechanism is difficult to interpret, analyze, and trust.
+- [LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching](https://github.com/caicairay/LeapFactual): repo · added 2026-01-15 · ★2
+- [Probabilistic Modelling is Sufficient for Causal Inference](https://arxiv.org/abs/2512.23408): paper · added 2026-01-03 · Causal inference is a key research area in machine learning, yet confusion reigns over the tools needed to tackle it. There are prevalent claims in the machine learning literature that you need a bespoke causal framework or notation to answer causal questions.
+- [Causal Inference: A Tale of Three Frameworks](https://arxiv.org/abs/2511.21516): paper · added 2025-11-27 · Causal inference is a central goal across many scientific disciplines. Over the past several decades, three major frameworks have emerged to formalize causal questions and guide their analysis: the potential outcomes framework, structural equation models, and directed acyclic graphs.
 - [Harnessing the Power of Knowledge Graphs to Improve Causal Discovery](https://ieeexplore.ieee.org/document/10916810): paper · added 2025-10-13
-- [Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks](https://github.com/mims-harvard/PDGrapher): repo · added 2025-10-13
-- [CausalGraph2LLM: Evaluating LLMs for Causal Queries](https://github.com/ivaxi0s/CausalGraph2LLM): repo · added 2025-10-13
-- [Efficient Causal Graph Discovery Using Large Language Models](https://arxiv.org/abs/2402.01207): paper · added 2025-10-13
+- [Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks](https://github.com/mims-harvard/PDGrapher): repo · added 2025-10-13 · ★135 · Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks
+- [CausalGraph2LLM: Evaluating LLMs for Causal Queries](https://github.com/ivaxi0s/CausalGraph2LLM): repo · added 2025-10-13 · ★14 · [NAACL'25] Evaluating LLMs for Causal Queries
+- [Efficient Causal Graph Discovery Using Large Language Models](https://arxiv.org/abs/2402.01207): paper · added 2025-10-13 · We propose a novel framework that leverages LLMs for full causal graph discovery. While previous LLM-based methods have used a pairwise query approach, this requires a quadratic number of queries which quickly becomes impractical for larger causal graphs.
 - [Causal AI Scientist](https://zhijing-jin.com/home): web · added 2025-10-12
-- [Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code](https://arxiv.org/abs/2510.01539v1): paper · added 2025-10-12
+- [Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code](https://arxiv.org/abs/2510.01539v1): paper · added 2025-10-12 · Counterfactual reasoning, a hallmark of intelligence, consists of three steps: inferring latent variables from observations (abduction), constructing alternatives (interventions), and predicting their outcomes (prediction).

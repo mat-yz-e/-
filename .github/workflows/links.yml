@@ -14,6 +14,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   validate:
     if: github.event_name == 'pull_request'
@@ -23,6 +27,13 @@ jobs:
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - run: python scripts/validate.py
+      - run: python scripts/build.py
+      - name: Generated pages are in sync with links.json
+        run: |
+          git diff --exit-code -- README.md llms.txt llms-full.txt topics \
+            || { echo "::error::Run python scripts/build.py and commit the regenerated pages"; exit 1; }
+      - name: Search smoke test
+        run: python scripts/query.py "flow matching" --limit 1 | grep -q "^- \["
 
   build:
     if: github.event_name == 'push'
@@ -55,9 +66,18 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-concurrency 8 --accept 200,206,429 "topics/*.md"
+          # Publishers (ACS, PNAS, Science, bioRxiv, Medium, ...) answer 403 to link checkers while the
+          # pages are fine, so 403 counts as reachable; only 404s, DNS and TLS failures are reported.
+          args: >-
+            --no-progress --max-concurrency 8 --max-retries 3 --timeout 30
+            --accept '200..=299,403,429'
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            --exclude 'sciencedirect\.com' --exclude 'linkedin\.com' --exclude 'ieeexplore\.ieee\.org'
+            'topics/*.md'
           fail: false
       - name: Open a pull request with the changes
+        id: cpr
+        continue-on-error: true
         uses: peter-evans/create-pull-request@v8
         with:
           branch: bot/weekly-enrich
@@ -70,3 +90,8 @@ jobs:
             llms-full.txt
             topics
           body-path: lychee/out.md
+      - name: Explain how to get the changes if no pull request could be opened
+        if: steps.cpr.outcome == 'failure'
+        run: |
+          echo "::warning::Could not open the pull request. Turn on Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests'. The changes are on branch bot/weekly-enrich."
+          echo "The enriched data is on branch \`bot/weekly-enrich\`: https://github.com/${{ github.repository }}/compare/${{ github.ref_name }}...bot/weekly-enrich?expand=1" >> "$GITHUB_STEP_SUMMARY"

@@ -2,19 +2,19 @@
 
 > Models · 16 links, newest first · last added 2026-10-16 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Timestral](https://github.com/mistralai/timestral): repo · added 2026-10-16
+- [Timestral](https://github.com/mistralai/timestral): repo · added 2026-10-16 · ★1293 · Repository for Timestral, the time-series foundation model by Mistral AI
 - [Dynamics-informed machine learning for recovering extensive missing systems dynamics](https://www.nature.com/articles/s41467-026-77922-1): paper · added 2026-10-12
-- [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438): paper · added 2026-06-30
-- [Nexus : An Agentic Framework for Time Series Forecasting](https://arxiv.org/abs/2605.14389): paper · added 2026-05-27
-- [SDFlow: Similarity-Driven Flow Matching for Time Series Generation](https://arxiv.org/abs/2605.05736): paper · added 2026-05-08
+- [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438): paper · added 2026-06-30 · Since its initial release in 2020, Darts has become a widely used open-source Python library for time series analysis.
+- [Nexus : An Agentic Framework for Time Series Forecasting](https://arxiv.org/abs/2605.14389): paper · added 2026-05-27 · Language models have emerged as highly capable reasoners, yet their performance in time series forecasting remains uneven across domains and levels of contextual grounding. This is primarily due to their suboptimal time series reasoning and numerical modeling capabilities.
+- [SDFlow: Similarity-Driven Flow Matching for Time Series Generation](https://arxiv.org/abs/2605.05736): paper · added 2026-05-08 · Vector quantization (VQ) with autoregressive (AR) token modeling is a widely adopted and highly competitive paradigm for time-series generation.
 - [FlowState is the first time-scale adjustable Time Series Foundation Model](https://huggingface.co/ibm-research/flowstate): model · added 2026-03-24
-- [TimeCopilot is an open-source forecasting agent](https://github.com/TimeCopilot/timecopilot): repo · added 2026-03-11
-- [Forecast evaluation library](https://github.com/autogluon/fev): repo · added 2026-02-23
-- [Reverso - Efficient time-series foundation models for zero-shot forecasting](https://github.com/shinfxh/reverso): repo · added 2026-02-22
-- [Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers](https://arxiv.org/abs/2601.21641): paper · added 2026-01-31
-- [Time Series Library](https://github.com/thuml/Time-Series-Library): repo · added 2025-11-09
-- [DynaMix: True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics](https://github.com/DurstewitzLab/DynaMix-python): repo · added 2025-11-09
+- [TimeCopilot is an open-source forecasting agent](https://github.com/TimeCopilot/timecopilot): repo · added 2026-03-11 · ★644 · TimeCopilot: the Agentic Forecasting Framework. Built on LLMs and Time Series Foundation Models, it lets you forecast, cross-validate, and detect anomalies using multiple foundation models through a single API.
+- [Forecast evaluation library](https://github.com/autogluon/fev): repo · added 2026-02-23 · ★197 · Forecast evaluation library
+- [Reverso - Efficient time-series foundation models for zero-shot forecasting](https://github.com/shinfxh/reverso): repo · added 2026-02-22 · ★61
+- [Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers](https://arxiv.org/abs/2601.21641): paper · added 2026-01-31 · Transformer-based models have recently made significant advances in accurate time-series forecasting, but even these architectures struggle to scale efficiently while capturing long-term temporal dynamics.
+- [Time Series Library](https://github.com/thuml/Time-Series-Library): repo · added 2025-11-09 · ★13151 · A Library for Advanced Deep Time Series Models for General Time Series Analysis.
+- [DynaMix: True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics](https://github.com/DurstewitzLab/DynaMix-python): repo · added 2025-11-09 · ★28 · Zero-shot forecasting of Dynamical Systems using DynaMix
 - [Chronos: Pretrained Models for Probabilistic Time Series Forecasting](https://github.com/amazon-science/chronos-forecasting/tree/main): repo · added 2025-10-23
-- [OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data](https://github.com/StanfordBDHG/OpenTSLM): repo · added 2025-10-15
-- [Time Series Foundation Model](https://github.com/google-research/timesfm): repo · added 2025-10-12
-- [This Time is Different: An Observability Perspective on Time Series Foundation Models](https://arxiv.org/abs/2505.14766): paper · added 2025-10-12
+- [OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data](https://github.com/OpenTSLM/OpenTSLM): repo · added 2025-10-15 · ★1280 · OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data
+- [Time Series Foundation Model](https://github.com/google-research/timesfm): repo · added 2025-10-12 · ★36035 · TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+- [This Time is Different: An Observability Perspective on Time Series Foundation Models](https://arxiv.org/abs/2505.14766): paper · added 2025-10-12 · We introduce Toto, a time series forecasting foundation model with 151 million parameters. Toto uses a modern decoder-only architecture coupled with architectural innovations designed to account for specific challenges found in multivariate observability time series data.

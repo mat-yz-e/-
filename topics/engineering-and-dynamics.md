@@ -2,38 +2,38 @@
 
 > AI for Science · 35 links, newest first · last added 2026-11-30 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30
-- [An open-source, clean-room CAE application in pure Rust.](https://github.com/tangency-labs/fieldcraft): repo · added 2026-11-23
+- [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30 · Learning the continuous-time evolution of nonlinear dynamical systems relies on trajectory-based objectives, which require simulating the learned dynamics during training and backpropagating through the numerical scheme, at a cost that grows with the rollout horizon.
+- [An open-source, clean-room CAE application in pure Rust.](https://github.com/tangency-labs/fieldcraft): repo · added 2026-11-23 · ★918 · One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked against theory.
 - [Predict the airflow around any 3D object](https://flow-around-stuff.com/?shape=plane&yaw=0#post): web · added 2026-11-19
-- [Symplectic Neural Flows for Modeling and Discovery](https://arxiv.org/abs/2412.16787): paper · added 2026-10-15
+- [Symplectic Neural Flows for Modeling and Discovery](https://arxiv.org/abs/2412.16787): paper · added 2026-10-15 · Hamilton's equations are fundamental for modeling complex physical systems, where preserving key properties such as energy and momentum is crucial for reliable long-term simulations.
 - [Signal or Noise?](https://yang-ai-lab.github.io/sensor-gen/): web · added 2026-08-11
-- [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22
+- [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22 · Modern GPUs and software frameworks have made sampling-based methods, such as reinforcement learning and model predictive path integral control, increasingly popular in robotics. However, the logic these methods can execute per sample is limited to what has been implemented on the GPU.
 - [NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations](https://dsip-fbk.github.io/neuralgcm-torch/intro.html#): web · added 2026-06-21
-- [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12
-- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://safe-autonomous-systems.github.io/fluidgym/): web · added 2026-05-29
+- [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12 · ★1548 · Reference code for the articraft paper.
+- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://arxiv.org/abs/2601.15015): paper · added 2026-05-29 · The FluidGym project page moved with the repository; linking the paper (ICML 2026).
 - [eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures](https://e-flesh.com/): web · added 2026-04-29
-- [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15
-- [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03
-- [Electromagnetic FDTD Simulations in JAX](https://github.com/ymahlau/fdtdx): repo · added 2026-03-29
-- [build123d: Python parametric CAD (BREP) framework](https://github.com/gumyr/build123d): repo · added 2026-03-27
-- [Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://github.com/safe-autonomous-systems/fluidgym): repo · added 2026-02-14
-- [Noether Framework](https://github.com/Emmi-AI/noether): repo · added 2026-02-08
-- [Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors](https://github.com/upb-lea/gym-electric-motor): repo · added 2025-12-29
+- [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15 · ★1096
+- [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03 · ★493 · Toolkit for the AI for Industry Challenge
+- [Electromagnetic FDTD Simulations in JAX](https://github.com/ymahlau/fdtdx): repo · added 2026-03-29 · ★387 · Electromagnetic FDTD Simulations in JAX
+- [build123d: Python parametric CAD (BREP) framework](https://github.com/gumyr/build123d): repo · added 2026-03-27 · ★3989 · A python CAD programming library
+- [Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://github.com/upb-sciml/fluidgym): repo · added 2026-02-14 · ★60 · [ICML 2026] Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control
+- [Noether Framework](https://github.com/Emmi-AI/noether): repo · added 2026-02-08 · ★257 · Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the full engineering stack, allowing teams to build, train, and operate industrial simulation models across engineering verticals.
+- [Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors](https://github.com/upb-lea/gym-electric-motor): repo · added 2025-12-29 · ★439 · Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors
 - [Physics-Informed Graph Neural Networks for Predicting Deformation in Disordered Fibrous Materials](https://pubs.acs.org/doi/10.1021/acs.nanolett.5c04895): paper · added 2025-12-26
-- [Walrus: A Cross-domain Foundation Model for Continuum Dynamics](https://github.com/PolymathicAI/walrus): repo · added 2025-11-27 · also in: PDEs & Simulation
-- [Toward Autonomous Engineering Design: A Knowledge-Guided Multi-Agent Framework](https://arxiv.org/abs/2511.03179): paper · added 2025-11-08
+- [Walrus: A Cross-domain Foundation Model for Continuum Dynamics](https://github.com/PolymathicAI/walrus): repo · added 2025-11-27 · ★327 · also in: PDEs & Simulation
+- [Toward Autonomous Engineering Design: A Knowledge-Guided Multi-Agent Framework](https://arxiv.org/abs/2511.03179): paper · added 2025-11-08 · The engineering design process often demands expertise from multiple domains, leading to complex collaborations and iterative refinements. Traditional methods can be resource-intensive and prone to inefficiencies.
 - [EngiBench: A standard API, Open-Source Datasets and Benchmarks for Engineering Design](https://engibench.ethz.ch/): web · added 2025-11-02
-- [A Foundation Policy for Quadrotor Control](https://github.com/rl-tools/raptor): repo · added 2025-11-01
-- [Two Roads to Koopman Operator Theory for Control](https://arxiv.org/pdf/2510.15166): paper · added 2025-10-25
-- [Build Arena - The First Physics-Aligned Interactive Benchmark for Language-Driven Engineering Construction](https://github.com/AI4Science-WestlakeU/BuildArena): repo · added 2025-10-23
-- [Koopman operator identification library in Python, compatible with `scikit-learn`](https://github.com/decargroup/pykoop): repo · added 2025-10-16
-- [Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach](https://arxiv.org/pdf/2509.24627): paper · added 2025-10-13 · also in: Physics
+- [A Foundation Policy for Quadrotor Control](https://github.com/rl-tools/raptor): repo · added 2025-11-01 · ★240 · A Foundation Policy for Quadrotor Control
+- [Two Roads to Koopman Operator Theory for Control](https://arxiv.org/pdf/2510.15166): paper · added 2025-10-25 · The Koopman operator, originally defined for dynamical systems without input, has inspired many applications in control. Yet, the theoretical foundations underpinning this progress in control remain underdeveloped.
+- [Build Arena - The First Physics-Aligned Interactive Benchmark for Language-Driven Engineering Construction](https://github.com/AI4Science-WestlakeU/BuildArena): repo · added 2025-10-23 · ★114 · [ICML 2026] BuildArena, where LLM agents design, build, and test rockets, cars, and bridges in a physics simulator given a goal-directed sentence.
+- [Koopman operator identification library in Python, compatible with `scikit-learn`](https://github.com/decargroup/pykoop): repo · added 2025-10-16 · ★110 · Koopman operator identification library in Python, compatible with `scikit-learn`
+- [Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach](https://arxiv.org/pdf/2509.24627): paper · added 2025-10-13 · Embedding physical intuition into network architectures allows the learning of dynamics that enforce fundamental properties, such as energy conservation laws, thereby leading to physically-plausible predictions. · also in: Physics
 - [Topological classification of driven-dissipative nonlinear systems](https://www.science.org/doi/10.1126/sciadv.adt9311): paper · added 2025-10-12
-- [Discovery of Unstable Singularities](https://arxiv.org/abs/2509.14185): paper · added 2025-10-12
-- [An overview of Koopman-based control: From error bounds to closed-loop guarantees](https://arxiv.org/abs/2509.02839): paper · added 2025-10-12
-- [Hamiltonian Theory and Computation of Optimal Probability Density Control in High Dimensions](https://arxiv.org/abs/2505.18362): paper · added 2025-10-12
-- [Score Matching Diffusion Based Feedback Control and Planning of Nonlinear Systems](https://arxiv.org/abs/2504.09836): paper · added 2025-10-12
-- [A Physics-Informed Machine Learning Framework for Safe and Optimal Control of Autonomous Systems](https://arxiv.org/abs/2502.11057): paper · added 2025-10-12
-- [Generative AI for fast and accurate Statistical Computation of Fluids](https://arxiv.org/abs/2409.18359): paper · added 2025-10-12
-- [Stable Sparse Operator Inference for Nonlinear Structural Dynamics](https://arxiv.org/abs/2407.21672): paper · added 2025-10-12
+- [Discovery of Unstable Singularities](https://arxiv.org/abs/2509.14185): paper · added 2025-10-12 · Whether singularities can form in fluids remains a foundational unanswered question in mathematics. This phenomenon occurs when solutions to governing equations, such as the 3D Euler equations, develop infinite gradients from smooth initial conditions.
+- [An overview of Koopman-based control: From error bounds to closed-loop guarantees](https://arxiv.org/abs/2509.02839): paper · added 2025-10-12 · Controlling nonlinear dynamical systems remains a central challenge in a wide range of applications, particularly when accurate first-principle models are unavailable. Data-driven approaches offer a promising alternative by designing controllers directly from observed trajectories.
+- [Hamiltonian Theory and Computation of Optimal Probability Density Control in High Dimensions](https://arxiv.org/abs/2505.18362): paper · added 2025-10-12 · We develop a general theoretical framework for optimal probability density control on standard measure spaces, aimed at addressing large-scale multi-agent control problems.
+- [Score Matching Diffusion Based Feedback Control and Planning of Nonlinear Systems](https://arxiv.org/abs/2504.09836): paper · added 2025-10-12 · In this paper, we propose a deterministic diffusion-based framework for controlling the probability density of nonlinear control-affine systems, with theoretical guarantees for drift-free and linear time-invariant (LTI) dynamics.
+- [A Physics-Informed Machine Learning Framework for Safe and Optimal Control of Autonomous Systems](https://arxiv.org/abs/2502.11057): paper · added 2025-10-12 · As autonomous systems become more ubiquitous in daily life, ensuring high performance with guaranteed safety is crucial. However, safety and performance could be competing objectives, which makes their co-optimization difficult.
+- [Generative AI for fast and accurate Statistical Computation of Fluids](https://arxiv.org/abs/2409.18359): paper · added 2025-10-12 · We present a generative AI algorithm for addressing the pressing task of fast, accurate, and robust statistical computation of three-dimensional turbulent fluid flows. Our algorithm, termed as GenCFD, is based on an end-to-end conditional score-based diffusion model.
+- [Stable Sparse Operator Inference for Nonlinear Structural Dynamics](https://arxiv.org/abs/2407.21672): paper · added 2025-10-12 · Structural dynamics models with nonlinear stiffness appear, for example, when analyzing systems with nonlinear material behavior or undergoing large deformations. For complex systems, these models become too large for real-time applications or multi-query workflows. Hence, model reduction is needed.
 - [Introduction to reinforcement learning and control theory](https://www2.compute.dtu.dk/courses/02465/index.html): course · added 2025-10-11 · also in: Courses

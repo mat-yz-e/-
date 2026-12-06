@@ -2,23 +2,23 @@
 
 > Foundations & Methods · 20 links, newest first · last added 2026-08-10 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation](https://arxiv.org/abs/2603.23398): paper · added 2026-08-10
-- [The Origins of Representation Manifolds in Large Language Models](https://arxiv.org/abs/2505.18235): paper · added 2026-05-10
-- [Representational Curvature Modulates Behavioral Uncertainty in Large Language Models](https://arxiv.org/abs/2604.23985v1): paper · added 2026-05-09
-- [Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost](https://arxiv.org/abs/2412.08541): paper · added 2026-04-20
-- [J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds](https://github.com/supsi-dacd-isaac/JNLR): repo · added 2026-04-15
-- [PolyGraph Discrepancy: a classifier-based metric for graph generation](https://arxiv.org/abs/2510.06122): paper · added 2026-04-15
-- [The Information Geometry of Softmax: Probing and Steering](https://arxiv.org/abs/2602.15293): paper · added 2026-04-11
+- [Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation](https://arxiv.org/abs/2603.23398): paper · added 2026-08-10 · Generative modeling of discrete data, such as graphs, underpins many scientific and industrial applications, including molecular discovery and materials design.
+- [The Origins of Representation Manifolds in Large Language Models](https://arxiv.org/abs/2505.18235): paper · added 2026-05-10 · There is a large ongoing scientific effort in mechanistic interpretability to map embeddings and internal representations of AI systems into human-understandable concepts.
+- [Representational Curvature Modulates Behavioral Uncertainty in Large Language Models](https://arxiv.org/abs/2604.23985v1): paper · added 2026-05-09 · In autoregressive large language models (LLMs), temporal straightening offers an account of how the next-token prediction objective shapes representations.
+- [Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost](https://arxiv.org/abs/2412.08541): paper · added 2026-04-20 · Long-range correlations are essential across numerous machine learning tasks, especially for data embedded in Euclidean space, where the relative positions and orientations of distant components are often critical for accurate predictions.
+- [J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds](https://github.com/supsi-dacd-isaac/JNLR): repo · added 2026-04-15 · ★17 · Jax-based non-linear reconciliation and learning
+- [PolyGraph Discrepancy: a classifier-based metric for graph generation](https://arxiv.org/abs/2510.06122): paper · added 2026-04-15 · Existing methods for evaluating graph generative models primarily rely on Maximum Mean Discrepancy (MMD) metrics based on graph descriptors. While these metrics can rank generative models, they do not provide an absolute measure of performance.
+- [The Information Geometry of Softmax: Probing and Steering](https://arxiv.org/abs/2602.15293): paper · added 2026-04-11 · This paper concerns the question of how AI systems encode semantic structure into the geometric structure of their representation spaces. The motivating observation is that the natural geometry of these representation spaces should reflect the way models use representations to produce behavior.
 - [k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS](https://openreview.net/forum?id=4Y5kxbH2fI#discussion): paper · added 2026-04-03
-- [Pytorch Volumetric](https://github.com/UM-ARM-Lab/pytorch_volumetric): repo · added 2026-03-29
-- [Geometric kernels on manifolds, meshes and graphs](https://github.com/geometric-kernels/GeometricKernels): repo · added 2026-03-13
-- [The Spacetime of Diffusion Models: An Information Geometry Perspective](https://arxiv.org/abs/2505.17517): paper · added 2026-02-25
+- [Pytorch Volumetric](https://github.com/UM-ARM-Lab/pytorch_volumetric): repo · added 2026-03-29 · ★253 · Volumetric structures such as voxels and SDFs implemented in pytorch
+- [Geometric kernels on manifolds, meshes and graphs](https://github.com/geometric-kernels/GeometricKernels): repo · added 2026-03-13 · ★594 · Geometric kernels on manifolds, meshes and graphs
+- [The Spacetime of Diffusion Models: An Information Geometry Perspective](https://arxiv.org/abs/2505.17517): paper · added 2026-02-25 · We present a novel geometric perspective on the latent space of diffusion models. We first show that the standard pullback approach, utilizing the deterministic probability flow ODE decoder, is fundamentally flawed.
 - [An end-to-end attention-based approach for learning on graphs](https://www.nature.com/articles/s41467-025-60252-z): paper · added 2026-02-19
-- [Is All Learning (Natural) Gradient Descent?](https://arxiv.org/abs/2409.16422): paper · added 2026-01-11
-- [An Equivariance Toolbox for Learning Dynamics](https://www.arxiv.org/abs/2512.21447): paper · added 2026-01-08
+- [Is All Learning (Natural) Gradient Descent?](https://arxiv.org/abs/2409.16422): paper · added 2026-01-11 · This paper shows that a wide class of effective learning rules -- those that improve a scalar performance measure over a given time window -- can be rewritten as natural gradient descent with respect to a suitably defined loss function and metric.
+- [An Equivariance Toolbox for Learning Dynamics](https://www.arxiv.org/abs/2512.21447): paper · added 2026-01-08 · Many theoretical results in deep learning can be traced to symmetry or equivariance of neural networks under parameter transformations.
 - [Graph Embeddings at scale with Spark and GraphFrames](https://semyonsinchenko.github.io/ssinchenko/post/graphframes-embeddings): web · added 2025-12-28
-- [GraphBench: Next-generation graph learning benchmarking](https://arxiv.org/abs/2512.04475): paper · added 2025-12-17
-- [Diffusion Generative Modeling on Lie Group Representations](https://arxiv.org/pdf/2502.02513): paper · added 2025-11-28
+- [GraphBench: Next-generation graph learning benchmarking](https://arxiv.org/abs/2512.04475): paper · added 2025-12-17 · Machine learning on graphs has made substantial progress across domains such as molecular property prediction and chip design.
+- [Diffusion Generative Modeling on Lie Group Representations](https://arxiv.org/pdf/2502.02513): paper · added 2025-11-28 · We introduce a novel class of score-based diffusion processes that operate directly in the representation space of Lie groups.
 - [Geodesic Calculus on Latent Space](https://sacha-wendling.vercel.app/posts/geodesic-calculus-on-latent-space): blog · added 2025-11-16
-- [A geometric framework for momentum-based optimizers for low-rank training](https://arxiv.org/pdf/2506.17475): paper · added 2025-10-12
-- [Uncertainty Modeling in Graph Neural Networks via Stochastic Differential Equations](https://arxiv.org/abs/2408.16115): paper · added 2025-10-12
+- [A geometric framework for momentum-based optimizers for low-rank training](https://arxiv.org/pdf/2506.17475): paper · added 2025-10-12 · Low-rank pre-training and fine-tuning have recently emerged as promising techniques for reducing the computational and storage costs of large neural networks. Training low-rank parameterizations typically relies on conventional optimizers such as heavy ball momentum methods or Adam.
+- [Uncertainty Modeling in Graph Neural Networks via Stochastic Differential Equations](https://arxiv.org/abs/2408.16115): paper · added 2025-10-12 · We propose a novel Stochastic Differential Equation (SDE) framework to address the problem of learning uncertainty-aware representations for graph-structured data.

@@ -3,24 +3,24 @@
 > Models · 22 links, newest first · last added 2026-09-15 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
 - [Recurrent Looped Transformer](https://yifanzhang-pro.github.io/recurrent-looped-tranformer/): web · added 2026-09-15
-- [Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners](https://arxiv.org/abs/2606.29150): paper · added 2026-09-15
-- [Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers](https://arxiv.org/abs/2606.18206): paper · added 2026-06-22
-- [Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning](https://arxiv.org/pdf/2605.21488v1): paper · added 2026-06-04
+- [Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners](https://arxiv.org/abs/2606.29150): paper · added 2026-09-15 · Structured reasoning requires making and revising interdependent decisions to reach a globally consistent solution.
+- [Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers](https://arxiv.org/abs/2606.18206): paper · added 2026-06-22 · Looped architectures provide an inductive bias toward learning step-by-step procedures for tasks that require compositional reasoning. Increasing the effective layers of looped architectures can improve their reasoning capabilities.
+- [Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning](https://arxiv.org/pdf/2605.21488v1): paper · added 2026-06-04 · Scaling test-time compute by iteratively updating a latent state has emerged as a powerful paradigm for reasoning. Yet the internal mechanisms that enable these iterative models to generalize beyond memorized patterns remain unclear.
 - [Phi-4-Reasoning-Vision-15B is a compact open-weight multimodal reasoning model](https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B): model · added 2026-03-07
 - [Steering Large Reasoning Models towards Concise Reasoning via Flow Matching](https://openreview.net/pdf?id=qwcJMdGerK): paper · added 2026-02-16
-- [Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought](https://arxiv.org/abs/2511.07124): paper · added 2026-01-07
-- [Universal Reasoning Model](https://github.com/zitian-gao/URM): repo · added 2025-12-20
-- [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/abs/2510.04871): paper · added 2025-12-20
+- [Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought](https://arxiv.org/abs/2511.07124): paper · added 2026-01-07 · Large Language Models (LLMs) have demonstrated strong reasoning capabilities through \emph{Chain-of-Thought} (CoT) prompting, which enables step-by-step intermediate reasoning.
+- [Universal Reasoning Model](https://github.com/zitian-gao/URM-deprecated): repo · added 2025-12-20 · ★3 · Please visit https://github.com/UbiquantAI/URM to get the latest code.
+- [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/abs/2510.04871): paper · added 2025-12-20 · Hierarchical Reasoning Model (HRM) is a novel approach using two small neural networks recursing at different frequencies.
 - [NVIDIA Nemotron 3 Nano - How To Run Guide](https://docs.unsloth.ai/models/nemotron-3): web · added 2025-12-15
 - [Baguettotron is a 321 million parameters generalist Small Reasoning Model](https://huggingface.co/PleIAs/Baguettotron): model · added 2025-11-14
-- [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://github.com/WeiboAI/VibeThinker): repo · added 2025-11-12
-- [Reasoning with Sampling](https://github.com/aakaran/reasoning-with-sampling): repo · added 2025-11-02
-- [Algorithmic Primitives and Compositional Geometry of Reasoning in Language Models](https://www.arxiv.org/abs/2510.15987#): paper · added 2025-11-01
-- [The Geometry of Reasoning: Flowing Logics in Representation Space](https://github.com/MasterZhou1/Reasoning-Flow): repo · added 2025-10-19
-- [LightReasoner: Can Small Language Models Teach Large Language Models Reasoning](https://github.com/HKUDS/LightReasoner): repo · added 2025-10-15
-- [Verifying Chain-of-Thought Reasoning via Its Computational Graph](https://arxiv.org/abs/2510.09312): paper · added 2025-10-15
-- [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/pdf/2510.07358): paper · added 2025-10-15
-- [Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](https://arxiv.org/abs/2510.03206): paper · added 2025-10-15
+- [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://github.com/WeiboAI/VibeThinker): repo · added 2025-11-12 · ★1591 · Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B
+- [Reasoning with Sampling](https://github.com/aakaran/reasoning-with-sampling): repo · added 2025-11-02 · ★467
+- [Algorithmic Primitives and Compositional Geometry of Reasoning in Language Models](https://www.arxiv.org/abs/2510.15987#): paper · added 2025-11-01 · How do inference time and latent computations enable large language models (LLMs) to solve multi-step reasoning problems? We introduce AlgoTrace, a framework for tracing and steering algorithmic operations in the model latent space for multi-step reasoning.
+- [The Geometry of Reasoning: Flowing Logics in Representation Space](https://github.com/MasterZhou1/Reasoning-Flow): repo · added 2025-10-19 · ★68 · Code for Paper "The Geometry of Reasoning: Flowing Logics in Representation Space" (ICLR 2026)
+- [LightReasoner: Can Small Language Models Teach Large Language Models Reasoning](https://github.com/HKUDS/LightReasoner): repo · added 2025-10-15 · ★615 · [ACL 2026 Oral] "LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?"
+- [Verifying Chain-of-Thought Reasoning via Its Computational Graph](https://arxiv.org/abs/2510.09312): paper · added 2025-10-15 · Current Chain-of-Thought (CoT) verification methods predict reasoning correctness based on outputs (black-box) or activations (gray-box), but offer limited insight into why a computation fails. We introduce a white-box method: Circuit-based Reasoning Verification (CRV).
+- [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/pdf/2510.07358): paper · added 2025-10-15 · Most efforts to improve the reasoning capabilities of large language models (LLMs) involve either scaling the number of parameters and the size of training data, or scaling inference computation by letting models generate complex chains of thought.
+- [Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](https://arxiv.org/abs/2510.03206): paper · added 2025-10-15 · Diffusion language models, especially masked discrete diffusion models, have achieved great success recently.
 - [What is Reasoning Behind LLM](https://rz0718.github.io/articles/2025/07/18/Reasoning-LLM.html): web · added 2025-10-12
 - [RLAD: RL through Abstraction Discovery](https://cohenqu.github.io/rlad.github.io/): web · added 2025-10-12
-- [The Markovian Thinker](https://github.com/McGill-NLP/the-markovian-thinker): repo · added 2025-10-12
+- [The Markovian Thinker](https://github.com/McGill-NLP/the-markovian-thinker): repo · added 2025-10-12 · ★352 · Code for paper "The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning"

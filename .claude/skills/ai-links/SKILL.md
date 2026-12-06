@@ -8,13 +8,13 @@ description: Use the curated AI research link index in mat-yz-e/- (about 1,200 d
 ## Where the data is
 
 - **Inside a checkout of the repo:** `links.json` at the root. Search it with `python scripts/query.py`.
-- **Anywhere else:** `https://raw.githubusercontent.com/mat-yz-e/-/main/links.json` (pass it to `query.py --file`, or download and filter it yourself). The map is `llms.txt` at the same place, and each topic has a short page under `topics/`, newest first.
+- **Anywhere else:** `https://raw.githubusercontent.com/mat-yz-e/-/main/links.json` (pass it to `query.py --file`, or download and filter it yourself). The map is `llms.txt` at the same place, and each topic has a short page under `topics/`, newest first. The same files are served at `https://mat-yz-e.github.io/-/` (for example `.../links.json` and `.../llms.txt`), with a search page for people.
 
 Fields: `id, title, url, type, section, topics, added, why, summary, status` (full schema in `AGENTS.md`). `why` is the maintainer's own judgment, so weigh entries that have one more heavily.
 
 ## Build a starter pack for a project
 
-1. Turn the question into 3–6 search terms, including synonyms. Search matches only titles, summaries, topics and URLs, so `"molecular dynamics" "conformational ensemble" protein "normal mode"` finds more than one term alone.
+1. Turn the question into 3–6 search terms, including synonyms. Search matches only titles, summaries, topics and URLs (ignoring case, hyphens and plural "s"), so `"molecular dynamics" "conformational ensemble" protein "normal mode"` finds more than one term alone.
 2. Run `python scripts/query.py <terms> --any --pack --limit 30`, then open the one or two matching topic pages under `topics/` and scan them too.
 3. Choose, in this order:
    - **Orient:** 1–2 books, courses, surveys or explainers

@@ -3,7 +3,7 @@
 > Learning Resources · 26 links, newest first · last added 2026-12-02 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
 - [Scalable AI](https://scalable-ai.eecs.berkeley.edu/F2026/): course · added 2026-12-02
-- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering): course · added 2026-11-04
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering): course · added 2026-11-04 · ★26930 · Harness engineering beginner tutorial, from 0 to 1
 - [Applied Agentic Software Engineering](https://eecs498-aase.github.io/index.html): course · added 2026-10-17
 - [CS2680 Modern AI Systems: Agents and System Optimizations](https://cs2680.seas.harvard.edu/): course · added 2026-10-10
 - [Discrete Generative Models](https://cis6270.github.io/): course · added 2026-09-22
@@ -21,7 +21,7 @@
 - [CS 189/289A: Intro to Machine Learning](https://eecs189.org/fa25/): course · added 2025-10-23
 - [Natural Language Processing Fall 2025](https://cal-nlp-class.github.io/fa25/): course · added 2025-10-23
 - [CME 295 - Transformers & Large Language Models](https://cme295.stanford.edu/): course · added 2025-10-18
-- [Advanced NLP, Fall 2025](https://github.com/cmu-l3/anlp-fall2025-code): course · added 2025-10-15
+- [Advanced NLP, Fall 2025](https://github.com/cmu-l3/anlp-fall2025-code): course · added 2025-10-15 · ★71 · Advanced NLP, Fall 2025 https://cmu-l3.github.io/anlp-fall2025/
 - [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai): course · added 2025-10-12
 - [CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/): course · added 2025-10-12
 - [6.390 - Intro to Machine Learning](https://introml.mit.edu/notes/): course · added 2025-10-12

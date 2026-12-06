@@ -2,28 +2,28 @@
 
 > Models · 25 links, newest first · last added 2026-08-11 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Open-source Dreamer world-model implementation in JAX](https://github.com/next-state/open-dreamer): repo · added 2026-08-11
-- [Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation](https://github.com/CLeARoboticsLab/simdist): repo · added 2026-08-11
-- [A tiny, fully-reproducible Joint-Embedding Predictive Architecture world model](https://github.com/mandarwagh9/dvd-jepa): repo · added 2026-06-16
-- [A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models](https://github.com/shengshu-ai/minWM): repo · added 2026-05-31
-- [Robotic World Model Lite](https://github.com/leggedrobotics/robotic_world_model_lite): repo · added 2026-04-20
-- [Hierarchical Planning with Latent World Models](https://arxiv.org/abs/2604.03208): paper · added 2026-04-14
-- [Unified Codebase for Advanced World Models](https://github.com/OpenDCAI/OpenWorldLib): repo · added 2026-04-07
+- [Open-source Dreamer world-model implementation in JAX](https://github.com/next-state/open-dreamer): repo · added 2026-08-11 · ★400 · Open-source Dreamer world-model implementation in JAX
+- [Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation](https://github.com/CLeARoboticsLab/simdist): repo · added 2026-08-11 · ★165 · [RSS 2026] Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation
+- [A tiny, fully-reproducible Joint-Embedding Predictive Architecture world model](https://github.com/mandarwagh9/dvd-jepa): repo · added 2026-06-16 · ★36 · A tiny, fully-reproducible JEPA world model that learns the physics of a bouncing DVD logo in representation space, dreams its future, and detects anomalies. Trains on a CPU in ~10s. Interactive browser demo. CA: 0x42bef487C250dd054035d5E8d69C12549d1F7Ba3
+- [A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models](https://github.com/shengshu-ai/minWM): repo · added 2026-05-31 · ★877 · A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models
+- [Robotic World Model Lite](https://github.com/leggedrobotics/robotic_world_model_lite): repo · added 2026-04-20 · ★253 · Lightweight implementation of Robotic World Model (RWM) and Uncertainty-Aware Robotic World Model (RWM-U)
+- [Hierarchical Planning with Latent World Models](https://arxiv.org/abs/2604.03208): paper · added 2026-04-14 · World models are a promising path to zero-shot embodied control through planning. However, existing world model planners struggle on long-horizon, multi-stage tasks: prediction errors compound and naive search is exponential in the planning horizon.
+- [Unified Codebase for Advanced World Models](https://github.com/OpenDCAI/OpenWorldLib): repo · added 2026-04-07 · ★898 · Unified Codebase for Advanced World Models.
 - [Temporal Straightening for Latent Planning](https://agenticlearning.ai/temporal-straightening/): web · added 2026-03-29
-- [stable-worldmodel - World model research made simple. From data collection to training and evaluation](https://github.com/galilai-group/stable-worldmodel): repo · added 2026-02-25
+- [stable-worldmodel - World model research made simple. From data collection to training and evaluation](https://github.com/galilai-group/stable-worldmodel): repo · added 2026-02-25 · ★2331 · A platform for reproducible world model research and evaluation
 - [DreamDojo - A Generalist Robot World Model from Large-Scale Human Videos](https://dreamdojo-world.github.io): web · added 2026-02-22
-- [VideoWorld Series: Learning World Models from Unlabeled Videos](https://github.com/ByteDance-Seed/VideoWorld): repo · added 2026-02-11
-- [Flow Equivariant World Models: Memory for Partially Observed Dynamic Environments](https://arxiv.org/abs/2601.01075): paper · added 2026-01-21
-- [HY-World 1.5: A Systematic Framework for Interactive World Modeling](https://github.com/Tencent-Hunyuan/HY-WorldPlay): repo · added 2026-01-07
-- [PAN: A World Model for General, Interactable, and Long-Horizon World Simulation](https://arxiv.org/abs/2511.09057): paper · added 2025-11-16
+- [VideoWorld Series: Learning World Models from Unlabeled Videos](https://github.com/ByteDance-Seed/VideoWorld): repo · added 2026-02-11 · ★809 · [CVPR 2025] VideoWorld is a simple generative model that learns purely from unlabeled videos—much like how babies learn by observing their environment.
+- [Flow Equivariant World Models: Memory for Partially Observed Dynamic Environments](https://arxiv.org/abs/2601.01075): paper · added 2026-01-21 · Embodied systems experience the world as 'a symphony of flows': a combination of many continuous streams of sensory input coupled to self-motion, interwoven with the dynamics of external objects.
+- [HY-World 1.5: A Systematic Framework for Interactive World Modeling](https://github.com/Tencent-Hunyuan/HY-WorldPlay): repo · added 2026-01-07 · ★1641 · HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency
+- [PAN: A World Model for General, Interactable, and Long-Horizon World Simulation](https://arxiv.org/abs/2511.09057): paper · added 2025-11-16 · A world model is a cognitive simulator of the real-world environment allowing biological agents to reason about how the world evolves, whether spontaneously or in response to their actions, and accordingly to plan and strategize.
 - [Training Agents Inside of Scalable World Models](https://danijar.com/project/dreamer4/): web · added 2025-11-02
-- [Ctrl-World: A Controllable Generative World Model for Robot Manipualtion](https://github.com/Robert-gyj/Ctrl-World): repo · added 2025-11-02
-- [TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture](https://arxiv.org/pdf/2402.15391): paper · added 2025-11-01
+- [Ctrl-World: A Controllable Generative World Model for Robot Manipualtion](https://github.com/Robert-gyj/Ctrl-World): repo · added 2025-11-02 · ★590 · ICLR 2026 Paper: Ctrl-World
+- [TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture](https://arxiv.org/pdf/2402.15391): paper · added 2025-11-01 · We introduce Genie, the first generative interactive environment trained in an unsupervised manner from unlabelled Internet videos. The model can be prompted to generate an endless variety of action-controllable virtual worlds described through text, synthetic images, photographs, and even sketches.
 - [Semantic World Models](https://weirdlabuw.github.io/swm/): web · added 2025-10-25
 - [GigaBrain-0: A World Model-Powered Vision-Language-Action Model](https://huggingface.co/papers/2510.19430): paper · added 2025-10-25
 - [Reinforcing World Model Reasoning for Multi-Turn VLM Agents](https://vagen-ai.github.io/): web · added 2025-10-19
-- [Code World Model](https://github.com/facebookresearch/cwm): repo · added 2025-10-12
+- [Code World Model](https://github.com/facebookresearch/cwm): repo · added 2025-10-12 · ★922 · Research code artifacts for Code World Model (CWM) including inference tools, reproducibility, and documentation.
 - [Symbolic World Models in Lean 4 for Reinforcement Learning](https://openreview.net/forum?id=CBFAMnax09&noteId=CBFAMnax09): paper · added 2025-10-11
-- [Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542): paper · added 2025-10-11
-- [Imagined Autocurricula](https://arxiv.org/abs/2509.13341): paper · added 2025-10-11
-- [Uncovering Untapped Potential in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537v3): paper · added 2025-10-11
+- [Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542): paper · added 2025-10-11 · Large Language Models (LLMs) reasoning abilities are increasingly being applied to classical board and card games, but the dominant approach -- involving prompting for direct move generation -- has significant drawbacks.
+- [Imagined Autocurricula](https://arxiv.org/abs/2509.13341): paper · added 2025-10-11 · Training agents to act in embodied environments typically requires vast training data or access to accurate simulation, neither of which exists for many cases in the real world.
+- [Uncovering Untapped Potential in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537v3): paper · added 2025-10-11 · World models (WMs) represent the frontier of sample-efficient reinforcement learning, but their complexity leaves many promising improvements unrealized due to the significant expertise and effort required to identify and integrate them.

@@ -1,51 +1,50 @@
 # AI Software
 
-> Agents & Tools · 47 links, newest first · last added 2026-11-30 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Agents & Tools · 46 links, newest first · last added 2026-11-30 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [An embeddable, portable, branchable virtual machine to safely run Agents locally.](https://github.com/smol-machines/smolvm): repo · added 2026-11-30
-- [Code understanding for the world of autonomous software factories.](https://github.com/awslabs/codekb): repo · added 2026-11-23
-- [UniiChat is an AI agent with one chat that never ends](https://github.com/VictorTaelin/UniiChat): repo · added 2026-10-23
-- [the runtime your coding agents live on](https://github.com/herdrdev/herdr): repo · added 2026-09-09
-- [Give agents an operating system as a library. Runs in your existing backend – no sandboxes, VMs, or SaaS. Powered by WebAssembly & V8 isolates.](https://github.com/rivet-dev/agentos): repo · added 2026-09-07
-- [Open-source, OpenAI-compatible LLM gateway you run yourself](https://github.com/mozilla-ai/otari): repo · added 2026-08-02
-- [Claude code best practice](https://github.com/shanraisshan/claude-code-best-practice): repo · added 2026-06-08
-- [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://github.com/zhengkid/AutoTTS): repo · added 2026-05-30
-- [Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents](https://github.com/TencentCloud/CubeSandbox): repo · added 2026-04-22
-- [The open-source managed agents platform](https://github.com/multica-ai/multica): repo · added 2026-04-15
-- [Adaptive Test-time Learning and Autonomous Specialization](https://github.com/itigges22/ATLAS): repo · added 2026-04-15
-- [AI-first knowledge base and startup OS](https://github.com/hilash/cabinet): repo · added 2026-04-15
-- [Generate code from the terminal!](https://github.com/CodebuffAI/codebuff): repo · added 2026-04-15
+- [An embeddable, portable, branchable virtual machine to safely run Agents locally.](https://github.com/smol-machines/smolvm): repo · added 2026-11-30 · ★7307 · An embeddable, portable, branchable virtual machine to safely run Agents locally.
+- [Code understanding for the world of autonomous software factories.](https://github.com/awslabs/codekb): repo · added 2026-11-23 · ★364 · Code understanding across every repository, for people and agents
+- [UniiChat is an AI agent with one chat that never ends](https://github.com/VictorTaelin/UniiChat): repo · added 2026-10-23 · ★708
+- [the runtime your coding agents live on](https://github.com/herdrdev/herdr): repo · added 2026-09-09 · ★54386 · the runtime your coding agents live on
+- [Open-source, OpenAI-compatible LLM gateway you run yourself](https://github.com/mozilla-ai/otari): repo · added 2026-08-02 · ★1042 · Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.
+- [Claude code best practice](https://github.com/shanraisshan/claude-code-best-practice): repo · added 2026-06-08 · ★69690 · from vibe coding to agentic engineering - practice makes claude perfect
+- [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://github.com/zhengkid/AutoTTS): repo · added 2026-05-30 · ★178 · The offical repo for "LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling"
+- [Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents](https://github.com/TencentCloud/CubeSandbox): repo · added 2026-04-22 · ★13559 · Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+- [The open-source managed agents platform](https://github.com/multica-ai/multica): repo · added 2026-04-15 · ★59274 · Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+- [Adaptive Test-time Learning and Autonomous Specialization](https://github.com/inferstep/ATLAS): repo · added 2026-04-15 · ★2108 · Adaptive Test-time Learning and Autonomous Specialization
+- [AI-first knowledge base and startup OS](https://github.com/cabinetai/cabinet): repo · added 2026-04-15 · ★2902 · AI-first knowledge base and startup OS
+- [Generate code from the terminal!](https://github.com/CodebuffAI/freebuff): repo · added 2026-04-15 · ★14499 · The free coding agent
 - [Agent Reach - Give your AI Agent one-click access to the entire internet](https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md): repo · added 2026-04-13
-- [MemPalace - The highest-scoring AI memory system](https://github.com/milla-jovovich/mempalace): repo · added 2026-04-08
-- [AgentOS - A portable open-source operating system for agents](https://github.com/rivet-dev/agent-os): repo · added 2026-04-07
-- [Fabro - The open source dark software factory for expert engineers](https://github.com/fabro-sh/fabro): repo · added 2026-04-04
-- [Supermemory - State-of-the-art memory and context engine for AI](https://github.com/supermemoryai/supermemory): repo · added 2026-04-03
-- [Druids is a batteries-included library to coordinate and deploy coding agents across machines](https://github.com/fulcrumresearch/druids): repo · added 2026-03-28
-- [Atomic Chat - TurboQuant](https://github.com/AtomicBot-ai/Atomic-Chat): repo · added 2026-03-28 · Dependencies: Tauri, Scalar
-- [Onyx - Open Source AI Platform](https://github.com/onyx-dot-app/onyx): repo · added 2026-03-27
-- [OpenMAIC - Open Multi-Agent Interactive Classroom](https://github.com/THU-MAIC/OpenMAIC): repo · added 2026-03-19 · also in: Agents
-- [Context Hub gives agents curated, versioned docs, plus the ability to get smarter with every task](https://github.com/andrewyng/context-hub): repo · added 2026-03-09
-- [Open source LLM engineering platform](https://github.com/langfuse/langfuse): repo · added 2026-02-22
-- [An agentic skills framework & software development methodology that works](https://github.com/obra/superpowers): repo · added 2026-02-19
-- [The open source coding agent](https://github.com/anomalyco/opencode): repo · added 2026-02-16
-- [Fast summaries from URLs, files, and media](https://github.com/steipete/summarize): repo · added 2026-02-14
-- [Data transformation for AI](https://github.com/cocoindex-io/cocoindex): repo · added 2026-02-05
-- [The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra](https://github.com/bytedance/UI-TARS-desktop): repo · added 2026-02-05
+- [MemPalace - The highest-scoring AI memory system](https://github.com/MemPalace/mempalace): repo · added 2026-04-08 · ★60840 · The best-benchmarked open-source AI memory system. And it's free.
+- [AgentOS - A portable open-source operating system for agents](https://github.com/rivet-dev/agentos): repo · added 2026-04-07 · ★4949 · Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.
+- [Fabro - The open source dark software factory for expert engineers](https://github.com/fabro-sh/fabro): repo · added 2026-04-04 · ★1957 · ⚒️ The open source dark software factory for expert engineers.
+- [Supermemory - State-of-the-art memory and context engine for AI](https://github.com/supermemoryai/supermemory): repo · added 2026-04-03 · ★32085 · Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.
+- [Druids is a batteries-included library to coordinate and deploy coding agents across machines](https://github.com/fulcrumresearch/ramure): repo · added 2026-03-28 · ★228
+- [Atomic Chat - TurboQuant](https://github.com/AtomicBot-ai/Atomic-Chat): repo · added 2026-03-28 · ★2254 · Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V
+- [Onyx - Open Source AI Platform](https://github.com/onyx-dot-app/onyx): repo · added 2026-03-27 · ★33688 · Open Source AI Platform - AI Chat with advanced features that works with every LLM
+- [OpenMAIC - Open Multi-Agent Interactive Classroom](https://github.com/THU-MAIC/OpenMAIC): repo · added 2026-03-19 · ★45837 · Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click · also in: Agents
+- [Context Hub gives agents curated, versioned docs, plus the ability to get smarter with every task](https://github.com/andrewyng/context-hub): repo · added 2026-03-09 · ★13999
+- [Open source LLM engineering platform](https://github.com/langfuse/langfuse): repo · added 2026-02-22 · ★38263 · 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
+- [An agentic skills framework & software development methodology that works](https://github.com/obra/superpowers): repo · added 2026-02-19 · ★333540 · An agentic skills framework & software development methodology that works.
+- [The open source coding agent](https://github.com/anomalyco/opencode): repo · added 2026-02-16 · ★231312 · The open source coding agent.
+- [Fast summaries from URLs, files, and media](https://github.com/steipete/summarize): repo · added 2026-02-14 · ★6898 · Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.
+- [Data transformation for AI](https://github.com/cocoindex-io/cocoindex): repo · added 2026-02-05 · ★11992 · Incremental engine for long horizon agents 🌟 Star if you like it!
+- [The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra](https://github.com/bytedance/UI-TARS-desktop): repo · added 2026-02-05 · ★39611 · The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [Turn any document collection into a reasoning agent without vectors](https://www.opensourceprojects.dev/post/e64bcd99-cd39-4ab2-b926-d410bcdf9d01): web · added 2026-02-03
-- [Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code](https://github.com/daytonaio/daytona): repo · added 2026-01-21
-- [React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic Frontend](https://github.com/CopilotKit/CopilotKit): repo · added 2025-12-17
-- [Amplifier: Metacognitive AI Development](https://github.com/microsoft/amplifier): repo · added 2025-11-14
-- [NexaSDK - Run any AI model on any backend](https://github.com/NexaAI/nexa-sdk): repo · added 2025-11-13 · also in: Inference
+- [Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code](https://github.com/daytonaio/daytona): repo · added 2026-01-21 · ★71189 · Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
+- [React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic Frontend](https://github.com/CopilotKit/CopilotKit): repo · added 2025-12-17 · ★39153 · The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
+- [Amplifier: Metacognitive AI Development](https://github.com/microsoft/amplifier): repo · added 2025-11-14 · ★3126 · An AI workspace for your ideas, projects, and everyday work.
+- [NexaSDK - Run any AI model on any backend](https://github.com/qualcomm/GenieX): repo · added 2025-11-13 · ★8586 · Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code · also in: Inference
 - [Run Any LLM with a Single API: Introducing any-llm v1.0](https://blog.mozilla.ai/run-any-llm-with-a-single-api-introducing-any-llm-v1-0/): blog · added 2025-11-08
 - [Run AI Models with Docker - No Setup, No Headaches](https://www.youtube.com/watch?v=4YA1n2zs6XA): video · added 2025-11-02
-- [Universal Deep Research](https://github.com/NVlabs/UniversalDeepResearch): repo · added 2025-11-01
-- [Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit): repo · added 2025-11-01
-- [Gabber - Real-time AI Engine](https://github.com/gabber-dev/gabber): repo · added 2025-11-01
-- [Modular Platform - A unified platform for AI development and deployment](https://github.com/modular/modular): repo · added 2025-10-25
-- [nanochat - The best ChatGPT that $100 can buy](https://github.com/karpathy/nanochat): repo · added 2025-10-14
+- [Universal Deep Research](https://github.com/NVlabs/UniversalDeepResearch): repo · added 2025-11-01 · ★471 · Code to accompany the Universal Deep Research paper (https://arxiv.org/abs/2509.00244)
+- [Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit): repo · added 2025-11-01 · ★154050 · 💫 Toolkit to help you get started with SDD or any other process!
+- [Gabber - Real-time AI Engine](https://github.com/gabber-dev/gabber): repo · added 2025-11-01 · ★1111 · Build AI applications that can see, hear, and speak using your screens, microphones, and cameras as inputs.
+- [Modular Platform - A unified platform for AI development and deployment](https://github.com/modular/modular): repo · added 2025-10-25 · ★30257 · The Modular Platform (includes MAX & Mojo)
+- [nanochat - The best ChatGPT that $100 can buy](https://github.com/karpathy/nanochat): repo · added 2025-10-14 · ★61129 · The best ChatGPT that $100 can buy.
 - [The Next Horizon of System Intelligence](https://www.sigops.org/2025/the-next-horizon-of-system-intelligence): web · added 2025-10-12
-- [An alignment auditing agent capable of quickly exploring alignment hypothesis](https://github.com/safety-research/petri): repo · added 2025-10-12
-- [Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch): repo · added 2025-10-12 · also in: Agents
-- [AIO Sandbox - All-in-One Agent Sandbox Environment](https://github.com/agent-infra/sandbox): repo · added 2025-10-12
-- [GitVizz: Understand Any Codebase in Minutes, Not Hours](https://github.com/adithya-s-k/GitVizz): repo · added 2025-10-12
+- [An alignment auditing agent capable of quickly exploring alignment hypothesis](https://github.com/meridianlabs-ai/inspect_petri): repo · added 2025-10-12 · ★1439 · An alignment auditing agent capable of quickly exploring alignment hypothesis
+- [Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch): repo · added 2025-10-12 · ★20211 · Tongyi Deep Research, the Leading Open-source Deep Research Agent · also in: Agents
+- [AIO Sandbox - All-in-One Agent Sandbox Environment](https://github.com/agent-infra/sandbox): repo · added 2025-10-12 · ★6426 · All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+- [GitVizz: Understand Any Codebase in Minutes, Not Hours](https://github.com/adithya-s-k/GitVizz): repo · added 2025-10-12 · ★469 · Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
 - [Architecture 2.0 — Agentic AI for Computer Systems Design](https://harvard-edge.github.io/cs249r_fall2025): web · added 2025-10-11
