@@ -1,6 +1,6 @@
 # AI Research & Development Links (full index)
 
-> All 1198 links, grouped by section and topic, newest first.
+> All 1199 links, grouped by section and topic, newest first.
 
 ## Foundations & Methods
 
@@ -1044,6 +1044,7 @@
 
 ### Earth, Agriculture & Geo
 
+- [AI tackles 50-year-old challenge in soil science – a new approach to discovering complex Earth processes](https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/ai-tackles-50-year-old-challenge-in-soil-science--a-new-approach-to-discovering-complex-earth-processes/): web · added 2026-12-06
 - [Valdrada is a city-scale digital twin of New York City](https://mehmetkeremturkcan.com/valdrada/): web · added 2026-10-11
 - [MIND the Gap - A Geographic Implicit Neural Representation with Adjustable Spatial Scale](https://research.taylorgeospatial.org/mind/): web · added 2026-10-02
 - [Python framework for integrating geospatial data, 3D city modeling, and urban simulation.](https://github.com/kunifujiwara/VoxCity): repo · added 2026-08-12 · ★638 · Python framework for integrating geospatial data, 3D city modeling, and urban simulation.

@@ -1,6 +1,6 @@
 # AI Research & Development Links
 
-A curated, dated index of 1193 links for AI research and development (486 repositories, 326 papers, 194 web pages, 81 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1194 links for AI research and development (486 repositories, 326 papers, 195 web pages, 81 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
 
 **Search it in the browser:** [https://mat-yz-e.github.io/-/](https://mat-yz-e.github.io/-/)
 
@@ -28,7 +28,7 @@ A curated, dated index of 1193 links for AI research and development (486 reposi
 
 ## AI for Science
 
-[AI Scientists & Research Agents](topics/ai-scientists-and-research-agents.md) (19) · [Biology](topics/biology.md) (37) · [Chemistry](topics/chemistry.md) (24) · [Drug Discovery](topics/drug-discovery.md) (3) · [Earth, Agriculture & Geo](topics/earth-agriculture-and-geo.md) (17) · [Engineering & Dynamics](topics/engineering-and-dynamics.md) (35) · [Finance](topics/finance.md) (1) · [Healthcare](topics/healthcare.md) (14) · [Materials](topics/materials.md) (4) · [Molecular Dynamics](topics/molecular-dynamics.md) (6) · [Neuroscience](topics/neuroscience.md) (1) · [PDEs & Simulation](topics/pdes-and-simulation.md) (34) · [Physics](topics/physics.md) (17)
+[AI Scientists & Research Agents](topics/ai-scientists-and-research-agents.md) (19) · [Biology](topics/biology.md) (37) · [Chemistry](topics/chemistry.md) (24) · [Drug Discovery](topics/drug-discovery.md) (3) · [Earth, Agriculture & Geo](topics/earth-agriculture-and-geo.md) (18) · [Engineering & Dynamics](topics/engineering-and-dynamics.md) (35) · [Finance](topics/finance.md) (1) · [Healthcare](topics/healthcare.md) (14) · [Materials](topics/materials.md) (4) · [Molecular Dynamics](topics/molecular-dynamics.md) (6) · [Neuroscience](topics/neuroscience.md) (1) · [PDEs & Simulation](topics/pdes-and-simulation.md) (34) · [Physics](topics/physics.md) (17)
 
 ## Robotics & Embodied
 
@@ -45,6 +45,7 @@ A curated, dated index of 1193 links for AI research and development (486 reposi
 ## Recently added
 
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
+- [AI tackles 50-year-old challenge in soil science – a new approach to discovering complex Earth processes](https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/ai-tackles-50-year-old-challenge-in-soil-science--a-new-approach-to-discovering-complex-earth-processes/): web · added 2026-12-06
 - [LiteRT: Google's on-device runtime for high-performance ML & GenAI on edge platforms](https://github.com/google-ai-edge/LiteRT): repo · added 2026-12-06 · ★3650 · LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization
 - [Goedel-Prover-V3](https://princeton-pli.github.io/Goedel-Prover-V3/): web · added 2026-12-05
 - [Scalable AI](https://scalable-ai.eecs.berkeley.edu/F2026/): course · added 2026-12-02
@@ -58,7 +59,6 @@ A curated, dated index of 1193 links for AI research and development (486 reposi
 - [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24 · ★2723 · eBPF-based security platform
 - [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
 - [Neural operators for scientific machine learning](https://zenteiq-research.github.io/scirex/): web · added 2026-11-23
-- [Interpreting Inkling 2 Mini (Goodfire)](https://www.goodfire.com/research/interpreting-inkling-2-mini/): blog · added 2026-11-23 · Split from the entry above it in the old wiki, where the two links shared one title.
 
 ## Adding a link
 
