@@ -19,6 +19,8 @@ A curated, dated index of AI research and development links (papers, repositorie
 | `.claude/skills/ai-links/SKILL.md` | Skill: use this index as the starting point for a project | |
 | `MIGRATION_NOTES.md` | Items from the wiki import that the maintainer still has to review | |
 | `SETUP.md` | One-time repository setup for the maintainer | |
+| `.github/workflows/links.yml` | Checks pull requests, rebuilds pages on push, weekly enrichment and link check | |
+| `.github/workflows/pages.yml` | Publishes the site to GitHub Pages on every push to `main` | |
 
 ## Commands
 
