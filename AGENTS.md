@@ -1,6 +1,6 @@
 # AGENTS.md
 
-A curated, dated index of AI research and development links (papers, repositories, courses, books, blogs, tools), strongest in AI for science. Maintained by @mat-yz-e.
+A curated, dated index of AI research and development links (papers, repositories, courses, books, blogs, tools), across all areas of AI. Maintained by @mat-yz-e.
 
 **`links.json` is the only source of truth.** Every other content file is generated from it.
 
@@ -10,10 +10,9 @@ A curated, dated index of AI research and development links (papers, repositorie
 |---|---|---|
 | `links.json` | All links as data (schema below) | yes |
 | `topics/*.md`, `README.md`, `llms.txt`, `llms-full.txt`, `.github/ISSUE_TEMPLATE/add-link.yml` | Rendered pages for people and agents, and the "Add a link" issue form | no, run `scripts/build.py` |
-| `lab.json` | The lab website's content: name, mission, research themes, people, publications, news; `"draft": true` shows a sample-content banner | yes |
-| `site/` | Website templates and assets: `site.css`, `hero.js` (the elastic-network animation), `library.js` (search), `library.html`, fonts | yes |
+| `lab.json` | The lab website's content: name, mission, research themes (each a library area via `"section"`, or a list of `"topics"`), people, publications, news; `"draft": true` shows a sample-content banner | yes |
+| `site/` | Website templates and assets: `site.css`, `hero.js` (the home page's live map of the library), `library.js` (search), `library.html`, fonts | yes |
 | `scripts/build_site.py` | Builds the website into `_site/` from `lab.json`, `links.json` and `site/` | |
-| `scripts/make_hero.py` | One-off: computes the home page's KRAS elastic network (`site/assets/enm.json`) from `site/data/kras-4obe-ca.txt`; needs numpy | |
 | `scripts/add.py` | Add links: fills in id, type, section, date, title and summary, then validates and rebuilds | |
 | `scripts/query.py` | Search the index | |
 | `scripts/validate.py` | Schema and duplicate checks | |

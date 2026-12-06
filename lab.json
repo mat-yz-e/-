@@ -1,9 +1,9 @@
 {
  "draft": true,
  "name": "mat-yz-e",
- "descriptor": "Research lab",
- "mission": "We study how proteins and physical systems move, and build machine learning that helps explain the motion.",
- "about": "Sample text, replace it in lab.json. The lab combines elastic network models and normal-mode analysis with scientific machine learning, generative models and research agents. Our library of more than a thousand dated papers, repositories and courses is open to everyone and readable by AI agents.",
+ "descriptor": "AI research lab",
+ "mission": "We work across artificial intelligence, from learning theory and models to agents, safety, robotics and AI for science.",
+ "about": "Sample text, replace it in lab.json. We are a research group working across artificial intelligence. Everything we learn from, papers, repositories, courses and tools, goes into an open library of more than a thousand dated links that anyone can search here and AI agents can read directly.",
  "base_path": "/-/",
  "site_url": "https://mat-yz-e.github.io/-/",
  "contact": {
@@ -13,24 +13,39 @@
  },
  "themes": [
   {
-   "title": "Protein dynamics",
-   "summary": "Elastic network models and normal-mode analysis of how proteins such as KRAS move, and what that motion means for function and drug binding.",
-   "topics": ["Molecular Dynamics", "Biology", "Drug Discovery"]
+   "title": "Foundations",
+   "section": "Foundations & Methods",
+   "summary": "Learning theory, optimization, generalization, reinforcement learning and the mathematics underneath."
   },
   {
-   "title": "Scientific machine learning",
-   "summary": "Neural operators, physics-informed networks and learned simulators for differential equations and dynamical systems.",
-   "topics": ["PDEs & Simulation", "Physics", "Engineering & Dynamics"]
+   "title": "Models",
+   "section": "Models",
+   "summary": "Language, vision, multimodal and generative models, world models and reasoning."
   },
   {
-   "title": "Generative models",
-   "summary": "Diffusion and flow matching, and the question of when such models generalize rather than memorize.",
-   "topics": ["Generative Models", "Generalization"]
+   "title": "Training and inference",
+   "section": "Training & Inference",
+   "summary": "Data, model training at scale, kernels, quantization and fast serving."
   },
   {
-   "title": "Agents for research",
-   "summary": "AI agents that read, search and run experiments alongside researchers, starting from a curated library.",
-   "topics": ["AI Scientists & Research Agents", "Agents"]
+   "title": "Agents and tools",
+   "section": "Agents & Tools",
+   "summary": "Agents that use tools and computers, retrieval, search, and the software around them."
+  },
+  {
+   "title": "Evaluation and safety",
+   "section": "Evaluation & Safety",
+   "summary": "Benchmarks, interpretability, verification, security and trustworthy behaviour."
+  },
+  {
+   "title": "AI for science",
+   "section": "AI for Science",
+   "summary": "Learned simulators and foundation models for physics, chemistry, biology, materials, earth and engineering."
+  },
+  {
+   "title": "Robotics and embodied AI",
+   "section": "Robotics & Embodied",
+   "summary": "Robot learning, vision-language-action models, control and games."
   }
  ],
  "people": [
@@ -73,7 +88,7 @@
    "kind": "Paper",
    "title": "Sample paper title, replace it in lab.json",
    "authors": "Author A, Author B, Author C",
-   "venue": "Journal name, in preparation",
+   "venue": "Conference or journal name",
    "links": {},
    "sample": true
   },
@@ -82,7 +97,7 @@
    "kind": "Preprint",
    "title": "Sample preprint title, replace it in lab.json",
    "authors": "Author A, Author B",
-   "venue": "bioRxiv",
+   "venue": "arXiv",
    "links": {},
    "sample": true
   }
@@ -90,7 +105,7 @@
  "news": [
   {
    "date": "2026-12-06",
-   "text": "The research library is live: about 1,200 dated links on AI for science, searchable here and readable by AI agents."
+   "text": "The research library is live: about 1,200 dated links across all areas of AI, searchable here and readable by AI agents."
   },
   {
    "date": "2026-11-20",

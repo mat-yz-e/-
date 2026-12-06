@@ -125,13 +125,13 @@ def main():
     # README.md (for people)
     rd = [f"# {title}", "",
           f"A curated, dated index of {len(live)} links for AI research and development ({type_str}), "
-          f"with a strong focus on AI for science. Collected since {min(e['added'] for e in entries)[:7]}; "
+          f"across all areas of AI. Collected since {min(e['added'] for e in entries)[:7]}; "
           f"last updated {data.get('updated', entries[0]['added'])}.", "",
           f"**Search it in the browser:** [{LIBRARY_URL}]({LIBRARY_URL}), part of the [lab website]({SITE_URL}).", "",
           "**Using it with an AI agent:** point the agent at this repo. "
           "[`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, "
           "[`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it "
-          "(for example `python scripts/query.py \"molecular dynamics\" protein --any --pack`).", ""]
+          "(for example `python scripts/query.py \"world model\" robot --any --pack`).", ""]
     for s, ts in sections:
         rd += [f"## {s}", ""]
         rd += [" · ".join(f"[{t}](topics/{slug(t)}.md) ({len(by_topic[t])})" for t in ts), ""]
@@ -147,8 +147,8 @@ def main():
     # llms.txt (for agents: short map, per llmstxt.org)
     lt = [f"# {title}", "",
           f"> Curated, dated index of {len(live)} papers, repositories, courses, books, blogs and tools for AI research "
-          f"and development, strongest in AI for science (PDEs and simulation, physics, chemistry, biology, molecular "
-          f"dynamics), agents, generative models and LLMs.", "",
+          f"and development across all areas of AI: foundations, models, training and inference, agents and tools, "
+          f"evaluation and safety, AI for science, and robotics.", "",
           "Every link is also in [links.json](links.json) with fields id, title, url, type, section, topics, added "
           "(YYYY-MM-DD), why (curator's note), summary (from arXiv or GitHub), status. "
           "Search it with `python scripts/query.py <terms> [--section S] [--type paper|repo|...] [--since YYYY-MM] [--pack]`. "
