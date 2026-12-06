@@ -33,7 +33,7 @@ Titles and summaries are pointers, not evidence. Read the paper or README before
 
 ## Adding links found during the work
 
-Follow `AGENTS.md`: search for duplicates first, fill the schema, run `scripts/validate.py` and `scripts/build.py`, and open a pull request. Leave `why` as null unless the user wrote the note.
+Run `python scripts/add.py <url> --topic "<Topic>"` (`--list-topics` shows the choices). It skips duplicates, fills in the entry, and validates and rebuilds the pages. Then open a pull request, as `AGENTS.md` describes. Pass `--why` only with a note the user wrote.
 
 ## Safety
 

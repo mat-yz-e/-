@@ -62,4 +62,6 @@ A curated, dated index of 1193 links for AI research and development (486 reposi
 
 ## Adding a link
 
-Add an entry to `links.json` (see the schema in [AGENTS.md](AGENTS.md)), then run `python scripts/validate.py && python scripts/build.py`. On GitHub, the workflow rebuilds the pages for you.
+- **On GitHub (any browser or phone):** [New issue → Add a link](https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste one or more URLs, pick a topic, submit. A bot adds them, publishes the site and closes the issue.
+- **From a clone:** `python scripts/add.py <url> --topic "<Topic>" [--why "your note"]`. It fills in the rest, checks the index and rebuilds the pages; then commit and push.
+- **With an agent:** ask it to add the link; [AGENTS.md](AGENTS.md) tells it how.

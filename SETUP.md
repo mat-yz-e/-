@@ -12,6 +12,11 @@ These are repository settings that only the owner can change. Everything else ru
 5. Optional: add a `LICENSE` (for example CC0 or CC-BY-4.0) so others and their agents may reuse the index.
 6. Optional, most valuable: write a one-line `why` for your must-read links. The search page shows it, and agents rank those links first.
 
+## Adding links
+
+- **From any browser or your phone:** New issue → **Add a link** (https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste URLs, pick a topic, submit; a bot adds them, publishes the site and closes the issue. Only issues you open are processed.
+- **From a clone:** `python scripts/add.py <url> --topic "<Topic>" [--why "your note"]`, then commit and push.
+
 ## Using it
 
 - **In the browser:** https://mat-yz-e.github.io/-/ (after step 2).
