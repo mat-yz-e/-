@@ -1,0 +1,72 @@
+name: links
+
+on:
+  push:
+    branches: [main]
+    paths: ["links.json", "scripts/**"]
+  pull_request:
+    paths: ["links.json", "scripts/**"]
+  schedule:
+    - cron: "17 4 * * 1" # Mondays 04:17 UTC: enrich and check links
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: python scripts/validate.py
+
+  build:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: python scripts/validate.py
+      - run: python scripts/build.py
+      - name: Commit regenerated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md llms.txt llms-full.txt topics
+          git diff --cached --quiet || (git commit -m "Rebuild pages from links.json" && git push)
+
+  weekly:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - name: Enrich from arXiv and GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/enrich.py
+      - run: python scripts/validate.py && python scripts/build.py
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-concurrency 8 --accept 200,206,429 "topics/*.md"
+          fail: false
+      - name: Open a pull request with the changes
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: bot/weekly-enrich
+          title: Weekly enrichment and link check
+          commit-message: Enrich links.json and rebuild pages
+          add-paths: |
+            links.json
+            README.md
+            llms.txt
+            llms-full.txt
+            topics
+          body-path: lychee/out.md

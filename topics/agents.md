@@ -1,0 +1,59 @@
+# Agents
+
+> Agents & Tools · 55 links, newest first · last added 2026-11-06 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+
+- [AgentPilot: Let a 9B Model Guide Your Agent’s Next Move—Better and Faster](https://github.com/HKUDS/AgentPilot): repo · added 2026-11-06
+- [Kiro Crew A persistent workspace for development work that self-improves and continues beyond one session](https://github.com/kirodotdev/KiroCrew): repo · added 2026-11-04
+- [HarnessRouter The unified interface for agent harnesses](https://github.com/harnessrouter/harnessrouter): repo · added 2026-10-23
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): repo · added 2026-10-18
+- [Autonomous Exploration for Recursive Self-improvement in New Environments](https://github.com/AetherLabsAI/RSIAgent): repo · added 2026-09-15
+- [Prime Agent: A Self-Improving RLM Agent](https://github.com/PrimeIntellect-ai/prime-agent): repo · added 2026-08-09
+- [AgentENV (AENV) is a distributed platform for running agent environments at scale.](https://github.com/kvcache-ai/AgentEnv): repo · added 2026-08-03
+- [PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning](https://arxiv.org/abs/2607.20064): paper · added 2026-07-29
+- [Hierarchical agent loops with recursive self-organization](https://github.com/plasma-ai/fractal): repo · added 2026-07-22
+- [Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions](https://github.com/zhentingqi/EoM): repo · added 2026-06-15
+- [goose - your native open source AI agent](https://github.com/aaif-goose/goose): repo · added 2026-06-08
+- [Agentic RL on Any Harness at Scale](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server): repo · added 2026-05-29
+- [Pi Monorepo](https://github.com/badlogic/pi-mono): repo · added 2026-04-29
+- [AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs](https://brendanhogan.github.io/alphalab-paper/): web · added 2026-04-08
+- [Open-source AI coworker, with memory](https://github.com/rowboatlabs/rowboat): repo · added 2026-04-08
+- [Feynman - The open source AI research agent](https://github.com/getcompanion-ai/feynman): repo · added 2026-04-08
+- [OpenHarness: Open Agent Harness](https://github.com/HKUDS/OpenHarness): repo · added 2026-04-05
+- [goose - a local, extensible, open source AI agent that automates engineering tasks](https://github.com/block/goose): repo · added 2026-04-03
+- [II Agent](https://github.com/Intelligent-Internet/ii-agent): repo · added 2026-04-02
+- [Strands Agents](https://github.com/strands-agents/sdk-python): repo · added 2026-03-30
+- [Neuro AI System of Agent Networks](https://github.com/cognizant-ai-lab/neuro-san): repo · added 2026-03-30
+- [Create Context Graph](https://github.com/neo4j-labs/create-context-graph): repo · added 2026-03-29
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent): repo · added 2026-03-28
+- [Hyperagents](https://arxiv.org/abs/2603.19461): paper · added 2026-03-28
+- [OpenMAIC - Open Multi-Agent Interactive Classroom](https://github.com/THU-MAIC/OpenMAIC): repo · added 2026-03-19 · also in: AI Software
+- [OpenJarvis - Personal AI, On Personal Devices](https://github.com/open-jarvis/OpenJarvis): repo · added 2026-03-14
+- [IronClaw is OpenClaw inspired implementation in Rust focused on privacy and security](https://github.com/nearai/ironclaw): repo · added 2026-03-07
+- [NullClaw - Fastest, smallest, and fully autonomous AI assistant infrastructure](https://github.com/nullclaw/nullclaw): repo · added 2026-02-22
+- [Essays](https://agents.zimoch.tech/essays): web · added 2026-02-03
+- [AlgoTune Can Language Models Speed Up General-Purpose Numerical Programs?](https://algotune.io/): web · added 2026-01-22
+- [CAMEL-AI](https://github.com/camel-ai): profile · added 2026-01-07
+- [AgentScope: Agent-Oriented Programming for Building LLM Applications](https://github.com/agentscope-ai/agentscope): repo · added 2025-12-27
+- [Latent Collaboration in Multi-Agent Systems](https://github.com/Gen-Verse/LatentMAS): repo · added 2025-12-20
+- [Mini Agent](https://github.com/MiniMax-AI/Mini-Agent): repo · added 2025-12-17
+- [Multi-Agent Research System](https://github.com/anthropics/claude-agent-sdk-demos/tree/main/research-agent): repo · added 2025-11-16
+- [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](https://cookbook.openai.com/examples/partners/self_evolving_agents/autonomous_agent_retraining): web · added 2025-11-16
+- [Introduction to Agents](https://www.kaggle.com/whitepaper-introduction-to-agents): web · added 2025-11-12
+- [Alita-G: Self-Evolving Generative Agent for Agent Generation](https://arxiv.org/abs/2510.23601): paper · added 2025-11-12
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework): repo · added 2025-11-11
+- [Scaling Agent Learning via Experience Synthesis](https://huggingface.co/papers/2511.03773): paper · added 2025-11-08
+- [DeepAgent: A General Reasoning Agent with Scalable Toolsets](https://github.com/RUC-NLPIR/DeepAgent): repo · added 2025-11-02
+- [PokeeResearch-7B Agent](https://github.com/Pokee-AI/PokeeResearchOSS): repo · added 2025-11-01
+- [Agent Lightning - The absolute trainer to light up AI agents](https://github.com/microsoft/agent-lightning): repo · added 2025-11-01
+- [TypeAgent is sample code that explores an architecture for building a single personal agent](https://github.com/microsoft/TypeAgent): repo · added 2025-10-25
+- [ROMA: Recursive Open Meta-Agents](https://github.com/sentient-agi/ROMA): repo · added 2025-10-15
+- [Agent Learning via Early Experience](https://arxiv.org/abs/2510.08558): paper · added 2025-10-15
+- [An Asynchronous Coding Agent](https://jules.google/): web · added 2025-10-12
+- [Agent Distillation](https://github.com/Nardien/agent-distillation): repo · added 2025-10-12
+- [Nanobot - Build MCP Agents](https://github.com/nanobot-ai/nanobot): repo · added 2025-10-12
+- [Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents with minimal human input](https://github.com/jmiao24/Paper2Agent): repo · added 2025-10-12
+- [Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch): repo · added 2025-10-12 · also in: AI Software
+- [AgentFlow — In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](https://agentflow.stanford.edu): web · added 2025-10-11
+- [CS329A Self-Improving AI Agents](https://cs329a.stanford.edu/index.html): web · added 2025-10-11
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618): paper · added 2025-10-11
+- [Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors](https://arxiv.org/abs/2504.04785): paper · added 2025-10-11

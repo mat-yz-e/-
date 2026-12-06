@@ -1,0 +1,8 @@
+# Knowledge Graphs
+
+> Agents & Tools · 4 links, newest first · last added 2026-02-23 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+
+- [Docling Graph](https://github.com/docling-project/docling-graph): repo · added 2026-02-23
+- [AdapTive and OptiMized Dynamic Temporal Knowledge Graph Construction Using LLMs](https://github.com/AuvaLab/itext2kg): repo · added 2025-11-02
+- [Temporal Agents with Knowledge Graphs](https://cookbook.openai.com/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents_with_knowledge_graphs): web · added 2025-11-01
+- [Build Real-Time Knowledge Graphs for AI Agents](https://github.com/getzep/graphiti): repo · added 2025-11-01

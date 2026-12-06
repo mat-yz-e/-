@@ -1,0 +1,42 @@
+# LLMs
+
+> Models · 38 links, newest first · last added 2026-12-06 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
+- [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
+- [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28
+- [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02
+- [Contrastive Language Models](https://contrastive-lm.notion.site/): blog · added 2026-09-24
+- [nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4): model · added 2026-06-15
+- [Meridian: Augmenting Language Models with a Deterministic WASM Coprocessor via Cross-Attention](https://nnrepl.replit.app/ffn-interpreter-slides/): web · added 2026-04-15
+- [The Illusion of Stochasticity in LLMs](https://arxiv.org/abs/2604.06543): paper · added 2026-04-10
+- [nvidia/Gemma-4-31B-IT-NVFP4](https://huggingface.co/nvidia/Gemma-4-31B-IT-NVFP4): model · added 2026-04-07
+- [1-bit Bonsai: The First Commercially Viable 1-bit LLMs](https://prismml.com/news/bonsai-8b): web · added 2026-04-03
+- [Training Language Models via Neural Cellular Automata](https://hanseungwook.github.io/blog/nca-pre-pre-training/): blog · added 2026-03-13
+- [Olmo Hybrid and future LLM architectures](https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures): web · added 2026-03-07
+- [Reversing Large Language Models for Efficient Training and Fine-Tuning](https://arxiv.org/abs/2512.02056): paper · added 2026-03-02
+- [CALM: Continuous Autoregressive Language Models](https://github.com/shaochenze/calm): repo · added 2026-02-26
+- [Distilled models ready for local deployment](https://teichai.com/models): web · added 2026-02-22
+- [One-step Language Modeling via Continuous Denoising](https://arxiv.org/abs/2602.16813): paper · added 2026-02-22
+- [LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss](https://arxiv.org/abs/2602.12005): paper · added 2026-02-14
+- [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10
+- [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01
+- [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03
+- [FunctionGemma: Bringing bespoke function calling to the edge](https://blog.google/technology/developers/functiongemma/): blog · added 2025-12-20
+- [Tokenization in Transformers v5: Simpler, Clearer, and More Modular](https://huggingface.co/blog/tokenizers): blog · added 2025-12-20
+- [NVIDIA Nemotron 3 Family of Models](https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942): web · added 2025-12-17
+- [MiniMax-M2, a model built for Max coding & agentic workflows](https://github.com/MiniMax-AI/MiniMax-M2): repo · added 2025-12-17
+- [Continuous Autoregressive Language Models](https://huggingface.co/papers/2510.27688): paper · added 2025-11-04
+- [Belief in the Machine: Investigating Epistemological Blind Spots of Language Models](https://github.com/suzgunmirac/belief-in-the-machine): repo · added 2025-11-04
+- [Language Models are Injective and Hence Invertible](https://huggingface.co/papers/2510.15511): paper · added 2025-11-02
+- [Less is More: Recursive Reasoning with Tiny Networks](https://github.com/SamsungSAILMontreal/TinyRecursiveModels): repo · added 2025-11-02
+- [Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning](https://arxiv.org/abs/2509.13351): paper · added 2025-11-01
+- [Extracting alignment data in open models](https://arxiv.org/abs/2510.18554): paper · added 2025-10-25
+- [Understanding In-context Learning of Addition via Activation Subspaces](https://arxiv.org/abs/2505.05145): paper · added 2025-10-17
+- [Prompt optimization can enable AI control research](https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research): blog · added 2025-10-12 · also in: Prompt Optimization
+- [RND1: Scaling Diffusion Language Models](https://github.com/RadicalNumerics/RND1): repo · added 2025-10-12
+- [GEPA: System Optimization through Reflective Text Evolution](https://github.com/gepa-ai/gepa): repo · added 2025-10-12
+- [Learning to Reason for Hallucination Span Detection](https://arxiv.org/abs/2510.02173): paper · added 2025-10-12 · also in: Trustworthiness & Hallucination
+- [Regression Language Models for Code](https://arxiv.org/abs/2509.26476): paper · added 2025-10-12
+- [LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures](https://arxiv.org/abs/2509.14252): paper · added 2025-10-12
+- [CS 329X: Human-Centered LLMs](https://web.stanford.edu/class/cs329x): web · added 2025-10-11

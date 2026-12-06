@@ -1,0 +1,1441 @@
+# AI Research & Development Links (full index)
+
+> All 1198 links, grouped by section and topic, newest first.
+
+## Foundations & Methods
+
+### Causality
+
+- [Statistical Inference via Generative Models: Flow Matching and Causal Inference](https://arxiv.org/abs/2603.09009): paper · added 2026-03-16
+- [LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching](https://github.com/caicairay/LeapFactual): repo · added 2026-01-15
+- [Probabilistic Modelling is Sufficient for Causal Inference](https://arxiv.org/abs/2512.23408): paper · added 2026-01-03
+- [Causal Inference: A Tale of Three Frameworks](https://arxiv.org/abs/2511.21516): paper · added 2025-11-27
+- [Harnessing the Power of Knowledge Graphs to Improve Causal Discovery](https://ieeexplore.ieee.org/document/10916810): paper · added 2025-10-13
+- [Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks](https://github.com/mims-harvard/PDGrapher): repo · added 2025-10-13
+- [CausalGraph2LLM: Evaluating LLMs for Causal Queries](https://github.com/ivaxi0s/CausalGraph2LLM): repo · added 2025-10-13
+- [Efficient Causal Graph Discovery Using Large Language Models](https://arxiv.org/abs/2402.01207): paper · added 2025-10-13
+- [Causal AI Scientist](https://zhijing-jin.com/home): web · added 2025-10-12
+- [Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code](https://arxiv.org/abs/2510.01539v1): paper · added 2025-10-12
+
+### CS & Theory
+
+- [From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence](https://arxiv.org/abs/2601.03220): paper · added 2026-10-25
+- [Study of 1,700 languages reveals surprising hidden patterns](https://www.sciencedaily.com/releases/2026/04/260405003943.htm): web · added 2026-04-07
+- [Simulating Time With Square-Root Space](https://people.csail.mit.edu/rrw/time-vs-space.pdf): paper · added 2025-11-01
+- [Adventures in Triton Kernels, Profiling, Parallelism and More](https://ut21.github.io/blog/triton.html): blog · added 2025-10-31
+- [Homomorphically encrypted consciousness and its implications](https://unstableontology.com/2025/10/22/homomorphically-encrypted-consciousness-and-its-implications/): web · added 2025-10-23
+- [A New Study May Rewrite the Rules of Computational Time and Space](https://www.popularmechanics.com/science/a64022202/space-time-computer/): web · added 2025-10-15
+- [Optimal Smoothed Analysis of the Simplex Method](https://arxiv.org/abs/2504.04197): paper · added 2025-10-13
+- [The future of universities](https://www.nature.com/immersive/d41586-025-03086-5/index.html): web · added 2025-10-12
+- [Algorithmica](https://en.algorithmica.org/): web · added 2025-10-12
+- [Fundamental of Virtual Memory](https://nghiant3223.github.io/2025/05/29/fundamental_of_virtual_memory.html#fundamental-of-virtual-memory): web · added 2025-10-12
+- [Self-replication and Computational Universality](https://arxiv.org/abs/2510.08342): paper · added 2025-10-12
+
+### Deep Learning
+
+- [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key): blog · added 2026-11-30
+- [Improving Neural Network Training by Decoupling the Magnitude and Direction of Weight Vectors](https://arxiv.org/abs/2606.25971): paper · added 2026-10-28
+- [Discovering Symmetries in Neural Network Parameter Spaces](https://arxiv.org/abs/2609.33527): paper · added 2026-10-02
+- [Augmented Lagrangian Predictive Coding](https://pub.sakana.ai/pc-alm/): web · added 2026-09-15
+- [Unified Neural Scaling Laws](https://arxiv.org/abs/2605.26248): paper · added 2026-06-01
+- [DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation](https://arxiv.org/abs/2506.14202): paper · added 2026-06-01
+- [Local learning for stable backpropagation-free neural network training towards physical learning](https://arxiv.org/abs/2603.24790): paper · added 2026-03-29
+- [Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Singularities](https://arxiv.org/abs/2602.00693): paper · added 2026-03-26
+- [Dense Neural Networks are not Universal Approximators](https://arxiv.org/abs/2602.07618): paper · added 2026-03-13
+- [On neural scaling and the quanta hypothesis](https://ericjmichaud.com/quanta/): web · added 2026-03-03
+- [Interpret and manipulate the internals of deep learning models](https://github.com/ndif-team/nnsight): repo · added 2026-02-23 · also in: Interpretability
+- [Revisiting Residual Connections: Orthogonal Updates for Stable and Efficient Deep Networks](https://arxiv.org/abs/2505.11881): paper · added 2026-02-19
+- [Cautious Weight Decay](https://arxiv.org/abs/2510.12402): paper · added 2026-02-10
+- [Pseudo-Invertible Neural Networks](https://yamitehr.github.io/spnn-project-page/): web · added 2026-02-08
+- [A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs](https://arxiv.org/abs/2601.16979): paper · added 2026-02-03
+- [Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective](https://arxiv.org/abs/2410.05192): paper · added 2026-02-03
+- [Nested Learning: The Illusion of Deep Learning Architectures](https://abehrouz.github.io/files/NL.pdf): paper · added 2025-11-08
+- [Variational Continual Learning](https://arxiv.org/abs/1710.10628): paper · added 2025-11-04
+- [On Surjectivity of Neural Networks: Can you elicit any behavior from your model?](https://arxiv.org/abs/2508.19445): paper · added 2025-10-31
+- [Hyperparameter Loss Surfaces Are Simple Near their Optima](https://arxiv.org/abs/2510.02721): paper · added 2025-10-16
+- [Who Said Neural Networks Aren't Linear?](https://arxiv.org/abs/2510.08570): paper · added 2025-10-15
+- [Stochastic activations](https://arxiv.org/abs/2509.22358): paper · added 2025-10-13
+- [Approximate Controllability of Continuity Equation of Transformers](https://ieeexplore.ieee.org/abstract/document/10540044): paper · added 2025-10-12
+- [Fisher Information Flow in Artificial Neural Networks](https://journals.aps.org/prx/abstract/10.1103/kn3z-rmm8): paper · added 2025-10-12
+- [Navigating the Latent Space Dynamics of Neural Models](https://arxiv.org/abs/2505.22785): paper · added 2025-10-12
+- [Understanding Optimization in Deep Learning with Central Flows](https://arxiv.org/abs/2410.24206): paper · added 2025-10-12 · also in: Optimization
+
+### Generalization
+
+- [Emergence of diffusion models from associative memory through memorization and generalization](https://www.nature.com/articles/s41467-026-78727-y): paper · added 2026-11-03
+- [A Theoretical Analysis of Generalization Dynamics in Neural Networks under Gradient Descent with Weight Decay](https://arxiv.org/abs/2609.07755): paper · added 2026-10-02
+- [Towards demystifying the creativity of diffusion models](https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/): blog · added 2026-07-22
+- [Shortest-Path Flow Matching with Mixture-Conditioned Bases for OOD Generalization to Unseen Conditions](https://arxiv.org/abs/2601.11827v2): paper · added 2026-03-19
+- [Locality in Image Diffusion Models Emerges from Data Statistics](https://locality.lukoianov.com/): web · added 2026-03-16
+- [Generalization of Diffusion Models Arises with a Balanced Representation Space](https://arxiv.org/abs/2512.20963): paper · added 2026-03-03
+- [Memorization in 3D Shape Generation: An Empirical Study](https://arxiv.org/abs/2512.23628): paper · added 2026-01-07
+- [Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training](https://arxiv.org/abs/2505.17638): paper · added 2025-11-28
+- [Researchers Uncover Hidden Ingredients Behind AI Creativity](https://www.quantamagazine.org/researchers-uncover-hidden-ingredients-behind-ai-creativity-20250630/): web · added 2025-11-09
+- [Aligning generalization between humans and machines](https://www.nature.com/articles/s42256-025-01109-4): paper · added 2025-11-09
+- [Provable Separations between Memorization and Generalization in Diffusion Models](https://arxiv.org/abs/2511.03202): paper · added 2025-11-09
+- [Carré du champ flow matching: better quality-generalisation tradeoff in generative models](https://arxiv.org/abs/2510.05930): paper · added 2025-11-09
+- [Selective Underfitting in Diffusion Models](https://arxiv.org/abs/2510.01378): paper · added 2025-11-09
+- [A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective](https://arxiv.org/abs/2509.16499): paper · added 2025-11-09
+- [Locality in Image Diffusion Models Emerges from Data Statistics](https://arxiv.org/abs/2509.09672): paper · added 2025-11-09
+- [On the Edge of Memorization in Diffusion Models](https://arxiv.org/abs/2508.17689): paper · added 2025-11-09
+- [On the Closed-Form of Flow Matching: Generalization Does Not Arise from Target Stochasticity](https://www.arxiv.org/pdf/2506.03719): paper · added 2025-11-09
+- [Understanding Generalization in Diffusion Models via Probability Flow Distance](https://arxiv.org/abs/2505.20123): paper · added 2025-11-09
+- [Towards a Mechanistic Explanation of Diffusion Model Generalization](https://arxiv.org/abs/2411.19339): paper · added 2025-11-09
+- [Quantifying artificial intelligence through algorithmic generalization](https://www.nature.com/articles/s42256-025-01092-w): paper · added 2025-10-12
+
+### Geometric & Graph Learning
+
+- [Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation](https://arxiv.org/abs/2603.23398): paper · added 2026-08-10
+- [The Origins of Representation Manifolds in Large Language Models](https://arxiv.org/abs/2505.18235): paper · added 2026-05-10
+- [Representational Curvature Modulates Behavioral Uncertainty in Large Language Models](https://arxiv.org/abs/2604.23985v1): paper · added 2026-05-09
+- [Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost](https://arxiv.org/abs/2412.08541): paper · added 2026-04-20
+- [J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds](https://github.com/supsi-dacd-isaac/JNLR): repo · added 2026-04-15
+- [PolyGraph Discrepancy: a classifier-based metric for graph generation](https://arxiv.org/abs/2510.06122): paper · added 2026-04-15
+- [The Information Geometry of Softmax: Probing and Steering](https://arxiv.org/abs/2602.15293): paper · added 2026-04-11
+- [k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS](https://openreview.net/forum?id=4Y5kxbH2fI#discussion): paper · added 2026-04-03
+- [Pytorch Volumetric](https://github.com/UM-ARM-Lab/pytorch_volumetric): repo · added 2026-03-29
+- [Geometric kernels on manifolds, meshes and graphs](https://github.com/geometric-kernels/GeometricKernels): repo · added 2026-03-13
+- [The Spacetime of Diffusion Models: An Information Geometry Perspective](https://arxiv.org/abs/2505.17517): paper · added 2026-02-25
+- [An end-to-end attention-based approach for learning on graphs](https://www.nature.com/articles/s41467-025-60252-z): paper · added 2026-02-19
+- [Is All Learning (Natural) Gradient Descent?](https://arxiv.org/abs/2409.16422): paper · added 2026-01-11
+- [An Equivariance Toolbox for Learning Dynamics](https://www.arxiv.org/abs/2512.21447): paper · added 2026-01-08
+- [Graph Embeddings at scale with Spark and GraphFrames](https://semyonsinchenko.github.io/ssinchenko/post/graphframes-embeddings): web · added 2025-12-28
+- [GraphBench: Next-generation graph learning benchmarking](https://arxiv.org/abs/2512.04475): paper · added 2025-12-17
+- [Diffusion Generative Modeling on Lie Group Representations](https://arxiv.org/pdf/2502.02513): paper · added 2025-11-28
+- [Geodesic Calculus on Latent Space](https://sacha-wendling.vercel.app/posts/geodesic-calculus-on-latent-space): blog · added 2025-11-16
+- [A geometric framework for momentum-based optimizers for low-rank training](https://arxiv.org/pdf/2506.17475): paper · added 2025-10-12
+- [Uncertainty Modeling in Graph Neural Networks via Stochastic Differential Equations](https://arxiv.org/abs/2408.16115): paper · added 2025-10-12
+
+### Machine Learning
+
+- [A Pattern Language for Machine Learning Tasks](https://arxiv.org/pdf/2606.28984): paper · added 2026-11-05
+- [Provable cluster-preserving visualizations with curvature-based stochastic neighbor embeddings](https://www.pnas.org/doi/10.1073/pnas.2509171123): paper · added 2026-07-29
+- [Fast and memory-efficient classical machine learning operators](https://github.com/FlashML-org/flashlib): repo · added 2026-05-29
+- [Active Statistical Inference](https://arxiv.org/pdf/2403.03208): paper · added 2026-04-20
+- [How Does Machine Learning Manage Complexity?](https://arxiv.org/abs/2604.07233): paper · added 2026-04-11
+- [A periodic table for machine learning](https://www.microsoft.com/en-us/research/articles/a-periodic-table-for-machine-learning/): web · added 2026-03-03
+- [Hands-On Machine Learning with Scikit-Learn and PyTorch](https://github.com/ageron/handson-mlp): repo · added 2025-11-01
+- [AutoML-Zero: Evolving Machine Learning Algorithms From Scratch](https://proceedings.mlr.press/v119/real20a.html): web · added 2025-10-12
+- [One Sample is Enough to Make Conformal Prediction Robust](https://arxiv.org/abs/2506.16553): paper · added 2025-10-12
+- [Least squares variational inference](https://arxiv.org/abs/2502.18475): paper · added 2025-10-12
+
+### Math & Theorem Proving
+
+- [Goedel-Prover-V3](https://princeton-pli.github.io/Goedel-Prover-V3/): web · added 2026-12-05
+- [Search 18 million+ mathematical dependencies](https://www.theoremsearch.com/theorem-graph): web · added 2026-06-30
+- [MathCode: A Frontier Mathematical Coding Agent](https://github.com/math-ai-org/mathcode): repo · added 2026-04-04
+- [Discovering mathematical concepts through a multi-agent system](https://arxiv.org/abs/2603.04528): paper · added 2026-04-04
+- [HorizonMath: Measuring AI Progress Toward Mathematical Discovery with Automatic Verification](https://arxiv.org/abs/2603.15617): paper · added 2026-03-29
+- [Axiom Prover](https://github.com/AxiomMath/axplorer): repo · added 2026-03-28
+- [Compression is all you need: Modeling Mathematics](https://arxiv.org/abs/2603.20396): paper · added 2026-03-28
+- [Artificial Intelligence and Mathematics](https://siddhartha-gadgil.github.io/automating-mathematics/): web · added 2026-01-13
+- [Long-horizon Reasoning Agent for Olympiad-Level Mathematical Problem Solving](https://huggingface.co/papers/2512.10739): paper · added 2025-12-13
+- [Towards Robust Mathematical Reasoning](https://imobench.github.io/): web · added 2025-11-08
+- [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864): paper · added 2025-11-08
+- [Automated Lean Proofs for Every Type](https://www.galois.com/articles/automated-lean-proofs-for-every-type): web · added 2025-10-17
+- [Mathematical discovery in the age of artificial intelligence](https://www.nature.com/articles/s41567-025-03042-0): paper · added 2025-10-15
+- [Moritz frenzel 75a11289 genaide phd generativeai activity 7383655669326966784 qW3U (linkedin.com)](https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U): blog · added 2025-10-15
+- [115306424727150237 (mathstodon.xyz)](https://mathstodon.xyz/@tao/115306424727150237): web · added 2025-10-15
+- [Aristotle: IMO-level Automated Theorem Proving](https://arxiv.org/abs/2510.01346): paper · added 2025-10-15
+- [The Math Is Haunted](https://overreacted.io/the-math-is-haunted/): web · added 2025-10-12
+- [The strong Prime Number Theorem](https://github.com/math-inc/strongpnt): repo · added 2025-10-12
+- [LeanTutor: A Formally-Verified AI Tutor for Mathematical Proofs](https://arxiv.org/abs/2506.08321): paper · added 2025-10-12
+
+### Optimization
+
+- [GTSAM 4.3](https://gtsam.org/): web · added 2026-09-24
+- [Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization](https://arxiv.org/abs/2606.16899): paper · added 2026-09-07
+- [From High Dimensions to One](https://zenodo.org/records/21721503): web · added 2026-08-10
+- [Zeroth-Order Optimization at the Edge of Stability](https://arxiv.org/abs/2604.14669): paper · added 2026-05-10
+- [Differentiating through optimization with the IFT](https://justintchiu.com/blog/ift/): blog · added 2026-04-20
+- [Nonconvex, Nonsmooth Optimizer](https://frankecurtis.github.io/NonOpt/): web · added 2026-04-14
+- [Evolution Strategies at the Hyperscale](https://eshyperscale.github.io/): web · added 2026-03-31
+- [Preconditioned inexact stochastic ADMM for deep models](https://www.nature.com/articles/s42256-026-01182-3): paper · added 2026-02-24
+- [Adam Improves Muon: Adaptive Moment Estimation with Orthogonalized Momentum](https://arxiv.org/abs/2602.17080): paper · added 2026-02-24
+- [Understanding Optimization in Deep Learning with Central Flows](https://arxiv.org/abs/2410.24206): paper · added 2025-10-12 · also in: Deep Learning
+
+### Reinforcement Learning
+
+- [Exploy: EXport and dePLOY Reinforcement Learning policies](https://github.com/rai-opensource/exploy): repo · added 2026-10-09
+- [Modern Reinforcement Learning in Practice — From Code to Theory](https://walkinglabs.github.io/hands-on-modern-rl/en/): web · added 2026-08-11
+- [Finding the Time to Think in Real-Time RL](https://aneeshers.github.io/realtime-rl/): web · added 2026-07-01
+- [Hands-On Modern Reinforcement Learning](https://github.com/walkinglabs/hands-on-modern-rl): repo · added 2026-05-27
+- [Delightful Policy Gradient](https://arxiv.org/abs/2603.14608v1): paper · added 2026-04-15
+- [Stable Deep Reinforcement Learning via Isotropic Gaussian Representations](https://arxiv.org/abs/2602.19373): paper · added 2026-04-15
+- [Understanding and Improving Hyperbolic Deep Reinforcement Learning](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl): repo · added 2026-04-07
+- [FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control](https://github.com/Holiday-Robot/FlashSAC): repo · added 2026-04-07
+- [KL-Regularized Reinforcement Learning is Designed to Mode Collapse](https://arxiv.org/abs/2510.20817): paper · added 2026-04-04
+- [What Does Flow Matching Bring To TD Learning?](https://arxiv.org/abs/2603.04333): paper · added 2026-03-07
+- [Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty](https://arxiv.org/abs/2602.18312): paper · added 2026-03-07
+- [Gradient Regularization for RLHF/RLVR in TRL](https://github.com/JohannesAck/gradientregularization_trl): repo · added 2026-02-25
+- [Spectral Bellman Method: Unifying Representation and Exploration in RL](https://arxiv.org/abs/2507.13181): paper · added 2026-02-25
+- [SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling](https://arxiv.org/abs/2509.25756): paper · added 2026-02-16
+- [Maximum Likelihood Reinforcement Learning](https://arxiv.org/abs/2602.02710): paper · added 2026-02-08
+- [Q-learning with Adjoint Matching](https://github.com/colinqiyangli/qam): repo · added 2026-02-03
+- [Variance Reduction for Long-Horizon LLM-RL](https://yingru.notion.site/The-Optimal-Token-Baseline-399211a558b782cfa936014c0d42dfb8): blog · added 2025-12-28
+- [1000 Layer Networks for Self-Supervised RL](https://wang-kevin3290.github.io/scaling-crl): web · added 2025-12-13
+- [LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios](https://github.com/opendilab/LightZero): repo · added 2025-12-13
+- [Normalizing Flows are Capable Models for RL](https://arxiv.org/abs/2505.23527): paper · added 2025-12-13
+- [Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp.](https://github.com/rewarped/rewarped): repo · added 2025-12-12
+- [Parallelised Q-Network for Continuous Action Spaces](https://mttga.github.io/posts/pqn_continuous/): blog · added 2025-11-16
+- [Tianshouis a reinforcement learning library based on pure PyTorch and Gymnasium](https://github.com/thu-ml/tianshou): repo · added 2025-11-10
+- [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models](https://arxiv.org/abs/2505.24864): paper · added 2025-11-07
+- [Training Critics via Flow-Matching for Scaling Compute In Value-Based RL](https://github.com/CMU-AIRe/floq): repo · added 2025-11-02
+- [Value Flows](https://arxiv.org/abs/2510.07650): paper · added 2025-11-02
+- [An interface library for RL post training with environments](https://github.com/meta-pytorch/OpenEnv): repo · added 2025-10-25 · also in: Model Training
+- [Democratizing Reinforcement Learning for LLMs](https://github.com/rllm-org/rllm): repo · added 2025-10-17
+- [Dual Goal Representations](https://arxiv.org/abs/2510.06714): paper · added 2025-10-17
+- [floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL](https://arxiv.org/abs/2509.06863): paper · added 2025-10-12
+- [Flow Matching Policy Gradients](https://arxiv.org/abs/2507.21053): paper · added 2025-10-12
+
+## Models
+
+### 3D
+
+- [π^4: A Foundation Model for 4D Scene Geometry and Motion](https://github.com/yyfz/Pi4): repo · added 2026-11-22
+- [MoSE3: Learning World-Space SE(3) at Every Pixel](https://arxiv.org/abs/2610.03716): paper · added 2026-10-11
+- [Surflo Consistent 3D Surface Flow Model with Global State](https://anttwo.github.io/surflo/): web · added 2026-10-02
+- [Déjà View: Looping Transformers for Multi-View 3D Reconstruction](https://github.com/nv-tlabs/dvlt): repo · added 2026-05-31
+- [Real-time 3D full-body reconstruction](https://github.com/AmmarkoV/SAM3DBody-cpp): repo · added 2026-05-29
+- [Pixal3D: Pixel-Aligned 3D Generation from Images](https://github.com/TencentARC/Pixal3D): repo · added 2026-05-26
+- [Modly - Local, open source, AI-powered image-to-3D mesh generatio](https://github.com/lightningpixel/modly): repo · added 2026-05-10
+- [Boxer: Robust Lifting of Open-World 2D Bounding Boxes to 3D](https://github.com/facebookresearch/boxer): repo · added 2026-04-15
+- [Free-Range Gaussians: Non-Grid-Aligned Generative 3D Gaussian Reconstruction](https://arxiv.org/abs/2604.04874): paper · added 2026-04-08
+- [SpatialLM: Training Large Language Models for Structured Indoor Modeling](https://github.com/manycore-research/SpatialLM): repo · added 2026-04-05
+- [SAM 3D Body: Robust Full-Body Human Mesh Recovery](https://github.com/facebookresearch/sam-3d-body): repo · added 2026-03-17
+- [SAM 3D Objects with Multi-view Images](https://github.com/devinli123/MV-SAM3D): repo · added 2026-03-16
+- [Utonia: Toward One Encoder for All Point Clouds](https://github.com/Pointcept/Utonia): repo · added 2026-03-09
+- [tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction](https://cwchenwang.github.io/tttLRM/): web · added 2026-02-26
+- [PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image](https://physx-anything.github.io): web · added 2026-02-21
+- [TRELLIS.2: Native and Compact Structured Latents for 3D](https://microsoft.github.io/TRELLIS.2/): web · added 2025-12-20
+- [MapAnything: Universal Feed-Forward Metric 3D Reconstruction](https://github.com/facebookresearch/map-anything): repo · added 2025-12-20
+- [Sharp Monocular View Synthesis in Less Than a Second](https://github.com/apple/ml-sharp): repo · added 2025-12-20
+- [Native and Compact Structured Latents for 3D Generation](https://github.com/microsoft/TRELLIS.2): repo · added 2025-12-17
+- [PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image](https://github.com/ziangcao0312/PhysX-Anything): repo · added 2025-11-28
+- [Meta SAM 3D](https://ai.meta.com/sam3d/): web · added 2025-11-20
+- [Fast and Universal 3D reconstruction model for versatile tasks](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror): repo · added 2025-11-02
+- [4DNeX: Feed-Forward 4D Generative Modeling Made Easy](https://4dnex.github.io/): web · added 2025-11-01
+- [Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation](https://research.nvidia.com/labs/toronto-ai/lyra/): web · added 2025-11-01
+- [Rectified Point Flow: Generic Point Cloud Pose Estimation](https://rectified-pointflow.github.io/): web · added 2025-11-01
+- [CityDreamer4D: Compositional Generative Model of Unbounded 4D Cities](https://github.com/hzxie/CityDreamer4D): repo · added 2025-11-01
+- [FlashWorld: High-quality 3D Scene Generation within Seconds](https://github.com/imlixinyang/FlashWorld): repo · added 2025-10-23
+- [OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion](https://github.com/HKU-MMLab/OmniPart): repo · added 2025-10-23
+- [Steerable Scene Generation with Post Training and Inference-Time Search](https://steerable-scene-generation.github.io/): web · added 2025-10-17
+- [FlowR: Flowing from Sparse to Dense 3D Reconstructions](https://tobiasfshr.github.io/pub/flowr/): web · added 2025-10-16
+- [Open-YOLO 3D: Towards Fast and Accurate Open-Vocabulary 3D Instance Segmentation](https://github.com/aminebdj/OpenYOLO3D): repo · added 2025-10-16
+- [UniGS: Unified Geometry-Aware Gaussian Splatting for Multimodal Rendering](https://arxiv.org/abs/2510.12174): paper · added 2025-10-16
+- [SuperDec: 3D Scene Decomposition with Superquadric Primitives](https://github.com/elisabettafedele/superdec): repo · added 2025-10-15
+
+### Computer Vision
+
+- [A 4B grounding foundation model for physical intelligence](https://github.com/groundingpi/GroundingPI): repo · added 2026-10-18
+- [Marigold V2 Revisiting Diffusion Transformers for Monocular Depth Estimation](https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web): demo · added 2026-09-15
+- [LocateAnything](https://research.nvidia.com/labs/lpr/locate-anything/): web · added 2026-05-29
+- [Information-Driven Design of Imaging Systems](https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/): blog · added 2026-04-15
+- [Refine high-quality datasets and visual AI models](https://github.com/voxel51/fiftyone): repo · added 2026-04-14
+- [OpenCap Monocular](https://github.com/utahmobl/opencap-monocular): repo · added 2026-04-08
+- [Efficient Universal Perception Encoder](https://github.com/facebookresearch/eupe): repo · added 2026-04-02
+- [InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields](https://github.com/zju3dv/InfiniDepth): repo · added 2026-03-28
+- [Wrapper of 50+ image matching models with a unified interface](https://github.com/gmberton/vismatch): repo · added 2026-03-17
+- [DART: Detect Anything in Real Time](https://github.com/mkturkcan/DART): repo · added 2026-03-16
+- [Free Motion Capture for Everyone](https://github.com/freemocap/freemocap): repo · added 2026-02-22 · also in: Projects & Demos
+- [Reconstruct Anything Model](https://github.com/matthieutrs/ram): repo · added 2026-02-16
+- [AM-RADIO: Agglomerative Vision Foundation Model - Reduce All Domains Into One](https://github.com/NVlabs/RADIO): repo · added 2026-01-31
+- [Detection, Pose Estimation and Segmentation for Multiple Bodies: Closing the Virtuous Circle](https://github.com/MiraPurkrabek/BBoxMaskPose): repo · added 2026-01-31
+- [OneVision Encoder](https://github.com/EvolvingLMMs-Lab/OneVision-Encoder): repo · added 2026-01-03
+- [Qwen-Image-Layered](https://github.com/QwenLM/Qwen-Image-Layered): repo · added 2025-12-22
+- [In Pursuit of Pixel Supervision for Visual Pre-training](https://github.com/facebookresearch/pixio): repo · added 2025-12-20
+- [AnyUp: Universal Feature Upsampling](https://github.com/wimmerth/anyup): repo · added 2025-11-28
+- [FoundationStereo: Zero-Shot Stereo Matching](https://github.com/NVlabs/FoundationStereo/): repo · added 2025-11-17
+- [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3): repo · added 2025-11-14
+- [Qwen-Image-Lightning](https://github.com/ModelTC/Qwen-Image-Lightning/): repo · added 2025-11-13
+- [EdgeTAM: On-Device Track Anything Model](https://github.com/facebookresearch/EdgeTAM): repo · added 2025-11-09
+- [Image Matching Models](https://github.com/alexstoken/image-matching-models): repo · added 2025-11-02
+- [Pixel-Perfect Depth](https://github.com/gangweix/pixel-perfect-depth): repo · added 2025-10-18
+- [Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry](https://arxiv.org/pdf/2510.08638): paper · added 2025-10-15
+- [3D Human Motion Generation and Simulation Tutorial](https://3dmogen.github.io/): web · added 2025-10-12
+- [SSDD: Single-Step Diffusion Decoder for Efficient Image Tokenization](https://huggingface.co/facebook/SSDD): model · added 2025-10-12
+- [DINO-Foresight: Looking into the Future with DINO](https://github.com/Sta8is/DINO-Foresight): repo · added 2025-10-12
+- [AToken: A Unified Tokenizer for Vision](https://arxiv.org/abs/2509.14476): paper · added 2025-10-12
+
+### Embeddings
+
+- [pplx-embed-v2](https://huggingface.co/collections/perplexity-ai/pplx-embed-v2): model · added 2026-10-10
+- [harrier-oss-v1 is a family of multilingual text embedding models developed by Microsoft](https://huggingface.co/microsoft/harrier-oss-v1-0.6b): model · added 2026-04-03
+- [LLM2VEC-GEN: Generative Embeddings from Large Language Models](https://github.com/McGill-NLP/llm2vec-gen): repo · added 2026-03-12
+- [voyage-4-nano](https://huggingface.co/voyageai/voyage-4-nano): model · added 2026-01-31
+- [mmBERT: A Modern Multilingual Encoder](https://huggingface.co/jhu-clsp/mmBERT-base): model · added 2025-11-01
+- [LFM2-ColBERT-350M: One Model to Embed Them All](https://huggingface.co/LiquidAI/LFM2-ColBERT-350M): model · added 2025-11-01
+- [EmbeddingGemma](https://huggingface.co/blog/embeddinggemma): blog · added 2025-10-12
+- [MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction](https://arxiv.org/abs/2509.18095): paper · added 2025-10-12
+
+### GenAI (Image & Video)
+
+- [PDMD: Projected Distribution Matching Distillation for Video Diffusion Models](https://arxiv.org/abs/2609.35768): paper · added 2026-10-25
+- [MiniMax H3](https://github.com/MiniMax-AI/MiniMax-H3): repo · added 2026-10-13
+- [Ideogram 4: Open image model at the forefront of design](https://github.com/ideogram-oss/ideogram4): repo · added 2026-06-08
+- [FastVideo is a unified post-training and real-time inference framework for accelerated video generation](https://github.com/hao-ai-lab/FastVideo): repo · added 2026-04-10
+- [VOID: Video Object and Interaction Deletion](https://github.com/Netflix/void-model): repo · added 2026-04-08
+- [Speed by Simplicity: A Single-Stream Architecture for Fast Audio-Video Generative Foundation Model](https://github.com/GAIR-NLP/daVinci-MagiHuman): repo · added 2026-03-24
+- [Edit Banana: A framework for converting statistical formats into editable](https://github.com/BIT-DataLab/Edit-Banana): repo · added 2026-03-17
+- [MultiShotMaster: A Controllable Multi-Shot Video Generation Framework](https://github.com/KlingAIResearch/MultiShotMaster): repo · added 2026-02-23
+- [Wan: Open and Advanced Large-Scale Video Generative Models](https://github.com/Wan-Video/Wan2.2): repo · added 2025-12-29
+- [LongCat-Video](https://github.com/meituan-longcat/LongCat-Video): repo · added 2025-12-29
+- [TurboDiffusion: 100–205× Acceleration of Video Diffusion Models](https://github.com/thu-ml/TurboDiffusion): repo · added 2025-12-17
+- [Vision Bridge Transformer at Scale](https://github.com/Yuanshi9815/ViBT): repo · added 2025-12-02
+- [⚡️- Image - An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer](https://github.com/Tongyi-MAI/Z-Image): repo · added 2025-12-01
+- [SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer](https://nvlabs.github.io/Sana/Video/): web · added 2025-11-28
+- [Flux 2](https://github.com/black-forest-labs/flux2): repo · added 2025-11-26
+- [ChronoEdit: Towards Temporal Reasoning for Image Editing and World Simulation](https://github.com/nv-tlabs/ChronoEdit): repo · added 2025-11-12
+- [Qwen Image Edit — Camera Angle Control](https://huggingface.co/spaces/linoyts/Qwen-Image-Edit-Angles): demo · added 2025-11-09
+- [Temporal Embeddings of Surface Spectra for Earth Representation and Analysis](https://github.com/ucam-eo/tessera): repo · added 2025-11-01 · also in: Earth, Agriculture & Geo
+- [SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer](https://github.com/NVlabs/Sana): repo · added 2025-11-01
+- [Video-As-Prompt: Unified Semantic Control for Video Generation](https://github.com/bytedance/Video-As-Prompt): repo · added 2025-10-23
+
+### Generative Models
+
+- [Simplifying and Improving On-Policy Distillation for Few-Step Diffusion](https://zjwfufu.github.io/SMD-Page/): web · added 2026-11-03
+- [Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps](https://tonyauyeung.github.io/scallop/): web · added 2026-10-23
+- [Explorative Modeling](https://explorative-modeling.github.io/): web · added 2026-08-03
+- [Breaking the Curse of Dimensionality: Diffusion Models Efficiently Learn Low-Dimensional Distributions](https://arxiv.org/abs/2409.02426): paper · added 2026-06-29
+- [Rex: Algebraically reversible solvers for diffusion models](https://rex-solver.github.io/): web · added 2026-06-08
+- [Flowing with Confidence](https://arxiv.org/abs/2605.18472): paper · added 2026-06-01
+- [Generative Modeling with Flux Matching](https://arxiv.org/abs/2605.07319v1): paper · added 2026-05-12
+- [TUNA-2: Pixel Embeddings Beat Vision Encoders for Unified Understanding and Generation](https://github.com/facebookresearch/tuna-2): repo · added 2026-04-30
+- [Self-Flow: Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis](https://github.com/black-forest-labs/Self-Flow): repo · added 2026-03-19
+- [DiffiT: Diffusion Vision Transformers for Image Generation](https://github.com/NVlabs/DiffiT): repo · added 2026-03-09
+- [The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning](https://arxiv.org/abs/2602.18428): paper · added 2026-02-24
+- [Learning on the Manifold: Unlocking Standard Diffusion Transformers with Representation Encoders](https://arxiv.org/abs/2602.10099): paper · added 2026-02-24
+- [EB-JEPA - Energy-Based Joint-Embedding Predictive Architectures](https://github.com/facebookresearch/eb_jepa): repo · added 2026-02-22
+- [PixelGen: Pixel Diffusion Beats Latent Diffusion with Perceptual Loss](https://github.com/Zehong-Ma/PixelGen): repo · added 2026-02-06
+- [Generative Modeling via Drifting](https://lambertae.github.io/projects/drifting): web · added 2026-02-05
+- [Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders](https://arxiv.org/abs/2601.16208): paper · added 2026-02-03
+- [One-step Latent-free Image Generation with Pixel Mean Flows](https://arxiv.org/abs/2601.22158): paper · added 2026-01-31
+- [Implementation of rectified flow and some of its followup research / improvements in Pytorch](https://github.com/lucidrains/rectified-flow-pytorch): repo · added 2026-01-03
+- [TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows](https://github.com/inclusionAI/TwinFlow): repo · added 2026-01-03
+- [Improved Mean Flows: On the Challenges of Fastforward Generative Models](https://arxiv.org/abs/2512.02012): paper · added 2025-12-20
+- [Just image Transformer (JiT) for Pixel-space Diffusion](https://github.com/LTH14/JiT): repo · added 2025-11-28
+- [pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation](https://github.com/Lakonik/piFlow): repo · added 2025-11-10
+- [FARMER: Flow AutoRegressive Transformer over Pixels](https://huggingface.co/papers/2510.23588): paper · added 2025-11-01
+- [REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers](https://github.com/End2End-Diffusion/REPA-E): repo · added 2025-10-23
+- [Calibrating Generative Models](https://github.com/smithhenryd/cgm): repo · added 2025-10-16
+- [Diffusion Transformers with Representation Autoencoders](https://github.com/bytetriper/RAE): repo · added 2025-10-15
+- [Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling](https://arxiv.org/abs/2510.01329): paper · added 2025-10-15
+- [DiffuseNNX library for diffusion and flow matching generative algorithms](https://github.com/willisma/diffuse_nnx): repo · added 2025-10-14
+- [Learn to Guide Your Diffusion Model](https://arxiv.org/abs/2510.00815): paper · added 2025-10-13
+- [TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture](https://github.com/AlmondGod/tinyworlds): repo · added 2025-10-12
+- [Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models](https://arxiv.org/abs/2510.02300): paper · added 2025-10-12
+- [A Theoretical Analysis of Discrete Flow Matching Generative Models](https://arxiv.org/abs/2509.22623): paper · added 2025-10-12
+- [Energy-Weighted Flow Matching: Unlocking Continuous Normalizing Flows for Efficient and Scalable Boltzmann Sampling](https://arxiv.org/abs/2509.03726): paper · added 2025-10-12
+- [STARFlow: Scaling Latent Normalizing Flows for High-resolution Image Synthesis](https://arxiv.org/abs/2506.06276): paper · added 2025-10-12
+
+### LLMs
+
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
+- [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
+- [Large Flow Language Models](https://arxiv.org/abs/2610.28559): paper · added 2026-10-28
+- [Context Language Models](https://github.com/facebookresearch/context-language-models): repo · added 2026-10-02
+- [Contrastive Language Models](https://contrastive-lm.notion.site/): blog · added 2026-09-24
+- [nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4): model · added 2026-06-15
+- [Meridian: Augmenting Language Models with a Deterministic WASM Coprocessor via Cross-Attention](https://nnrepl.replit.app/ffn-interpreter-slides/): web · added 2026-04-15
+- [The Illusion of Stochasticity in LLMs](https://arxiv.org/abs/2604.06543): paper · added 2026-04-10
+- [nvidia/Gemma-4-31B-IT-NVFP4](https://huggingface.co/nvidia/Gemma-4-31B-IT-NVFP4): model · added 2026-04-07
+- [1-bit Bonsai: The First Commercially Viable 1-bit LLMs](https://prismml.com/news/bonsai-8b): web · added 2026-04-03
+- [Training Language Models via Neural Cellular Automata](https://hanseungwook.github.io/blog/nca-pre-pre-training/): blog · added 2026-03-13
+- [Olmo Hybrid and future LLM architectures](https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures): web · added 2026-03-07
+- [Reversing Large Language Models for Efficient Training and Fine-Tuning](https://arxiv.org/abs/2512.02056): paper · added 2026-03-02
+- [CALM: Continuous Autoregressive Language Models](https://github.com/shaochenze/calm): repo · added 2026-02-26
+- [Distilled models ready for local deployment](https://teichai.com/models): web · added 2026-02-22
+- [One-step Language Modeling via Continuous Denoising](https://arxiv.org/abs/2602.16813): paper · added 2026-02-22
+- [LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss](https://arxiv.org/abs/2602.12005): paper · added 2026-02-14
+- [MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](https://arxiv.org/abs/2602.00398): paper · added 2026-02-10
+- [Fast and Lossless BitNet b1.58 Inference on CPUs](https://github.com/microsoft/BitNet): repo · added 2026-02-01
+- [Recursive Language Models](https://arxiv.org/abs/2512.24601v1): paper · added 2026-01-03
+- [FunctionGemma: Bringing bespoke function calling to the edge](https://blog.google/technology/developers/functiongemma/): blog · added 2025-12-20
+- [Tokenization in Transformers v5: Simpler, Clearer, and More Modular](https://huggingface.co/blog/tokenizers): blog · added 2025-12-20
+- [NVIDIA Nemotron 3 Family of Models](https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942): web · added 2025-12-17
+- [MiniMax-M2, a model built for Max coding & agentic workflows](https://github.com/MiniMax-AI/MiniMax-M2): repo · added 2025-12-17
+- [Continuous Autoregressive Language Models](https://huggingface.co/papers/2510.27688): paper · added 2025-11-04
+- [Belief in the Machine: Investigating Epistemological Blind Spots of Language Models](https://github.com/suzgunmirac/belief-in-the-machine): repo · added 2025-11-04
+- [Language Models are Injective and Hence Invertible](https://huggingface.co/papers/2510.15511): paper · added 2025-11-02
+- [Less is More: Recursive Reasoning with Tiny Networks](https://github.com/SamsungSAILMontreal/TinyRecursiveModels): repo · added 2025-11-02
+- [Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning](https://arxiv.org/abs/2509.13351): paper · added 2025-11-01
+- [Extracting alignment data in open models](https://arxiv.org/abs/2510.18554): paper · added 2025-10-25
+- [Understanding In-context Learning of Addition via Activation Subspaces](https://arxiv.org/abs/2505.05145): paper · added 2025-10-17
+- [Prompt optimization can enable AI control research](https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research): blog · added 2025-10-12 · also in: Prompt Optimization
+- [RND1: Scaling Diffusion Language Models](https://github.com/RadicalNumerics/RND1): repo · added 2025-10-12
+- [GEPA: System Optimization through Reflective Text Evolution](https://github.com/gepa-ai/gepa): repo · added 2025-10-12
+- [Learning to Reason for Hallucination Span Detection](https://arxiv.org/abs/2510.02173): paper · added 2025-10-12 · also in: Trustworthiness & Hallucination
+- [Regression Language Models for Code](https://arxiv.org/abs/2509.26476): paper · added 2025-10-12
+- [LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures](https://arxiv.org/abs/2509.14252): paper · added 2025-10-12
+- [CS 329X: Human-Centered LLMs](https://web.stanford.edu/class/cs329x): web · added 2025-10-11
+
+### Multimodal
+
+- [MEG-XL is a pre-trained model for non-invasive electrophysiological brain signals](https://github.com/neural-processing-lab/MEG-XL): repo · added 2026-05-20
+- [A 3B-active-parameter native unified multimodal model for image and video understanding, generation, and editing](https://github.com/bytedance/Lance): repo · added 2026-05-20
+- [Multimodal Embedding & Reranker Models with Sentence Transformers](https://huggingface.co/blog/multimodal-sentence-transformers): blog · added 2026-04-11
+- [LongCat-Next, a native multimodal model that processes text, vision, and audio under a single autoregressive objective](https://github.com/meituan-longcat/LongCat-Next): repo · added 2026-04-01
+- [MIRAGE: The Illusion of Visual Understanding](https://arxiv.org/abs/2603.21687): paper · added 2026-03-29 · also in: Benchmarks & Evaluation
+- [A Foundation Model of Vision, Audition, and Language for In-Silico Neuroscience](https://github.com/facebookresearch/tribev2): repo · added 2026-03-28
+- [Multimodal learning with next-token prediction for large multimodal models](https://www.nature.com/articles/s41586-025-10041-x): paper · added 2026-02-03
+- [Perception Models: State-of-the-art Image & Video CLIP, Multimodal Large Language Models, and More](https://github.com/facebookresearch/perception_models): repo · added 2025-12-22
+
+### Reasoning
+
+- [Recurrent Looped Transformer](https://yifanzhang-pro.github.io/recurrent-looped-tranformer/): web · added 2026-09-15
+- [Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners](https://arxiv.org/abs/2606.29150): paper · added 2026-09-15
+- [Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers](https://arxiv.org/abs/2606.18206): paper · added 2026-06-22
+- [Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning](https://arxiv.org/pdf/2605.21488v1): paper · added 2026-06-04
+- [Phi-4-Reasoning-Vision-15B is a compact open-weight multimodal reasoning model](https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B): model · added 2026-03-07
+- [Steering Large Reasoning Models towards Concise Reasoning via Flow Matching](https://openreview.net/pdf?id=qwcJMdGerK): paper · added 2026-02-16
+- [Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought](https://arxiv.org/abs/2511.07124): paper · added 2026-01-07
+- [Universal Reasoning Model](https://github.com/zitian-gao/URM): repo · added 2025-12-20
+- [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/abs/2510.04871): paper · added 2025-12-20
+- [NVIDIA Nemotron 3 Nano - How To Run Guide](https://docs.unsloth.ai/models/nemotron-3): web · added 2025-12-15
+- [Baguettotron is a 321 million parameters generalist Small Reasoning Model](https://huggingface.co/PleIAs/Baguettotron): model · added 2025-11-14
+- [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://github.com/WeiboAI/VibeThinker): repo · added 2025-11-12
+- [Reasoning with Sampling](https://github.com/aakaran/reasoning-with-sampling): repo · added 2025-11-02
+- [Algorithmic Primitives and Compositional Geometry of Reasoning in Language Models](https://www.arxiv.org/abs/2510.15987#): paper · added 2025-11-01
+- [The Geometry of Reasoning: Flowing Logics in Representation Space](https://github.com/MasterZhou1/Reasoning-Flow): repo · added 2025-10-19
+- [LightReasoner: Can Small Language Models Teach Large Language Models Reasoning](https://github.com/HKUDS/LightReasoner): repo · added 2025-10-15
+- [Verifying Chain-of-Thought Reasoning via Its Computational Graph](https://arxiv.org/abs/2510.09312): paper · added 2025-10-15
+- [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/pdf/2510.07358): paper · added 2025-10-15
+- [Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](https://arxiv.org/abs/2510.03206): paper · added 2025-10-15
+- [What is Reasoning Behind LLM](https://rz0718.github.io/articles/2025/07/18/Reasoning-LLM.html): web · added 2025-10-12
+- [RLAD: RL through Abstraction Discovery](https://cohenqu.github.io/rlad.github.io/): web · added 2025-10-12
+- [The Markovian Thinker](https://github.com/McGill-NLP/the-markovian-thinker): repo · added 2025-10-12
+
+### Speech
+
+- [Supertonic is a lightning-fast, on-device multilingual text-to-speech system](https://github.com/supertone-inc/supertonic): repo · added 2026-06-14
+- [WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling](https://github.com/cwx-worst-one/WavTTS): repo · added 2026-06-08
+- [WavFlow: Audio Generation in Waveform Space](https://github.com/facebookresearch/wavflow): repo · added 2026-05-27
+- [VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning](https://github.com/OpenBMB/VoxCPM/): repo · added 2026-04-07
+- [OmniVoice - High-Quality Voice Cloning TTS for 600+ Languages](https://github.com/k2-fsa/OmniVoice?tab=readme-ov-file): repo · added 2026-04-03
+- [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026): model · added 2026-03-28
+- [TADA: A Generative Framework for Speech Modeling via Text-Acoustic Dual Alignment](https://huggingface.co/HumeAI/tada-3b-ml): model · added 2026-03-11
+- [The open-source voice synthesis studio powered by Qwen3-TTS](https://github.com/jamiepine/voicebox): repo · added 2026-02-17
+- [Soprano: Instant, Ultra-Realistic Text-to-Speech](https://github.com/ekwek1/soprano): repo · added 2025-12-26
+- [Open Source framework for voice and multimodal conversational AI](https://github.com/pipecat-ai/pipecat): repo · added 2025-12-04
+- [Maya1 is a state-of-the-art speech model for expressive voice generation](https://huggingface.co/maya-research/maya1): model · added 2025-11-09
+- [Synthetic Dialog Generation and Analysis with LLMs](https://github.com/idiap/sdialog): repo · added 2025-11-01
+- [VibeVoice: A Frontier Open-Source Text-to-Speech Model](https://huggingface.co/microsoft/VibeVoice-1.5B): model · added 2025-10-12
+- [nvidia/diar_sortformer_4spk-v1](https://huggingface.co/nvidia/diar_sortformer_4spk-v1): model · added 2025-10-12
+- [SoTA open-source TTS](https://github.com/resemble-ai/chatterbox): repo · added 2025-10-12
+- [Liquid Audio - Speech-to-Speech audio models by Liquid AI](https://github.com/Liquid4All/liquid-audio): repo · added 2025-10-12
+- [Hibiki: High-Fidelity Simultaneous Speech-To-Speech Translation](https://github.com/kyutai-labs/hibiki): repo · added 2025-10-12
+
+### Tabular
+
+- [TabFM: A zero-shot foundation model for tabular data](https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/): blog · added 2026-07-01
+- [TabICLv2: A state-of-the-art tabular foundation model](https://github.com/soda-inria/tabicl): repo · added 2026-02-13
+- [A Living Benchmark for Machine Learning on Tabular Data](https://github.com/autogluon/tabarena): repo · added 2025-11-27
+- [TabPFN: Foundation Model for Tabular Data](https://github.com/PriorLabs/tabPFN): repo · added 2025-11-16
+- [TabTune - A Unified Library for Inference and Fine-Tuning Tabular Foundation Models](https://github.com/Lexsi-Labs/TabTune): repo · added 2025-11-12
+- [AutoGluon Tabular - Foundational Models](https://auto.gluon.ai/dev/tutorials/tabular/tabular-foundational-models.html): web · added 2025-11-11
+
+### Time Series
+
+- [Timestral](https://github.com/mistralai/timestral): repo · added 2026-10-16
+- [Dynamics-informed machine learning for recovering extensive missing systems dynamics](https://www.nature.com/articles/s41467-026-77922-1): paper · added 2026-10-12
+- [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438): paper · added 2026-06-30
+- [Nexus : An Agentic Framework for Time Series Forecasting](https://arxiv.org/abs/2605.14389): paper · added 2026-05-27
+- [SDFlow: Similarity-Driven Flow Matching for Time Series Generation](https://arxiv.org/abs/2605.05736): paper · added 2026-05-08
+- [FlowState is the first time-scale adjustable Time Series Foundation Model](https://huggingface.co/ibm-research/flowstate): model · added 2026-03-24
+- [TimeCopilot is an open-source forecasting agent](https://github.com/TimeCopilot/timecopilot): repo · added 2026-03-11
+- [Forecast evaluation library](https://github.com/autogluon/fev): repo · added 2026-02-23
+- [Reverso - Efficient time-series foundation models for zero-shot forecasting](https://github.com/shinfxh/reverso): repo · added 2026-02-22
+- [Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers](https://arxiv.org/abs/2601.21641): paper · added 2026-01-31
+- [Time Series Library](https://github.com/thuml/Time-Series-Library): repo · added 2025-11-09
+- [DynaMix: True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics](https://github.com/DurstewitzLab/DynaMix-python): repo · added 2025-11-09
+- [Chronos: Pretrained Models for Probabilistic Time Series Forecasting](https://github.com/amazon-science/chronos-forecasting/tree/main): repo · added 2025-10-23
+- [OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data](https://github.com/StanfordBDHG/OpenTSLM): repo · added 2025-10-15
+- [Time Series Foundation Model](https://github.com/google-research/timesfm): repo · added 2025-10-12
+- [This Time is Different: An Observability Perspective on Time Series Foundation Models](https://arxiv.org/abs/2505.14766): paper · added 2025-10-12
+
+### Transformer Architectures
+
+- [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26
+- [Sparser, Faster, Lighter Transformer Language Models](https://github.com/SakanaAI/sparser-faster-llms): repo · added 2026-06-16
+- [LT2: Linear-Time Looped Transformers](https://charlesdddd.github.io/lt2/): web · added 2026-05-28
+- [The Recurrent Transformer: Greater Effective Depth and Efficient Decoding](https://arxiv.org/abs/2604.21215): paper · added 2026-04-28
+- [Pay Attention to Attention Distribution: A New Local Lipschitz Bound for Transformers](https://arxiv.org/abs/2507.07814): paper · added 2026-04-22
+- [NRGPT: An Energy-based Alternative for GPT](https://arxiv.org/abs/2512.16762): paper · added 2026-04-20
+- [On the Ability of Transformers to Verify Plans](https://arxiv.org/abs/2603.19954): paper · added 2026-04-15
+- [Interleaved Head Attention](https://arxiv.org/abs/2602.21371): paper · added 2026-04-15
+- [A Mechanistic Analysis of Looped Reasoning Language Models](https://arxiv.org/abs/2604.11791): paper · added 2026-04-14
+- [The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks](https://arxiv.org/abs/2603.05498): paper · added 2026-03-07
+- [Natten - Fast Multi-dimensional Sparse Attention](https://github.com/SHI-Labs/NATTEN): repo · added 2026-03-03
+- [Krause Synchronization Transformers](https://arxiv.org/abs/2602.11534): paper · added 2026-02-23
+- [LUCID: Attention with Preconditioned Representations](https://arxiv.org/abs/2602.10410): paper · added 2026-02-23
+- [Geometric and Dynamic Scaling in Deep Transformers](https://arxiv.org/abs/2601.01014): paper · added 2026-02-14
+- [Decomposing Query-Key Feature Interactions Using Contrastive Covariances](https://arxiv.org/abs/2602.04752v1): paper · added 2026-02-10
+- [How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability](https://arxiv.org/abs/2601.19208): paper · added 2026-02-10
+- [TensorLens: End-to-End Transformer Analysis via High-Order Attention Tensors](https://arxiv.org/abs/2601.17958): paper · added 2026-02-10
+- [On the Emergence of Induction Heads for In-Context Learning](https://arxiv.org/abs/2511.01033): paper · added 2026-02-10
+- [Generating Directed Graphs with Dual Attention and Asymmetric Encoding](https://arxiv.org/abs/2506.16404): paper · added 2026-02-10
+- [In-Context Algebra](https://algebra.baulab.info/): web · added 2026-01-31
+- [Stronger Normalization-Free Transformers](https://github.com/zlab-princeton/Derf): repo · added 2026-01-03
+- [Deep Delta Learning](https://github.com/yifanzhang-pro/deep-delta-learning): repo · added 2026-01-03
+- [Attention Is Not What You Need](https://arxiv.org/abs/2512.19428): paper · added 2025-12-28
+- [Error-Free Linear Attention is a Free Lunch: Exact Solution from Continuous-Time Dynamics](https://arxiv.org/abs/2512.12602): paper · added 2025-12-17
+- [Higher-order Linear Attention](https://arxiv.org/abs/2510.27258): paper · added 2025-12-17
+- [Tensor Product Attention Is All You Need](https://arxiv.org/abs/2501.06425): paper · added 2025-11-11
+- [Stability of Transformers under Layer Normalization](https://arxiv.org/abs/2510.09904): paper · added 2025-10-15
+- [Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention For Test-Time Regression](https://www.arxiv.org/abs/2510.01450): paper · added 2025-10-15
+
+### Translation
+
+- [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate): repo · added 2026-06-17
+- [Hy-MT1.5-1.8B-1.25bit](https://huggingface.co/AngelSlim/Hy-MT1.5-1.8B-1.25bit): model · added 2026-05-08
+- [Advanced real-time screen translator for games](https://github.com/ramjke/Translumo): repo · added 2026-04-20
+- [Omnilingual MT: Machine Translation for 1,600 Languages](https://ai.meta.com/research/publications/omnilingual-mt-machine-translation-for-1600-languages/): web · added 2026-04-15
+- [SauerkrautLM-Translator-LFM2.5-1.2B](https://huggingface.co/VAGOsolutions/SauerkrautLM-Translator-LFM2.5-1.2B): model · added 2026-02-08
+- [TranslateGemma: A new suite of open translation models](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/): blog · added 2026-01-18
+- [Hunyuan Translation Model Version 1.5](https://github.com/Tencent-Hunyuan/HY-MT): repo · added 2026-01-18
+
+### Vision-Language Models
+
+- [VFlash Enabling System-1 VLMs for Physical AI.](https://research.nvidia.com/labs/lpr/vflash/): web · added 2026-11-06
+- [Mage-VL — codec-native streaming multimodal model](https://huggingface.co/spaces/hugging-apps/mage-vl-demo): demo · added 2026-07-29
+- [Marlin: a tiny VLM to extract structured information from videos](https://huggingface.co/NemoStation/Marlin-2B): model · added 2026-05-20
+- [BabyVision: Visual Reasoning Beyond Language](https://huggingface.co/papers/2601.06521): paper · added 2026-01-21
+- [Next-Embedding Prediction Makes Strong Vision Learners](https://arxiv.org/pdf/2512.16922): paper · added 2025-12-20
+- [VL-JEPA: Joint Embedding Predictive Architecture for Vision-language](https://arxiv.org/abs/2512.10942): paper · added 2025-12-17
+- [Qwen3-VL — the most powerful vision-language model in the Qwen series](https://github.com/QwenLM/Qwen3-VL): repo · added 2025-10-14
+- [tiny vision language model](https://github.com/vikhyat/moondream): repo · added 2025-10-12
+- [DepthLM: Metric Depth from Vision Language Models](https://arxiv.org/abs/2509.25413): paper · added 2025-10-12
+
+### World Models
+
+- [Open-source Dreamer world-model implementation in JAX](https://github.com/next-state/open-dreamer): repo · added 2026-08-11
+- [Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation](https://github.com/CLeARoboticsLab/simdist): repo · added 2026-08-11
+- [A tiny, fully-reproducible Joint-Embedding Predictive Architecture world model](https://github.com/mandarwagh9/dvd-jepa): repo · added 2026-06-16
+- [A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models](https://github.com/shengshu-ai/minWM): repo · added 2026-05-31
+- [Robotic World Model Lite](https://github.com/leggedrobotics/robotic_world_model_lite): repo · added 2026-04-20
+- [Hierarchical Planning with Latent World Models](https://arxiv.org/abs/2604.03208): paper · added 2026-04-14
+- [Unified Codebase for Advanced World Models](https://github.com/OpenDCAI/OpenWorldLib): repo · added 2026-04-07
+- [Temporal Straightening for Latent Planning](https://agenticlearning.ai/temporal-straightening/): web · added 2026-03-29
+- [stable-worldmodel - World model research made simple. From data collection to training and evaluation](https://github.com/galilai-group/stable-worldmodel): repo · added 2026-02-25
+- [DreamDojo - A Generalist Robot World Model from Large-Scale Human Videos](https://dreamdojo-world.github.io): web · added 2026-02-22
+- [VideoWorld Series: Learning World Models from Unlabeled Videos](https://github.com/ByteDance-Seed/VideoWorld): repo · added 2026-02-11
+- [Flow Equivariant World Models: Memory for Partially Observed Dynamic Environments](https://arxiv.org/abs/2601.01075): paper · added 2026-01-21
+- [HY-World 1.5: A Systematic Framework for Interactive World Modeling](https://github.com/Tencent-Hunyuan/HY-WorldPlay): repo · added 2026-01-07
+- [PAN: A World Model for General, Interactable, and Long-Horizon World Simulation](https://arxiv.org/abs/2511.09057): paper · added 2025-11-16
+- [Training Agents Inside of Scalable World Models](https://danijar.com/project/dreamer4/): web · added 2025-11-02
+- [Ctrl-World: A Controllable Generative World Model for Robot Manipualtion](https://github.com/Robert-gyj/Ctrl-World): repo · added 2025-11-02
+- [TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture](https://arxiv.org/pdf/2402.15391): paper · added 2025-11-01
+- [Semantic World Models](https://weirdlabuw.github.io/swm/): web · added 2025-10-25
+- [GigaBrain-0: A World Model-Powered Vision-Language-Action Model](https://huggingface.co/papers/2510.19430): paper · added 2025-10-25
+- [Reinforcing World Model Reasoning for Multi-Turn VLM Agents](https://vagen-ai.github.io/): web · added 2025-10-19
+- [Code World Model](https://github.com/facebookresearch/cwm): repo · added 2025-10-12
+- [Symbolic World Models in Lean 4 for Reinforcement Learning](https://openreview.net/forum?id=CBFAMnax09&noteId=CBFAMnax09): paper · added 2025-10-11
+- [Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542): paper · added 2025-10-11
+- [Imagined Autocurricula](https://arxiv.org/abs/2509.13341): paper · added 2025-10-11
+- [Uncovering Untapped Potential in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537v3): paper · added 2025-10-11
+
+## Training & Inference
+
+### Data
+
+- [Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data](https://github.com/NVIDIA/auto-ontology): repo · added 2026-11-03
+- [HeavyDB is an in-memory, column store, SQL relational database designed from the ground up to run on GPUs.](https://github.com/heavyai/heavydb): repo · added 2026-10-29
+- [ReScraper: Unified Scraping and Cleaning of Web Data for Effective LLM Pretraining](https://github.com/cxcscmu/ReScraper): repo · added 2026-10-02
+- [NanoGPT Slowrun: 10x Data Efficiency with Infinite Compute](https://qlabs.sh/10x): web · added 2026-06-17
+- [Structured Wikipedia](https://huggingface.co/datasets/wikimedia/structured-wikipedia): dataset · added 2026-05-24
+- [Always Learning, Always Mixing: Efficient and Simple Data Mixing All The Time](https://arxiv.org/abs/2605.15220): paper · added 2026-05-20
+- [Chroma Context-1 Data Generation](https://github.com/chroma-core/context-1-data-gen): repo · added 2026-04-20
+- [The Synthetic Data Playbook](https://huggingface.co/spaces/HuggingFaceFW/finephrase): demo · added 2026-03-09
+- [AI For Good Lab’s Open Source Database](https://microsoft.github.io/aiforgoodlab/): web · added 2025-10-31
+
+### HPC & Kernels
+
+- [cuLA — CUDA Linear Attention](https://github.com/InclusionAI/cuLA): repo · added 2026-04-03
+- [Tile Language](https://github.com/tile-ai/tilelang): repo · added 2026-03-29
+- [A high-performance, zero-overhead, extensible Python compiler with built-in NumPy support](https://github.com/exaloop/codon): repo · added 2025-12-20
+- [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/index.html): web · added 2025-12-13
+
+### Inference
+
+- [LiteRT: Google's on-device runtime for high-performance ML & GenAI on edge platforms](https://github.com/google-ai-edge/LiteRT): repo · added 2026-12-06
+- [The simplest way to serve AI/ML models in production](https://github.com/basetenlabs/truss): repo · added 2026-07-28
+- [Lucebox optimization hub: hand-tuned LLM inference, built for specific consumer hardware](https://github.com/Luce-Org/lucebox-hub): repo · added 2026-05-02
+- [HiSparse: Turbocharging Sparse Attention with Hierarchical Memory](https://www.lmsys.org/blog/2026-04-10-sglang-hisparse/): blog · added 2026-04-20
+- [DFlash: Block Diffusion for Flash Speculative Decoding](https://github.com/z-lab/dflash): repo · added 2026-04-15
+- [FlashInfer: Kernel Library for LLM Serving](https://github.com/flashinfer-ai/flashinfer): repo · added 2026-04-14
+- [TriAttention: Efficient Long Reasoning with Trigonometric KV Compression](https://weianmao.github.io/tri-attention-project-page/): web · added 2026-04-10
+- [Online Softmax Demystified: From PyTorch to FlashAttention in Triton](https://isztld.com/posts/online-softmax.html): blog · added 2026-02-09
+- [How we made attention 45% faster on AWS Trainium](https://charleshong3.github.io/blog/autocomp_trainium_attention.html): blog · added 2026-02-09
+- [MegaQwen: Hitting the Architectural Ceiling of Cooperative CUDA Megakernels](https://elliotarledge.com/blog/megaqwen): blog · added 2026-02-03
+- [Flux 2 image generation model pure C inference](https://github.com/antirez/flux2.c): repo · added 2026-02-01
+- [Challenges and Research Directions for Large Language Model Inference Hardware](https://www.arxiv.org/abs/2601.05047): paper · added 2026-01-21
+- [Light Image Video Generation Inference Framework](https://github.com/ModelTC/LightX2V): repo · added 2025-12-29
+- [Fast and Accurate Causal Parallel Decoding using Jacobi Forcing](https://arxiv.org/abs/2512.14681): paper · added 2025-12-20
+- [The Anatomy of a Triton Attention Kernel](https://arxiv.org/abs/2511.11581): paper · added 2025-11-28
+- [Continuous batching](https://huggingface.co/blog/continuous_batching): blog · added 2025-11-27
+- [NexaSDK - Run any AI model on any backend](https://github.com/NexaAI/nexa-sdk): repo · added 2025-11-13 · also in: AI Software
+- [A lightweight vLLM implementation built from scratch.](https://github.com/GeeeekExplorer/nano-vllm): repo · added 2025-11-13
+- [Achieve state of the art inference performance with modern accelerators on Kubernetes](https://github.com/llm-d/llm-d): repo · added 2025-11-08
+- [Coral NPU is a hardware accelerator for ML inferencing](https://github.com/google-coral/coralnpu): repo · added 2025-10-16
+- [Fast LLM Inference From Scratch](https://andrewkchan.dev/posts/yalm.html#section-3.5): blog · added 2025-10-15
+- [dInfer: An Efficient Inference Framework for Diffusion Language Models](https://github.com/inclusionAI/dInfer): repo · added 2025-10-15
+- [Domain specific architectures for AI inference](https://fleetwood.dev/posts/domain-specific-architectures): blog · added 2025-10-12
+- [A TensorRT Toolbox for Optimized Large Language Model Inference](https://github.com/NVIDIA/TensorRT-LLM): repo · added 2025-10-12
+
+### Model Training
+
+- [Train your own 64M LLM from scratch in 2 hours.](https://github.com/jingyaogong/minimind): repo · added 2026-11-23
+- [The Ultimate MoE Training Handbook](https://huggingface.co/spaces/huggingface/moe-blogpost#s-1): demo · added 2026-11-05
+- [Training Foundation Models with a Single Algorithm](https://arxiv.org/abs/2610.40564): paper · added 2026-11-01
+- [Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer): repo · added 2026-09-23
+- [Marin Speerdrun](https://marin.community/speedrun/?track=scaling&xAxis=model_flops&yAxis=absolute): web · added 2026-09-11
+- [slime is an LLM post-training framework for RL Scaling](https://github.com/THUDM/slime): repo · added 2026-08-14
+- [Train LLM From Scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): repo · added 2026-08-03
+- [HRM-Text: Efficient Pretraining Beyond Scaling](https://github.com/sapientinc/HRM-Text): repo · added 2026-05-30
+- [Fine-Tuning Liquid's LFM2.5: Accurate Tool Calling at 350M Parameters](https://www.distillabs.ai/blog/fine-tuning-liquids-lfm25-accurate-tool-calling-at-350m-parameters/): blog · added 2026-04-14
+- [Simple & Scalable Pretraining for Neural Architecture Research](https://github.com/microsoft/ArchScale): repo · added 2026-04-01
+- [frontier model training methodologies](https://djdumpling.github.io/2026/01/31/frontier_training.html): web · added 2026-02-21
+- [Fully automatic censorship removal for language models](https://github.com/p-e-w/heretic): repo · added 2026-02-17
+- [Modalities, a PyTorch-native framework for distributed and reproducible foundation model training](https://github.com/Modalities/modalities): repo · added 2026-02-13
+- [Self-Distillation Enables Continual Learning](https://self-distillation.github.io/SDFT.html): web · added 2026-02-09
+- [End-to-End Test-Time Training for Long Context](https://github.com/test-time-training/e2e): repo · added 2026-01-03
+- [SonicMoE: Accelerating MoE with IO and Tile-aware Optimizations](https://github.com/Dao-AILab/sonic-moe): repo · added 2026-01-03
+- [NanoGPT (124M) in 3 minutes](https://github.com/KellerJordan/modded-nanogpt): repo · added 2025-12-27
+- [We Got Claude to Fine-Tune an Open Source LLM](https://huggingface.co/blog/hf-skills-training): blog · added 2025-12-15
+- [Evolution Strategies at the Hyperscale](https://github.com/ESHyperscale/HyperscaleES): repo · added 2025-11-28
+- [RLinf: Reinforcement Learning Infrastructure for Agentic AI](https://github.com/RLinf/RLinf): repo · added 2025-11-16
+- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/index): web · added 2025-11-01
+- [The Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook): demo · added 2025-11-01
+- [The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/nanotron): model · added 2025-10-31
+- [An interface library for RL post training with environments](https://github.com/meta-pytorch/OpenEnv): repo · added 2025-10-25 · also in: Reinforcement Learning
+- [Tunix: A JAX-Native Library for LLM Post-Training](https://developers.googleblog.com/en/introducing-tunix-a-jax-native-library-for-llm-post-training/): blog · added 2025-10-19
+- [torchtitan - A PyTorch native platform for training generative AI models](https://github.com/pytorch/torchtitan): repo · added 2025-10-19
+- [SkyRL tx: An open source project to implement the Tinker API](https://novasky-ai.notion.site/skyrl-tx): blog · added 2025-10-12
+- [Post-training 101](https://tokens-for-thoughts.notion.site/post-training-101): blog · added 2025-10-12
+
+### Quantization
+
+- [Quantization from the ground up](https://ngrok.com/blog/quantization): blog · added 2026-03-29 · also in: Blogs
+- [TurboQuant: Redefining AI efficiency with extreme compression](https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/): blog · added 2026-03-29
+- [NVFP4 Pretraining: From Theory to Implementation (Part 1)](https://www.radicalnumerics.ai/blog/nvfp4-part1): blog · added 2026-01-13
+
+### Web ML
+
+- [How to Run Transformer Models Without Python (encoderfile Demo)](https://www.youtube.com/watch?v=3rzr4zWsk0I): video · added 2026-04-15
+- [WebGPU-accelerated Mixture of Experts](https://huggingface.co/spaces/LiquidAI/LFM2-MoE-WebGPU): demo · added 2026-04-15
+- [ClawLess — A serverless browser-based runtime for Claw AI Agents powered by WebContainers](https://github.com/open-gitagent/clawless): repo · added 2026-04-15
+- [microgpt-playground](https://huggingface.co/spaces/webml-community/microgpt-playground): demo · added 2026-02-21
+
+## Agents & Tools
+
+### Agents
+
+- [AgentPilot: Let a 9B Model Guide Your Agent’s Next Move—Better and Faster](https://github.com/HKUDS/AgentPilot): repo · added 2026-11-06
+- [Kiro Crew A persistent workspace for development work that self-improves and continues beyond one session](https://github.com/kirodotdev/KiroCrew): repo · added 2026-11-04
+- [HarnessRouter The unified interface for agent harnesses](https://github.com/harnessrouter/harnessrouter): repo · added 2026-10-23
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): repo · added 2026-10-18
+- [Autonomous Exploration for Recursive Self-improvement in New Environments](https://github.com/AetherLabsAI/RSIAgent): repo · added 2026-09-15
+- [Prime Agent: A Self-Improving RLM Agent](https://github.com/PrimeIntellect-ai/prime-agent): repo · added 2026-08-09
+- [AgentENV (AENV) is a distributed platform for running agent environments at scale.](https://github.com/kvcache-ai/AgentEnv): repo · added 2026-08-03
+- [PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning](https://arxiv.org/abs/2607.20064): paper · added 2026-07-29
+- [Hierarchical agent loops with recursive self-organization](https://github.com/plasma-ai/fractal): repo · added 2026-07-22
+- [Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions](https://github.com/zhentingqi/EoM): repo · added 2026-06-15
+- [goose - your native open source AI agent](https://github.com/aaif-goose/goose): repo · added 2026-06-08
+- [Agentic RL on Any Harness at Scale](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server): repo · added 2026-05-29
+- [Pi Monorepo](https://github.com/badlogic/pi-mono): repo · added 2026-04-29
+- [AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs](https://brendanhogan.github.io/alphalab-paper/): web · added 2026-04-08
+- [Open-source AI coworker, with memory](https://github.com/rowboatlabs/rowboat): repo · added 2026-04-08
+- [Feynman - The open source AI research agent](https://github.com/getcompanion-ai/feynman): repo · added 2026-04-08
+- [OpenHarness: Open Agent Harness](https://github.com/HKUDS/OpenHarness): repo · added 2026-04-05
+- [goose - a local, extensible, open source AI agent that automates engineering tasks](https://github.com/block/goose): repo · added 2026-04-03
+- [II Agent](https://github.com/Intelligent-Internet/ii-agent): repo · added 2026-04-02
+- [Strands Agents](https://github.com/strands-agents/sdk-python): repo · added 2026-03-30
+- [Neuro AI System of Agent Networks](https://github.com/cognizant-ai-lab/neuro-san): repo · added 2026-03-30
+- [Create Context Graph](https://github.com/neo4j-labs/create-context-graph): repo · added 2026-03-29
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent): repo · added 2026-03-28
+- [Hyperagents](https://arxiv.org/abs/2603.19461): paper · added 2026-03-28
+- [OpenMAIC - Open Multi-Agent Interactive Classroom](https://github.com/THU-MAIC/OpenMAIC): repo · added 2026-03-19 · also in: AI Software
+- [OpenJarvis - Personal AI, On Personal Devices](https://github.com/open-jarvis/OpenJarvis): repo · added 2026-03-14
+- [IronClaw is OpenClaw inspired implementation in Rust focused on privacy and security](https://github.com/nearai/ironclaw): repo · added 2026-03-07
+- [NullClaw - Fastest, smallest, and fully autonomous AI assistant infrastructure](https://github.com/nullclaw/nullclaw): repo · added 2026-02-22
+- [Essays](https://agents.zimoch.tech/essays): web · added 2026-02-03
+- [AlgoTune Can Language Models Speed Up General-Purpose Numerical Programs?](https://algotune.io/): web · added 2026-01-22
+- [CAMEL-AI](https://github.com/camel-ai): profile · added 2026-01-07
+- [AgentScope: Agent-Oriented Programming for Building LLM Applications](https://github.com/agentscope-ai/agentscope): repo · added 2025-12-27
+- [Latent Collaboration in Multi-Agent Systems](https://github.com/Gen-Verse/LatentMAS): repo · added 2025-12-20
+- [Mini Agent](https://github.com/MiniMax-AI/Mini-Agent): repo · added 2025-12-17
+- [Multi-Agent Research System](https://github.com/anthropics/claude-agent-sdk-demos/tree/main/research-agent): repo · added 2025-11-16
+- [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](https://cookbook.openai.com/examples/partners/self_evolving_agents/autonomous_agent_retraining): web · added 2025-11-16
+- [Introduction to Agents](https://www.kaggle.com/whitepaper-introduction-to-agents): web · added 2025-11-12
+- [Alita-G: Self-Evolving Generative Agent for Agent Generation](https://arxiv.org/abs/2510.23601): paper · added 2025-11-12
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework): repo · added 2025-11-11
+- [Scaling Agent Learning via Experience Synthesis](https://huggingface.co/papers/2511.03773): paper · added 2025-11-08
+- [DeepAgent: A General Reasoning Agent with Scalable Toolsets](https://github.com/RUC-NLPIR/DeepAgent): repo · added 2025-11-02
+- [PokeeResearch-7B Agent](https://github.com/Pokee-AI/PokeeResearchOSS): repo · added 2025-11-01
+- [Agent Lightning - The absolute trainer to light up AI agents](https://github.com/microsoft/agent-lightning): repo · added 2025-11-01
+- [TypeAgent is sample code that explores an architecture for building a single personal agent](https://github.com/microsoft/TypeAgent): repo · added 2025-10-25
+- [ROMA: Recursive Open Meta-Agents](https://github.com/sentient-agi/ROMA): repo · added 2025-10-15
+- [Agent Learning via Early Experience](https://arxiv.org/abs/2510.08558): paper · added 2025-10-15
+- [An Asynchronous Coding Agent](https://jules.google/): web · added 2025-10-12
+- [Agent Distillation](https://github.com/Nardien/agent-distillation): repo · added 2025-10-12
+- [Nanobot - Build MCP Agents](https://github.com/nanobot-ai/nanobot): repo · added 2025-10-12
+- [Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents with minimal human input](https://github.com/jmiao24/Paper2Agent): repo · added 2025-10-12
+- [Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch): repo · added 2025-10-12 · also in: AI Software
+- [AgentFlow — In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](https://agentflow.stanford.edu): web · added 2025-10-11
+- [CS329A Self-Improving AI Agents](https://cs329a.stanford.edu/index.html): web · added 2025-10-11
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618): paper · added 2025-10-11
+- [Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors](https://arxiv.org/abs/2504.04785): paper · added 2025-10-11
+
+### AI Software
+
+- [An embeddable, portable, branchable virtual machine to safely run Agents locally.](https://github.com/smol-machines/smolvm): repo · added 2026-11-30
+- [Code understanding for the world of autonomous software factories.](https://github.com/awslabs/codekb): repo · added 2026-11-23
+- [UniiChat is an AI agent with one chat that never ends](https://github.com/VictorTaelin/UniiChat): repo · added 2026-10-23
+- [the runtime your coding agents live on](https://github.com/herdrdev/herdr): repo · added 2026-09-09
+- [Give agents an operating system as a library. Runs in your existing backend – no sandboxes, VMs, or SaaS. Powered by WebAssembly & V8 isolates.](https://github.com/rivet-dev/agentos): repo · added 2026-09-07
+- [Open-source, OpenAI-compatible LLM gateway you run yourself](https://github.com/mozilla-ai/otari): repo · added 2026-08-02
+- [Claude code best practice](https://github.com/shanraisshan/claude-code-best-practice): repo · added 2026-06-08
+- [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://github.com/zhengkid/AutoTTS): repo · added 2026-05-30
+- [Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents](https://github.com/TencentCloud/CubeSandbox): repo · added 2026-04-22
+- [The open-source managed agents platform](https://github.com/multica-ai/multica): repo · added 2026-04-15
+- [Adaptive Test-time Learning and Autonomous Specialization](https://github.com/itigges22/ATLAS): repo · added 2026-04-15
+- [AI-first knowledge base and startup OS](https://github.com/hilash/cabinet): repo · added 2026-04-15
+- [Generate code from the terminal!](https://github.com/CodebuffAI/codebuff): repo · added 2026-04-15
+- [Agent Reach - Give your AI Agent one-click access to the entire internet](https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md): repo · added 2026-04-13
+- [MemPalace - The highest-scoring AI memory system](https://github.com/milla-jovovich/mempalace): repo · added 2026-04-08
+- [AgentOS - A portable open-source operating system for agents](https://github.com/rivet-dev/agent-os): repo · added 2026-04-07
+- [Fabro - The open source dark software factory for expert engineers](https://github.com/fabro-sh/fabro): repo · added 2026-04-04
+- [Supermemory - State-of-the-art memory and context engine for AI](https://github.com/supermemoryai/supermemory): repo · added 2026-04-03
+- [Druids is a batteries-included library to coordinate and deploy coding agents across machines](https://github.com/fulcrumresearch/druids): repo · added 2026-03-28
+- [Atomic Chat - TurboQuant](https://github.com/AtomicBot-ai/Atomic-Chat): repo · added 2026-03-28 · Dependencies: Tauri, Scalar
+- [Onyx - Open Source AI Platform](https://github.com/onyx-dot-app/onyx): repo · added 2026-03-27
+- [OpenMAIC - Open Multi-Agent Interactive Classroom](https://github.com/THU-MAIC/OpenMAIC): repo · added 2026-03-19 · also in: Agents
+- [Context Hub gives agents curated, versioned docs, plus the ability to get smarter with every task](https://github.com/andrewyng/context-hub): repo · added 2026-03-09
+- [Open source LLM engineering platform](https://github.com/langfuse/langfuse): repo · added 2026-02-22
+- [An agentic skills framework & software development methodology that works](https://github.com/obra/superpowers): repo · added 2026-02-19
+- [The open source coding agent](https://github.com/anomalyco/opencode): repo · added 2026-02-16
+- [Fast summaries from URLs, files, and media](https://github.com/steipete/summarize): repo · added 2026-02-14
+- [Data transformation for AI](https://github.com/cocoindex-io/cocoindex): repo · added 2026-02-05
+- [The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra](https://github.com/bytedance/UI-TARS-desktop): repo · added 2026-02-05
+- [Turn any document collection into a reasoning agent without vectors](https://www.opensourceprojects.dev/post/e64bcd99-cd39-4ab2-b926-d410bcdf9d01): web · added 2026-02-03
+- [Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code](https://github.com/daytonaio/daytona): repo · added 2026-01-21
+- [React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic Frontend](https://github.com/CopilotKit/CopilotKit): repo · added 2025-12-17
+- [Amplifier: Metacognitive AI Development](https://github.com/microsoft/amplifier): repo · added 2025-11-14
+- [NexaSDK - Run any AI model on any backend](https://github.com/NexaAI/nexa-sdk): repo · added 2025-11-13 · also in: Inference
+- [Run Any LLM with a Single API: Introducing any-llm v1.0](https://blog.mozilla.ai/run-any-llm-with-a-single-api-introducing-any-llm-v1-0/): blog · added 2025-11-08
+- [Run AI Models with Docker - No Setup, No Headaches](https://www.youtube.com/watch?v=4YA1n2zs6XA): video · added 2025-11-02
+- [Universal Deep Research](https://github.com/NVlabs/UniversalDeepResearch): repo · added 2025-11-01
+- [Toolkit to help you get started with Spec-Driven Development](https://github.com/github/spec-kit): repo · added 2025-11-01
+- [Gabber - Real-time AI Engine](https://github.com/gabber-dev/gabber): repo · added 2025-11-01
+- [Modular Platform - A unified platform for AI development and deployment](https://github.com/modular/modular): repo · added 2025-10-25
+- [nanochat - The best ChatGPT that $100 can buy](https://github.com/karpathy/nanochat): repo · added 2025-10-14
+- [The Next Horizon of System Intelligence](https://www.sigops.org/2025/the-next-horizon-of-system-intelligence): web · added 2025-10-12
+- [An alignment auditing agent capable of quickly exploring alignment hypothesis](https://github.com/safety-research/petri): repo · added 2025-10-12
+- [Tongyi Deep Research](https://github.com/Alibaba-NLP/DeepResearch): repo · added 2025-10-12 · also in: Agents
+- [AIO Sandbox - All-in-One Agent Sandbox Environment](https://github.com/agent-infra/sandbox): repo · added 2025-10-12
+- [GitVizz: Understand Any Codebase in Minutes, Not Hours](https://github.com/adithya-s-k/GitVizz): repo · added 2025-10-12
+- [Architecture 2.0 — Agentic AI for Computer Systems Design](https://harvard-edge.github.io/cs249r_fall2025): web · added 2025-10-11
+
+### Computer Use
+
+- [OpenClaw on Jetson](https://www.jetson-ai-lab.com/tutorials/openclaw/): web · added 2026-03-11
+- [AI Agents for Android Devices](https://github.com/Action-State-Labs/android-action-kernel): repo · added 2026-01-08
+- [Building pi-assistant: A Tool-Calling Voice Assistant for Raspberry Pi](https://alexfi.dev/blog/raspberry-pi-assistant): blog · added 2026-01-01
+- [Open-source library for AI agents to control native Android apps](https://github.com/actionstatelabs/android-action-kernel): repo · added 2025-12-12
+- [OSGym: Super-Scalable Distributed Data Engine for Generalizable Agents](https://github.com/agiopen-org/osgym): repo · added 2025-12-03 · DEAD LINK
+- [Fara-7B: An Efficient Agentic Model for Computer Use](https://github.com/microsoft/fara): repo · added 2025-11-28
+
+### Document Extraction
+
+- [dots.ocr - Multilingual Document Layout Parsing in a Single Vision-Language Model](https://github.com/rednote-hilab/dots.ocr): repo · added 2026-04-13
+- [NuMarkdown-8B-Thinking is the first reasoning OCR VLM](https://huggingface.co/numind/NuMarkdown-8B-Thinking): model · added 2026-01-25
+- [LOTUS: LLM-Powered Data Processing Made Fast, Easy, and Robust](https://github.com/lotus-data/lotus): repo · added 2025-11-28
+- [GLiNER2: Unified Schema-Based Information Extraction](https://github.com/fastino-ai/GLiNER2): repo · added 2025-11-09
+- [LightOnOCR-1B-1025](https://huggingface.co/lightonai/LightOnOCR-1B-1025): model · added 2025-11-02
+
+### Knowledge Graphs
+
+- [Docling Graph](https://github.com/docling-project/docling-graph): repo · added 2026-02-23
+- [AdapTive and OptiMized Dynamic Temporal Knowledge Graph Construction Using LLMs](https://github.com/AuvaLab/itext2kg): repo · added 2025-11-02
+- [Temporal Agents with Knowledge Graphs](https://cookbook.openai.com/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents_with_knowledge_graphs): web · added 2025-11-01
+- [Build Real-Time Knowledge Graphs for AI Agents](https://github.com/getzep/graphiti): repo · added 2025-11-01
+
+### Prompt Optimization
+
+- [rtk - High-performance CLI proxy that reduces LLM token consumption by 60-90%](https://github.com/rtk-ai/rtk): repo · added 2026-04-13
+- [caveman - why use many token when few do trick](https://github.com/JuliusBrussee/caveman): repo · added 2026-04-11
+- [Prompting best practices - Claude](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices#long-horizon-reasoning-and-state-tracking): web · added 2025-11-23
+- [Prompting 101](https://youtu.be/ysPbXH0LpIE): video · added 2025-10-31
+- [PromptSuite: A Task-Agnostic Framework for Multi-Prompt Generation](https://eliyahabba.github.io/PromptSuite/): web · added 2025-10-16
+- [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://github.com/CHATS-lab/verbalized-sampling): repo · added 2025-10-16
+- [Prompt Orchestration Markup Language](https://arxiv.org/abs/2508.13948): paper · added 2025-10-16
+- [Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens](https://arxiv.org/abs/2508.01191): paper · added 2025-10-16
+- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457): paper · added 2025-10-16
+- [Prompt optimization can enable AI control research](https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research): blog · added 2025-10-12 · also in: LLMs
+
+### RAG
+
+- [PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation](https://github.com/StarTrail-org/PixelRAG): repo · added 2026-06-15
+- [RAGFlowis a leading open-source Retrieval-Augmented Generation](https://github.com/infiniflow/ragflow): repo · added 2026-03-09
+- [MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers](https://arxiv.org/abs/2601.00926): paper · added 2026-01-07
+- [CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning](https://github.com/apple/ml-clara): repo · added 2025-12-13
+- [RAG-Anything: All-in-One RAG Framework](https://github.com/HKUDS/RAG-Anything): repo · added 2025-11-17
+- [FlashRAG: A Python Toolkit for Efficient RAG Research](https://github.com/RUC-NLPIR/FlashRAG): repo · added 2025-11-02
+- [LATTICE: LLM-guided Hierarchical Retrieval](https://github.com/nilesh2797/lattice): repo · added 2025-11-02
+- [The no-nonsense ultra-light RAG pipeline that CHONKs, refines, and ships your texts](https://github.com/chonkie-inc/chonkie): repo · added 2025-11-02
+- [The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more](https://github.com/agentset-ai/agentset): repo · added 2025-11-02
+- [LangExtract is a Python library that uses LLMs to extract structured information](https://github.com/google/langextract): repo · added 2025-10-19
+- [PageIndex: Document Index for Vectorless, Reasoning-based RAG](https://github.com/VectifyAI/PageIndex): repo · added 2025-10-12
+- [REFRAG: Rethinking RAG based Decoding](https://arxiv.org/abs/2509.01092): paper · added 2025-10-12
+
+### Search
+
+- [Search From the Start: Search-Native Pretraining for Language Models](https://arxiv.org/abs/2611.26809): paper · added 2026-11-23
+- [AI search engine and MCP server for bots and agents](https://github.com/xerj-org/xerj): repo · added 2026-11-11
+- [Endee.io – A high-performance vector database](https://github.com/endee-io/endee): repo · added 2026-07-13
+- [Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses](https://arxiv.org/abs/2606.02373): paper · added 2026-06-11
+- [AI-powered job search system](https://github.com/santifer/career-ops): repo · added 2026-04-20
+- [Super fast clustering for high-dimensional vectors](https://github.com/cwida/SuperKMeans): repo · added 2026-03-29
+- [The fastest and the most accurate file search toolkit for AI agents](https://github.com/dmtrKovalenko/fff.nvim): repo · added 2026-03-16
+- [Revisiting Text Ranking in Deep Research](https://github.com/ChuanMeng/text-ranking-in-deep-research): repo · added 2026-02-27
+- [Zvec is an open-source, in-process vector database](https://github.com/alibaba/zvec): repo · added 2026-02-10
+- [Hybrid Search Evaluation Tool](https://github.com/machinelearningZH/hybrid-search-eval): repo · added 2026-01-18
+- [MCGI: Manifold-Consistent Graph Indexing for Billion-Scale Disk-Resident Vector Search](https://arxiv.org/abs/2601.01930v1): paper · added 2026-01-07
+- [Curator: Efficient Vector Search with Low-Selectivity Filters](https://arxiv.org/abs/2601.01291): paper · added 2026-01-07
+- [OceanBase seekdb - The AI-Native Search Database](https://github.com/oceanbase/seekdb): repo · added 2025-11-28
+- [Enhancing GPU-Accelerated Vector Search in Faiss with NVIDIA cuVS](https://developer.nvidia.com/blog/enhancing-gpu-accelerated-vector-search-in-faiss-with-nvidia-cuvs/): blog · added 2025-11-11
+- [How Instacart Built a Modern Search Infrastructure on Postgres](https://tech.instacart.com/how-instacart-built-a-modern-search-infrastructure-on-postgres-c528fa601d54): web · added 2025-10-19
+- [Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine](https://github.com/zaidmukaddam/scira): repo · added 2025-10-19
+- [ZeroSearch: Incentivize the Search Capability of LLMs without Searching](https://github.com/Alibaba-NLP/ZeroSearch): repo · added 2025-10-19
+- [Building a web search engine from scratch in two months with 3 billion neural embeddings](https://blog.wilsonl.in/search-engine/): blog · added 2025-10-12
+- [SearchLM](https://github.com/mangopy/SearchLM): repo · added 2025-10-12
+- [ASearcher: An Open-Source Large-Scale Reinforcement Learning Project for Search Agents](https://github.com/inclusionAI/ASearcher): repo · added 2025-10-12
+- [Fireplexity v2 - AI search engine with web, news, and images](https://github.com/firecrawl/fireplexity): repo · added 2025-10-12
+
+### Tools
+
+- [Open-source download manager](https://github.com/OpenSelena/libreget): repo · added 2026-11-23
+- [Programmatic video for coding agents](https://github.com/nexu-io/html-video): repo · added 2026-06-08
+- [Skills for Real Engineers](https://github.com/mattpocock/skills): repo · added 2026-05-29
+- [Lightpanda: the headless browser designed for AI and automation](https://github.com/lightpanda-io/browser): repo · added 2026-03-13
+- [Pointcloud compression library](https://github.com/facontidavide/cloudini): repo · added 2026-02-23
+- [An index of open-source molecular tools](https://mkmol.sh): web · added 2026-02-14
+- [Introducing Daggr: Chain apps programmatically, inspect visually](https://huggingface.co/blog/daggr): blog · added 2026-01-31
+- [Data platform for context engineering](https://github.com/memodb-io/Acontext): repo · added 2026-01-07
+- [Easy Data Preparation with latest LLMs-based Operators and Pipelines](https://github.com/OpenDCAI/DataFlow): repo · added 2025-12-27
+- [Render any git repo into a single static HTML page for humans or LLMs](https://github.com/karpathy/rendergit): repo · added 2025-10-14
+- [Miscellaneous HTML+JavaScript tools built mostly with the help of LLMs](https://tools.simonwillison.net): web · added 2025-10-13
+- [Stirling-PDF is a robust, locally hosted web-based PDF manipulation tool using Docker](https://github.com/Stirling-Tools/Stirling-PDF): repo · added 2025-10-13 · also in: Non-AI
+- [CommonForms — open models to auto-detect PDF form fields](https://github.com/jbarrow/commonforms): repo · added 2025-10-13
+
+## Evaluation & Safety
+
+### Benchmarks & Evaluation
+
+- [Laminar is an open-source observability platform purpose-built for AI agents.](https://github.com/lmnr-ai/lmnr): repo · added 2026-12-02
+- [Soft-Prompt Tuning for Fair and Efficient LLM Benchmark Evaluation](https://arxiv.org/abs/2606.12117): paper · added 2026-08-14
+- [José Hernández-Orallo](https://scholar.google.com/citations?hl=en&user=n9AWbcAAAAAJ&view_op=list_works&sortby=pubdate): web · added 2026-05-29
+- [ProgramBench: Can Language Models Rebuild Programs From Scratch?](https://arxiv.org/abs/2605.03546): paper · added 2026-05-29
+- [Language Model Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness): repo · added 2026-05-06
+- [Can Models Begin to Participate in the Loops That Drive Scientific and Engineering Progress?](https://autolab.moe/blog#case-study-autolab-in-action): blog · added 2026-04-15
+- [SWE-bench](https://www.vals.ai/benchmarks/swebench): web · added 2026-04-14
+- [MIRAGE: The Illusion of Visual Understanding](https://arxiv.org/abs/2603.21687): paper · added 2026-03-29 · also in: Multimodal
+- [Promptfoo: LLM evals & red teaming](https://github.com/promptfoo/promptfoo): repo · added 2026-03-14
+- [Compare AI Generations](https://voxelbench.ai/): web · added 2026-02-23
+- [Independent analysis of AI](https://artificialanalysis.ai/): web · added 2026-02-23
+- [BabyVision: Visual Reasoning Beyond Language](https://xbench.org/agi/babyVision): web · added 2026-02-17
+- [Theory of Space: Can foundation models construct spatial beliefs through active perception?](https://github.com/mll-lab-nu/Theory-of-Space): repo · added 2026-02-17
+- [DeepEval - The LLM Evaluation Framework](https://github.com/confident-ai/deepeval): repo · added 2026-02-06
+- [Hallucination Benchmark Leaderboard](https://halluhard.com/): web · added 2026-02-05
+- [A benchmark of expert-level academic questions to assess AI capabilities](https://www.nature.com/articles/s41586-025-09962-4): paper · added 2026-02-03
+- [The Universal Evaluation Interface for LLM Applications](https://github.com/grounded-ai/grounded_ai): repo · added 2026-02-03
+- [bloom: An Open Source Tool for Automated Behavior Evaluation of LLMs](https://github.com/safety-research/bloom): repo · added 2025-12-22
+- [Evaluating chain-of-thought monitorability](https://openai.com/index/evaluating-chain-of-thought-monitorability/): web · added 2025-12-20
+- [A Rosetta Stone for AI benchmarks](https://epoch.ai/blog/a-rosetta-stone-for-ai-benchmarks): blog · added 2025-12-12
+- [State of the Art](https://www.alphaxiv.org/state-of-the-art): web · added 2025-12-11
+- [Measuring what Matters: Construct Validity in Large Language Model Benchmarks](https://oxrml.com/measuring-what-matters/): web · added 2025-11-10
+- [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://github.com/CSU-JPG/VCode/tree/main): repo · added 2025-11-08
+- [Open Evals](https://open-evals.com/): web · added 2025-11-02
+- [SWE-smith is a toolkit for training](https://github.com/SWE-agent/SWE-agent): repo · added 2025-11-02
+- [NeMo Evaluator SDK](https://github.com/NVIDIA-NeMo/Evaluator): repo · added 2025-11-02
+- [Provider-agnostic, open-source evaluation infrastructure for language models](https://github.com/groq/openbench): repo · added 2025-11-02
+- [Evaluating multiple models using labeled and unlabeled data](https://arxiv.org/abs/2501.11866): paper · added 2025-11-02
+- [AutoBench 1.0 - Collective-LLM-as-a-Judge Benchmark System](https://huggingface.co/AutoBench/AutoBench_1.0): model · added 2025-11-01
+- [Curious Beginner's Guide to AI Evaluations](https://creatoreconomy.so/p/curious-beginners-guide-to-ai-evaluations): web · added 2025-11-01
+- [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://github.com/OSU-NLP-Group/ScienceAgentBench): repo · added 2025-10-18
+
+### Human & AI
+
+- [NiceWebRL is a Python library for quickly making human subject experiments](https://github.com/KempnerInstitute/nicewebrl): repo · added 2026-02-16
+- [AI & Human Co-Improvement for Safer Co-Superintelligence](https://arxiv.org/abs/2512.05356): paper · added 2025-12-17
+
+### Interpretability
+
+- [Parameter Decomposition](https://github.com/goodfire-ai/param-decomp): repo · added 2026-05-27
+- [Neuronpedia is an opensource interpretability platform](https://www.neuronpedia.org/): web · added 2026-05-10
+- [The Neural Geometry Series](https://www.goodfire.ai/research/neural-geometry#): web · added 2026-05-10
+- [Transformers, LLMs, and the MechInterp Toolbox](https://github.com/ari-holtzman/llms-and-mechinterp): repo · added 2026-05-10
+- [Bridging the Attention Gap: Complete Replacement Models for Complete Circuit Tracing](https://interp.open-moss.com/posts/complete-replacement): blog · added 2026-02-23
+- [Interpret and manipulate the internals of deep learning models](https://github.com/ndif-team/nnsight): repo · added 2026-02-23 · also in: Deep Learning
+- [Zennit is a high-level framework in Python using PyTorch for explaining/exploring neural networks](https://github.com/chr5tphr/zennit): repo · added 2026-02-09
+- [Interpretability of Large Language Models](https://github.com/mega002/llm-interp-tau): repo · added 2025-12-25
+- [Circuit Sparsity Visualizer and Models](https://github.com/openai/circuit_sparsity): repo · added 2025-12-15
+- [ConceptAttention: A method for interpreting multi-modal diffusion transformers](https://github.com/helblazer811/ConceptAttention): repo · added 2025-12-11
+- [SafeSwitch: Steering Unsafe LLM Behavior via Internal Activation Signals](https://arxiv.org/abs/2502.01042): paper · added 2025-11-28
+- [Weight-sparse transformers have interpretable circuits](https://cdn.openai.com/pdf/41df8f28-d4ef-43e9-aed2-823f9393e470/circuit-sparsity-paper.pdf): paper · added 2025-11-14
+
+### Security
+
+- [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24
+- [Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents](https://github.com/vercel-labs/deepsec/): repo · added 2026-08-13
+- [Can Language Models Solve Long-Horizon Software Security Tasks?](https://arxiv.org/pdf/2605.26548): paper · added 2026-06-16
+- [Fully autonomous AI Agents system capable of performing complex penetration testing tasks](https://github.com/vxcontrol/pentagi): repo · added 2026-04-15
+- [Report: CLTR finds a 5x increase in scheming-related AI incidents](https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/): web · added 2026-03-29
+- [Agents of Chaos](https://agentsofchaos.baulab.info/): web · added 2026-03-29
+- [The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search](https://cka-agent.github.io/): web · added 2026-03-01
+- [Scan MCP servers for potential threats & security findings](https://github.com/cisco-ai-defense/mcp-scanner): repo · added 2026-02-22
+- [RedAmon - An AI-powered agentic red team framework](https://github.com/samugit83/redamon): repo · added 2026-02-10
+- [Llama-3.1-FoundationAI-SecurityLLM-8B-Reasoning](https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning): model · added 2026-02-06
+- [CyberSecEval 4](https://meta-llama.github.io/PurpleLlama/CyberSecEval/): web · added 2025-12-17
+- [VulnLLM-R: Specialized Reasoning LLM for Vulnerability Detection](https://github.com/ucsb-mlsec/VulnLLM-R): repo · added 2025-12-17
+- [Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing](https://arxiv.org/abs/2512.09882): paper · added 2025-12-15
+- [Democratizing ML for Enterprise Security: A Self-Sustained Attack Detection Framework](https://arxiv.org/abs/2512.08802): paper · added 2025-12-15
+- [SafeBench](https://www.mlsafety.org/safebench/winners): web · added 2025-11-02
+- [Agentic AI and Security](https://martinfowler.com/articles/agentic-ai-security.html): web · added 2025-11-01
+- [Cybersecurity AI (CAI), the framework for AI Security](https://github.com/aliasrobotics/cai): repo · added 2025-11-01
+
+### Trustworthiness & Hallucination
+
+- [A Unified Definition of Hallucination, Or: It's the World Model, Stupid](https://arxiv.org/abs/2512.21577v1): paper · added 2026-04-15
+- [AI Security Scanner - Test your AI systems for prompt injection and extraction vulnerabilities](https://github.com/ZeroLeaks/zeroleaks): repo · added 2026-02-01
+- [Hallucination Stations: On Some Basic Limitations of Transformer-Based Language Models](https://arxiv.org/abs/2507.07505): paper · added 2026-01-31
+- [Can Open-Source Guardrails Really Protect AI Agents?](https://blog.mozilla.ai/can-open-source-guardrails-really-protect-ai-agents/): blog · added 2025-11-11
+- [ControlArena: A library for running AI control experiments](https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments): blog · added 2025-11-02
+- [Real-Time Detection of Hallucinated Entities in Long-Form Generation](https://www.hallucination-probes.com/): web · added 2025-11-01
+- [Let the LLM Write the Prompts: An Intro to DSPy in Compound AI Pipelines](https://openai.com/index/why-language-models-hallucinate/): web · added 2025-10-31
+- [Hallucination Risk Calculator & Prompt Re-engineering Toolkit](https://github.com/leochlon/hallbayes): repo · added 2025-10-31
+- [Geometric Uncertainty for Detecting and Correcting Hallucinations in LLMs](https://arxiv.org/abs/2509.13813): paper · added 2025-10-31
+- [From Noise to Narrative: Tracing the Origins of Hallucinations in Transformers](https://arxiv.org/pdf/2509.06938): paper · added 2025-10-15
+- [Learning to Reason for Hallucination Span Detection](https://arxiv.org/abs/2510.02173): paper · added 2025-10-12 · also in: LLMs
+
+### Verification & Formal Methods
+
+- [Pre-QED: Environment Specifications for Agentic Verification](https://pre-qed.github.io/): web · added 2026-11-23
+- [Skeleton Coding: Program Structure as Control for AI Agents](https://arxiv.org/abs/2610.38214): paper · added 2026-11-23
+- [Lean Game Server](https://adam.math.hhu.de/#/): web · added 2026-11-22
+- [Lean 4 + Python Differential Testing](https://kazunori279.github.io/lean4-tictactoe-test/slides.html#1): web · added 2026-11-22
+- [OSS Verify](https://github.com/theorem-labs/oss-verify): repo · added 2026-10-23
+- [From Zero to QED](https://sdiehl.github.io/zero-to-qed/): web · added 2026-10-09
+- [Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean](https://arxiv.org/abs/2609.15648v1): paper · added 2026-09-18
+- [Formalization that keeps the mathematician in the loop](https://vida-nyu.github.io/Lea/): web · added 2026-08-19
+- [Open Gauss](https://github.com/math-inc/OpenGauss): repo · added 2026-07-23 · DEAD LINK
+- [LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks](https://github.com/google-deepmind/superhuman/tree/main/leap): repo · added 2026-06-11
+- [The Foundation of Code Verification: The Lax Equivalence Theorem](https://bill-rider.com/2026/05/31/the-foundation-of-code-verification-the-lax-equivalence-theorem/): web · added 2026-06-08
+- [Formalizing Neural Networks in Lean](https://leandojo.org/torchlean.html): web · added 2026-04-15
+- [Goedel Code Prover](https://github.com/goedelcodeprover/Goedel-Code-Prover): repo · added 2026-04-15
+- [Benchmarking LLMs on Real-World Software Verification in Lean 4](https://github.com/utopia-group/VeriSoftBench): repo · added 2026-04-14
+- [Engineering Secure and Dependable Software Systems](https://sites.google.com/view/marktoberdorf2026/home): web · added 2026-03-14
+- [When AI Writes the World’s Software, Who Verifies It?](https://leodemoura.github.io/blog/2026/02/28/when-ai-writes-the-worlds-software.html): blog · added 2026-03-10
+- [Lean 4 Skills for Claude](https://github.com/cameronfreer/lean4-skills): repo · added 2026-02-16
+- [Statistical Learning Theory in Lean 4: Empirical Processes from Scratch](https://arxiv.org/abs/2602.02285): paper · added 2026-02-05
+- [From Zero to QED](https://sdiehl.github.io/zero-to-qed/01_introduction.html): web · added 2026-01-03
+- [BEAVER: An Efficient Deterministic LLM Verifier](https://www.arxiv.org/abs/2512.05439): paper · added 2025-12-17
+- [An Introduction to Formal Verification Methods for Neural Networks](https://www.youtube.com/watch?v=kINfn-ZYiLY): video · added 2025-11-17
+- [A Neurosymbolic Approach to Natural Language Formalization and Verification](https://arxiv.org/abs/2511.09008): paper · added 2025-11-17
+
+## AI for Science
+
+### AI Scientists & Research Agents
+
+- [Turn your coding agents into research agents](https://github.com/alphaXiv/OpenResearch): repo · added 2026-11-20
+- [Science Skills](https://github.com/google-deepmind/science-skills): repo · added 2026-06-01
+- [Hugging Science](https://huggingscience.co): web · added 2026-04-29
+- [Claw4Science - The OpenClaw Ecosystem for Scientific Research](https://claw4science.org/): web · added 2026-04-08
+- [Trilinos: Enabling Scientific Computing Across Diverse Hardware Architectures at Scale](https://dl.acm.org/doi/10.1145/3802822): paper · added 2026-04-03
+- [LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists](https://github.com/wu-yc/LabClaw): repo · added 2026-03-10 · also in: Biology
+- [Claude Code for Scientists](https://www.neuroai.science/p/claude-code-for-scientists): web · added 2026-02-06
+- [Evaluating Large Language Models in Scientific Discovery](https://arxiv.org/abs/2512.15567): paper · added 2025-12-18
+- [Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI](https://github.com/camlab-ethz/OOD_Detection_ScientificML): repo · added 2025-11-17
+- [AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning](https://arxiv.org/abs/2511.07262): paper · added 2025-11-12
+- [Practical software engineering for software-writing scientists Available to Purchase](https://pubs.aip.org/aip/jcp/article-abstract/163/17/171502/3370674/Practical-software-engineering-for-software): web · added 2025-11-08
+- [Modular Multi-Agent System for Scientific Research Assistance](https://github.com/AstroPilot-AI/Denario): repo · added 2025-11-08
+- [Artificial Intelligence Research for Science](https://github.com/divelab/AIRS): repo · added 2025-11-01
+- [ToolUniverse:Build an AI Scientist](https://aiscientist.tools/): web · added 2025-10-12
+- [How AI agents will change research: a scientist’s guide](https://www.nature.com/articles/d41586-025-03246-7): web · added 2025-10-12
+- [Beyond backpropagation: JAX's symbolic power unlocks new frontiers in scientific computing](https://developers.googleblog.com/en/jax-symbolic-power-unlocks-new-frontiers-in-scientific-computing): blog · added 2025-10-12
+- [Discovering equations from data: symbolic regression in dynamical systems](https://arxiv.org/abs/2508.20257): paper · added 2025-10-12
+- [Towards agentic science for advancing scientific discovery](https://www.nature.com/articles/s42256-025-01110-x): paper · added 2025-10-11
+- [TusoAI: Agentic Optimization for Scientific Methods](https://arxiv.org/abs/2509.23986): paper · added 2025-10-11
+
+### Biology
+
+- [BioEmu2 A foundation model for biomolecular structure and dynamics](https://github.com/microsoft/bioemu2): repo · added 2026-10-31
+- [RFD4-Proteina](https://rfd4-proteina.org/#recycling-examples): web · added 2026-10-22
+- [Gen-COMPAS](https://github.com/Tangcyu/Gen-COMPAS): repo · added 2026-09-22
+- [Few-step Cofolding with All-Atom Flow Maps](https://arxiv.org/abs/2606.08375): paper · added 2026-06-15
+- [The fastest open-source foundation model for DNA](https://huggingface.co/spaces/HuggingFaceBio/carbon-demo): demo · added 2026-05-20
+- [Mechanisms of AI Protein Folding in ESMFold](https://folding.baulab.info/): web · added 2026-04-19
+- [Teaching AI to Invent Enzymes Nature Never Imagined](https://disco-design.github.io/): web · added 2026-04-15
+- [BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning](https://github.com/bowang-lab/BioReason-Pro): repo · added 2026-04-15
+- [Co-designing sequence and structure of functional de novo enzymes with EnzyGen2](https://www.biorxiv.org/content/10.64898/2026.03.02.709205v2.full.pdf): paper · added 2026-04-07
+- [Feynman-Kac steering for controllable protein diffusion](https://github.com/ErikHartman/FK-RFdiffusion): repo · added 2026-04-07
+- [AI protein design for everyone](https://evedesign.bio/): web · added 2026-04-01
+- [CellVoyager](https://github.com/zou-group/CellVoyager): repo · added 2026-03-18
+- [Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute](https://github.com/NVIDIA-Digital-Bio/Proteina-Complexa): repo · added 2026-03-17
+- [Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles](https://www.biorxiv.org/content/10.64898/2026.03.02.708991v2): paper · added 2026-03-16
+- [ProteinEBM](https://github.com/jproney/ProteinEBM): repo · added 2026-03-16
+- [PerturbGen predicts how gene perturbations reshape cell fate across development, disease, and engineered systems](https://cellatlas.io/perturbgen#datasets): web · added 2026-03-14
+- [Hematopoiesis Manifold Viewer](https://biodyn-ai.github.io/hema-manifold/): web · added 2026-03-14
+- [LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists](https://github.com/wu-yc/LabClaw): repo · added 2026-03-10 · also in: AI Scientists & Research Agents
+- [BAGEL: Protein Engineering via Exploration of an Energy Landscape](https://github.com/softnanolab/bagel): repo · added 2026-03-07
+- [Protein Diffusion Models as Statistical Potentials](https://github.com/AI-Universeity/AI-Track): repo · added 2026-03-02
+- [AlphaGenome Research](https://github.com/google-deepmind/alphagenome_research): repo · added 2026-01-29
+- [Training a discrete diffusion model on biological sequences](https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb): demo · added 2026-01-22
+- [squidiff: Predicting cellular development and responses to perturbations using a diffusion model](https://github.com/siyuh/Squidiff): repo · added 2026-01-18
+- [SeedFold: Scaling Biomolecular Structure Prediction](https://arxiv.org/abs/2512.24354): paper · added 2026-01-03
+- [A DNA language model based on multispecies alignment predicts the effects of genome-wide variants](https://www.nature.com/articles/s41587-024-02511-w): paper · added 2025-12-17
+- [Protein design with Foundry](https://github.com/RosettaCommons/foundry): repo · added 2025-12-13
+- [BoltzGen: Toward Universal Binder Design](https://boltz.bio/boltzgen): web · added 2025-11-02
+- [OpenFold3-preview](https://github.com/aqlaboratory/openfold-3): repo · added 2025-11-02
+- [Umol - Universal molecular framework](https://github.com/patrickbryant1/Umol): repo · added 2025-10-25
+- [Cell2Sentence: Teaching Large Language Models the Language of Biology](https://github.com/vandijklab/cell2sentence): repo · added 2025-10-16
+- [ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design](https://www.pnas.org/doi/10.1073/pnas.2408737122): paper · added 2025-10-15
+- [Enzyme specificity prediction using cross attention graph neural networks](https://www.nature.com/articles/s41586-025-09697-2): paper · added 2025-10-15
+- [Let Physics Guide Your Protein Flows: Topology-aware Unfolding and Generation](https://arxiv.org/abs/2509.25379v1): paper · added 2025-10-15
+- [Molecular Simulations: The Fun Way to Predict Binding Affinity](https://blog.litefold.ai/mds): blog · added 2025-10-12
+- [How to go with the flow: flow matching in bioinformatics and computational biology](https://amorehead.github.io/assets/pdf/How_to_go_with_the_flow__flow_matching_in_bioinformatics_and_computational_biology.pdf): paper · added 2025-10-12
+- [Open-Source Neural Networks for Biomolecular Tasks](https://github.com/RosettaCommons/modelforge): repo · added 2025-10-12
+- [SO3krates and Universal Pairwise Force Field for Molecular Simulation](https://github.com/general-molecular-simulations/so3lr): repo · added 2025-10-12
+- [Transferable Generative Models Bridge Femtosecond to Nanosecond Time-Step Molecular Dynamics](https://arxiv.org/abs/2510.07589): paper · added 2025-10-11
+
+### Chemistry
+
+- [Small molecule structure elucidation from NMR spectra with generative and reasoning models](https://chefnmr.cs.princeton.edu/): web · added 2026-11-03
+- [Robust generative transition-state models for unseen chemistry](https://www.nature.com/articles/s43588-026-01034-5): paper · added 2026-10-05
+- [A modular PyTorch framework for developing physics-informed neural network surrogate models for chemical process modeling](https://github.com/hverma99/pinnse): repo · added 2026-08-02
+- [A knowledge graph framework for digital twins of chemical processes](https://www.nature.com/articles/s44286-026-00392-1): paper · added 2026-05-26
+- [Scikit-learn compatible library for molecular fingerprints and chemoinformatics](https://github.com/MLCIL/scikit-fingerprints): repo · added 2026-04-15
+- [Suiren-1.0 Technical Report: A Family of Molecular Foundation Models](https://arxiv.org/abs/2603.21942): paper · added 2026-04-15
+- [Stereochemistry-Aware Generation of Molecular Transition States](https://github.com/isayevlab/RitS): repo · added 2026-04-13
+- [A New Paradigm for Computational Chemistry](https://arxiv.org/abs/2604.01360v1): paper · added 2026-04-08
+- [AmberTorchPB: A Unified Framework for Poisson–Boltzmann-Based Reaction Field Energy Calculation via Tensor Computation](https://pubs.acs.org/doi/full/10.1021/acs.jctc.6c00085): paper · added 2026-04-05
+- [ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry and material science workflows](https://github.com/NVIDIA/nvalchemi-toolkit-ops): repo · added 2026-03-23
+- [Zatom-1, the first end-to-end, fully open-source foundation model for 3D chemistry](https://github.com/Zatom-AI/zatom): repo · added 2026-03-07
+- [Efficient and Programmable Exploration of Synthesizable Chemical Space](https://arxiv.org/abs/2512.00384): paper · added 2026-02-06
+- [SlaKoNet: A Unified Slater-Koster Tight-Binding Framework Using Neural Network Infrastructure for the Periodic Table](https://github.com/atomgptlab/slakonet): repo · added 2026-01-22
+- [ChemTSv3: Generalizing Molecular Design via Flexible Search Space Control](https://chemrxiv.org/engage/chemrxiv/article-details/694351546e8e74030e1a66c4): paper · added 2026-01-03
+- [Practical Cheminformatics Tutorials](https://github.com/PatWalters/practical_cheminformatics_tutorials): repo · added 2025-12-15
+- [Manifold-Constrained Nucleus-Level Denoising Diffusion Model for Structure-Based Drug Design](https://yanliang3612.github.io/NucleusDiff/): web · added 2025-11-13
+- [ChemTorch · Modular Deep Learning for Reactive Chemistry](https://github.com/heid-lab/ChemTorch): repo · added 2025-11-08
+- [Open Free Energy](https://openfree.energy/projects/): web · added 2025-10-31
+- [Jupyter Notebook Tutorials for Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/html/): web · added 2025-10-18
+- [Torch-native, batchable, atomistic simulations](https://github.com/torchSim/torch-sim/): repo · added 2025-10-16
+- [Physics-Constrained Machine Learning for Chemical Engineering](https://arxiv.org/abs/2508.20649): paper · added 2025-10-13
+- [Generative AI for computational chemistry: A roadmap to predicting emergent phenomena](https://www.pnas.org/doi/10.1073/pnas.2415655121): paper · added 2025-10-12
+- [Skala: Accurate and scalable exchange-correlation with deep learning](https://github.com/microsoft/skala): repo · added 2025-10-12
+- [fairchem by the FAIR Chemistry team](https://github.com/facebookresearch/fairchem): repo · added 2025-10-12
+
+### Drug Discovery
+
+- [A Unified 3D Generative Model for Synthesizable Structure-Based Drug Design](https://github.com/LPDI-EPFL/lddm): repo · added 2026-09-22
+- [Learning the Shape of Evolutionary Landscapes: Geometric Deep Learning Reveals Hidden Structure in Phenotype-to-Fitness Maps](https://journals.aps.org/prxlife/abstract/10.1103/zyj4-qt72): paper · added 2026-04-15
+- [An open-source screening platform accelerates discovery of drug combinations](https://www.nature.com/articles/s41467-025-66223-8): paper · added 2025-12-15
+
+### Earth, Agriculture & Geo
+
+- [Valdrada is a city-scale digital twin of New York City](https://mehmetkeremturkcan.com/valdrada/): web · added 2026-10-11
+- [MIND the Gap - A Geographic Implicit Neural Representation with Adjustable Spatial Scale](https://research.taylorgeospatial.org/mind/): web · added 2026-10-02
+- [Python framework for integrating geospatial data, 3D city modeling, and urban simulation.](https://github.com/kunifujiwara/VoxCity): repo · added 2026-08-12
+- [OlmoEarth models are a flexible, multi-modal, spatio-temporal family of foundation models for Earth Observations](https://github.com/allenai/olmoearth_pretrain): repo · added 2026-05-20
+- [Compressing Earth Embeddings, pt. 2 – TerraBit](https://geospatialml.com/posts/terrabit/): blog · added 2026-04-20
+- [Mapping the modern world: How S2Vec learns the language of our cities](https://research.google/blog/mapping-the-modern-world-how-s2vec-learns-the-language-of-our-cities/): blog · added 2026-04-15
+- [AI-powered urban intelligence — talk to global geospatial data](https://github.com/walkthru-earth/ai): repo · added 2026-04-15
+- [AgriGPT-VL: Agricultural Vision-Language Understanding Suite](https://arxiv.org/abs/2510.04002): paper · added 2025-12-23
+- [segment-geospatial](https://github.com/opengeos/segment-geospatial): repo · added 2025-12-01
+- [TerraMind Blue-Sky Challenge](https://huggingface.co/spaces/ibm-esa-geospatial/challenge): demo · added 2025-11-08
+- [Temporal Embeddings of Surface Spectra for Earth Representation and Analysis](https://github.com/ucam-eo/tessera): repo · added 2025-11-01 · also in: GenAI (Image & Video)
+- [GeoAI: Artificial Intelligence for Geospatial Data](https://github.com/opengeos/geoai): repo · added 2025-10-25
+- [LLM-Driven Knowledge Graph Construction from Earth Observation Data for Extreme Events](https://github.com/teoaivalis/XtremeKG): repo · added 2025-10-23
+- [Vibe Check Your Geospatial Foundation Model](https://christopherren.substack.com/p/vibe-check-your-geospatial-foundation): blog · added 2025-10-15
+- [GeoAI.js is a javascript library for use with transformers.js to perform GeoAI on the frontend](https://github.com/decision-labs/geoai.js): repo · added 2025-10-12
+- [city2graph: GeoAI with Graph Neural Networks (GNNs) and Spatial Network Analysis](https://github.com/c2g-dev/city2graph): repo · added 2025-10-12
+- [AlphaEarth Foundations](https://github.com/Brayden-Zhang/alphaearth-foundations): repo · added 2025-10-12
+
+### Engineering & Dynamics
+
+- [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30
+- [An open-source, clean-room CAE application in pure Rust.](https://github.com/tangency-labs/fieldcraft): repo · added 2026-11-23
+- [Predict the airflow around any 3D object](https://flow-around-stuff.com/?shape=plane&yaw=0#post): web · added 2026-11-19
+- [Symplectic Neural Flows for Modeling and Discovery](https://arxiv.org/abs/2412.16787): paper · added 2026-10-15
+- [Signal or Noise?](https://yang-ai-lab.github.io/sensor-gen/): web · added 2026-08-11
+- [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22
+- [NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations](https://dsip-fbk.github.io/neuralgcm-torch/intro.html#): web · added 2026-06-21
+- [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12
+- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://safe-autonomous-systems.github.io/fluidgym/): web · added 2026-05-29
+- [eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures](https://e-flesh.com/): web · added 2026-04-29
+- [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15
+- [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03
+- [Electromagnetic FDTD Simulations in JAX](https://github.com/ymahlau/fdtdx): repo · added 2026-03-29
+- [build123d: Python parametric CAD (BREP) framework](https://github.com/gumyr/build123d): repo · added 2026-03-27
+- [Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://github.com/safe-autonomous-systems/fluidgym): repo · added 2026-02-14
+- [Noether Framework](https://github.com/Emmi-AI/noether): repo · added 2026-02-08
+- [Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors](https://github.com/upb-lea/gym-electric-motor): repo · added 2025-12-29
+- [Physics-Informed Graph Neural Networks for Predicting Deformation in Disordered Fibrous Materials](https://pubs.acs.org/doi/10.1021/acs.nanolett.5c04895): paper · added 2025-12-26
+- [Walrus: A Cross-domain Foundation Model for Continuum Dynamics](https://github.com/PolymathicAI/walrus): repo · added 2025-11-27 · also in: PDEs & Simulation
+- [Toward Autonomous Engineering Design: A Knowledge-Guided Multi-Agent Framework](https://arxiv.org/abs/2511.03179): paper · added 2025-11-08
+- [EngiBench: A standard API, Open-Source Datasets and Benchmarks for Engineering Design](https://engibench.ethz.ch/): web · added 2025-11-02
+- [A Foundation Policy for Quadrotor Control](https://github.com/rl-tools/raptor): repo · added 2025-11-01
+- [Two Roads to Koopman Operator Theory for Control](https://arxiv.org/pdf/2510.15166): paper · added 2025-10-25
+- [Build Arena - The First Physics-Aligned Interactive Benchmark for Language-Driven Engineering Construction](https://github.com/AI4Science-WestlakeU/BuildArena): repo · added 2025-10-23
+- [Koopman operator identification library in Python, compatible with `scikit-learn`](https://github.com/decargroup/pykoop): repo · added 2025-10-16
+- [Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach](https://arxiv.org/pdf/2509.24627): paper · added 2025-10-13 · also in: Physics
+- [Topological classification of driven-dissipative nonlinear systems](https://www.science.org/doi/10.1126/sciadv.adt9311): paper · added 2025-10-12
+- [Discovery of Unstable Singularities](https://arxiv.org/abs/2509.14185): paper · added 2025-10-12
+- [An overview of Koopman-based control: From error bounds to closed-loop guarantees](https://arxiv.org/abs/2509.02839): paper · added 2025-10-12
+- [Hamiltonian Theory and Computation of Optimal Probability Density Control in High Dimensions](https://arxiv.org/abs/2505.18362): paper · added 2025-10-12
+- [Score Matching Diffusion Based Feedback Control and Planning of Nonlinear Systems](https://arxiv.org/abs/2504.09836): paper · added 2025-10-12
+- [A Physics-Informed Machine Learning Framework for Safe and Optimal Control of Autonomous Systems](https://arxiv.org/abs/2502.11057): paper · added 2025-10-12
+- [Generative AI for fast and accurate Statistical Computation of Fluids](https://arxiv.org/abs/2409.18359): paper · added 2025-10-12
+- [Stable Sparse Operator Inference for Nonlinear Structural Dynamics](https://arxiv.org/abs/2407.21672): paper · added 2025-10-12
+- [Introduction to reinforcement learning and control theory](https://www2.compute.dtu.dk/courses/02465/index.html): course · added 2025-10-11 · also in: Courses
+
+### Finance
+
+- [AI-Trader: Can AI Beat the Market?](https://github.com/HKUDS/AI-Trader): repo · added 2025-12-29
+
+### Healthcare
+
+- [3D foundation model for generalizable disease detection in head computed tomography](https://www.nature.com/articles/s41551-026-01668-w): paper · added 2026-08-11
+- [Repurposing cardiovascular disease prediction models for cancer](https://www.sciencedirect.com/science/article/pii/S0959804926006295): paper · added 2026-07-22
+- [PyHealth](https://pyhealth.dev/): web · added 2026-05-02
+- [Rapid cancer diagnosis using deep learning–powered label-free subcellular-resolution photoacoustic histology](https://www.science.org/doi/10.1126/sciadv.adz1820): paper · added 2026-04-14
+- [CheXOne: A Reasoning-Enabled Vision–Language Foundation Model for Chest X-ray Interpretation](https://github.com/YBZh/CheXOne): repo · added 2026-04-14
+- [Multimodal Autonomous Reasoning and Chat for Ultrasound and Signals](https://github.com/AshleyLab/MARCUS): repo · added 2026-03-29
+- [EchoJEPA - A Latent Predictive Foundation Model for Echocardiography](https://github.com/bowang-lab/EchoJEPA): repo · added 2026-03-11
+- [A foundation model for continuous glucose monitoring data](https://www.nature.com/articles/s41586-025-09925-9): paper · added 2026-01-31
+- [VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation](https://github.com/MIC-DKFZ/VoxTell): repo · added 2026-01-07
+- [DentalGPT: Incentivizing Multimodal Complex Reasoning in Dentistry](https://arxiv.org/abs/2512.11558): paper · added 2025-12-15
+- [Generative artificial intelligence in medicine](https://www.nature.com/articles/s41591-025-03983-2): paper · added 2025-10-12
+- [TIMER: temporal instruction modeling and evaluation for longitudinal clinical records](https://www.nature.com/articles/s41746-025-01965-9#Fig1): paper · added 2025-10-12
+- [Learning the natural history of human disease with generative transformers](https://www.nature.com/articles/s41586-025-09529-3): paper · added 2025-10-12
+- [A personal health large language model for sleep and fitness coaching](https://www.nature.com/articles/s41591-025-03888-0): paper · added 2025-10-12
+
+### Materials
+
+- [Active learning in latent spaces enables rapid inverse design of ferroelectric ceramics for energy storage](https://www.nature.com/articles/s41467-026-70792-7): paper · added 2026-03-29
+- [Open Materials Generation](https://github.com/FERMat-ML/OMatG): repo · added 2026-02-06
+- [Graph deep learning library for materials](https://github.com/materialsvirtuallab/matgl): repo · added 2025-11-01
+- [A Machine Learning Framework for Modeling Ensemble Properties of Atomically Disordered Materials](https://pubs.acs.org/doi/10.1021/acsnano.5c13080): paper · added 2025-10-15
+
+### Molecular Dynamics
+
+- [Trillion-atom molecular dynamics simulations with ab initio accuracy](https://arxiv.org/pdf/2604.24816): paper · added 2026-05-05
+- [Transferable generative models bridge femtosecond to nanosecond time-step molecular dynamics](https://www.science.org/doi/full/10.1126/sciadv.aed2333): paper · added 2026-04-20
+- [Automating Molecular Dynamics](https://github.com/seonghyun26/amd): repo · added 2026-04-15
+- [Generative molecular dynamics](https://www.sciencedirect.com/science/article/pii/S0959440X25002313): paper · added 2026-01-21
+- [TorchSim: A new PyTorch-based molecular dynamics engine](https://huggingface.co/blog/Nekkrad/introduction-to-torchsim): blog · added 2025-11-08
+- [Consistent Sampling and Simulation: Molecular Dynamics with Energy-Based Diffusion Models](https://github.com/noegroup/ScoreMD): repo · added 2025-11-08
+
+### Neuroscience
+
+- [What neuroscience can tell AI about learning in continuously changing environments](https://www.nature.com/articles/s42256-025-01146-z.epdf): paper · added 2025-12-01
+
+### PDEs & Simulation
+
+- [Neural operators for scientific machine learning](https://zenteiq-research.github.io/scirex/): web · added 2026-11-23
+- [Scientific Machine Learning for PDEs](https://www.scimba.org/): web · added 2026-10-12
+- [NOEM: efficient and scalable finite element method enabled by reusable neural operators](https://www.nature.com/articles/s43588-026-00974-2): paper · added 2026-10-11
+- [VisualPDE: Interactive Spatiotemporal Modeling via Web Browsers on Any Device](https://www.siam.org/publications/siam-news/articles/visualpde-interactive-spatiotemporal-modeling-via-web-browsers-on-any-device/): web · added 2026-10-02
+- [Functional Attention: From Pairwise Affinities to Functional Correspondences](https://arxiv.org/abs/2605.31559): paper · added 2026-06-19
+- [TensorMesh is a finite element method (FEM) library built on PyTorch](https://docs.tensor-mesh.com/): web · added 2026-05-29
+- [TorchFSM Fourier Spectral Method with PyTorch](https://qiauil.github.io/torchfsm/): web · added 2026-05-29
+- [Mollifier Layers: Enabling Efficient High-Order Derivatives in Inverse PDE Learning](https://arxiv.org/abs/2505.11682): paper · added 2026-05-06
+- [DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning](https://github.com/cruiseresearchgroup/DRIFT-Net): repo · added 2026-04-15
+- [Geometric Neural Operators](https://github.com/atzberg/geo_neural_op): repo · added 2026-04-15
+- [VIVALDy: A Hybrid Generative Reduced-Order Model for Turbulent Flows, Applied to Vortex-Induced Vibrations](https://arxiv.org/abs/2509.24965): paper · added 2026-04-10
+- [Fourier Neural Operators Explained: A Practical Perspective](https://arxiv.org/abs/2512.01421): paper · added 2026-03-09
+- [Pinneaple - Unified Physical Data, Geometry, Models and Training for Physics AI](https://github.com/barrosyan/PINNeAPPle): repo · added 2026-03-01
+- [Learning, Solving and Optimizing PDEs with TensorGalerkin](https://camlab-ethz.github.io/TensorGalerkin/): web · added 2026-02-17
+- [BEACONS: Bounded-Error, Algebraically-Composable Neural Solvers for Partial Differential Equations](https://arxiv.org/abs/2602.14853): paper · added 2026-02-17
+- [Ultra Fast PDE Solving via Physics Guided Few-step Diffusion](https://arxiv.org/abs/2602.03627): paper · added 2026-02-17
+- [MFEM is a free, lightweight, scalable C++ library for finite element methods](https://mfem.org/): web · added 2026-01-22
+- [PI-MFM: Physics-informed multimodal foundation model for solving partial differential equations](https://arxiv.org/abs/2512.23056): paper · added 2026-01-03
+- [Fluid Intelligence: A Forward Look on AI Foundation Models in Computational Fluid Dynamics](https://arxiv.org/abs/2511.20455): paper · added 2025-11-28
+- [Walrus: A Cross-domain Foundation Model for Continuum Dynamics](https://github.com/PolymathicAI/walrus): repo · added 2025-11-27 · also in: Engineering & Dynamics
+- [Finite basis physics-informed neural networks](https://github.com/benmoseley/FBPINNs): repo · added 2025-11-09
+- [PhysiX: A Foundation Model for Physics Simulations](https://github.com/ArshKA/PhysiX): repo · added 2025-11-08
+- [Simulating a neural operating system with Gemini 2.5 Flash-Lite](https://developers.googleblog.com/en/simulating-a-neural-operating-system-with-gemini-2-5-flash-lite): blog · added 2025-10-12
+- [Training of physical neural networks](https://www.nature.com/articles/s41586-025-09384-2): paper · added 2025-10-12
+- [Data-Driven Physical Simulations (DDPS) seminars](https://www.librom.net/ddps.html): web · added 2025-10-12
+- [One-shot learning for solution operators of partial differential equations](https://www.nature.com/articles/s41467-025-63076-z): paper · added 2025-10-12
+- [Anant-Net: Breaking the curse of dimensionality with scalable and interpretable neural surrogate for high-dimensional PDEs](https://www.sciencedirect.com/science/article/pii/S0045782525006759): paper · added 2025-10-12
+- [Accelerating Porous Media Flow Simulations With Fourier Neural Operators: An Application to Geologic Storage of CO2](https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adts.202500747): web · added 2025-10-12
+- [Thermodynamics-informed graph neural networks for real-time simulation of digital human twins](https://link.springer.com/article/10.1007/s00466-025-02633-1): paper · added 2025-10-12
+- [Physics informed neural network framework for unsteady discretized reduced order system](https://www.sciencedirect.com/science/article/abs/pii/S0898122125001944): paper · added 2025-10-12
+- [PINNeAPPle - PINNFactory](https://github.com/barrosyan/pinnfactory): repo · added 2025-10-12
+- [P3D: Scalable Neural Surrogates for High-Resolution 3D Physics Simulations with Global Context](https://arxiv.org/abs/2509.10186): paper · added 2025-10-12
+- [Rollout-LaSDI: Enhancing the long-term accuracy of Latent Space Dynamics](https://arxiv.org/pdf/2509.08191): paper · added 2025-10-12
+- [Flow Matching Meets PDEs: A Unified Framework for Physics-Constrained Generation](https://arxiv.org/abs/2506.08604): paper · added 2025-10-12
+
+### Physics
+
+- [FunDiff: diffusion models over function spaces for physics-informed generative modeling](https://www.nature.com/articles/s41467-026-72292-0#code-availability): paper · added 2026-08-11
+- [physics-intern: an autonomous agentic framework for physics research](https://huggingface.co/spaces/huggingface/physics-intern): demo · added 2026-05-29
+- [Curvature-Aware Optimization for High-Accuracy Physics-Informed Neural Networks](https://arxiv.org/abs/2604.05230v1): paper · added 2026-04-20
+- [ChatGPT Spits Out Surprising Insight in Particle Physics](https://www.ias.edu/news/chatgpt-spits-out-surprising-insight-particle-physics): web · added 2026-03-28
+- [Get Physics Done](https://github.com/psi-oss/get-physics-done): repo · added 2026-03-16
+- [Dimensional - The Agentive Operating System for Physical Space](https://github.com/dimensionalOS/dimos): repo · added 2026-03-16
+- [Einstein Fields official implementation in JAX](https://github.com/AndreiB137/EinFields): repo · added 2026-02-13
+- [From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers](https://arxiv.org/pdf/2602.06923): paper · added 2026-02-10
+- [A physics-informed graph neural network conserving linear and angular momentum for dynamical systems](https://www.nature.com/articles/s41467-025-67802-5): paper · added 2026-02-09
+- [Divergence-Free Diffusion Models for Incompressible Fluid Flows](https://arxiv.org/abs/2601.19368): paper · added 2026-02-09
+- [P1: Mastering Physics Olympiads with Reinforcement Learning](https://github.com/PRIME-RL/P1): repo · added 2025-11-27
+- [Physics-consistent machine learning: output projection onto physical manifolds](https://arxiv.org/abs/2502.15755): paper · added 2025-11-16
+- [Deep Learning in Astrophysics](https://arxiv.org/abs/2510.10713): paper · added 2025-10-15
+- [CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers](https://arxiv.org/abs/2510.05228): paper · added 2025-10-14
+- [AI tensor network-based computational framework cracks a 100-year-old physics challenge](https://www.lanl.gov/media/news/0915-thor-ai): web · added 2025-10-13
+- [Towards a Physics Foundation Model](https://github.com/FloWsnr/General-Physics-Transformer): repo · added 2025-10-13
+- [Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach](https://arxiv.org/pdf/2509.24627): paper · added 2025-10-13 · also in: Engineering & Dynamics
+
+## Robotics & Embodied
+
+### Control
+
+- [Control as Generative Modeling](https://hackmd.io/@clopenloop/H1bsjJfN-g): web · added 2026-06-29
+- [MPC in JAX](https://github.com/iit-DLSLab/mpx): repo · added 2026-05-31 · also in: Robotics
+- [PI-SONet: A Physics-Informed Symplectic Operator Network for Real-Time Optimal Control of Multi-Agent Systems](https://arxiv.org/pdf/2605.14332): paper · added 2026-05-26
+- [SIT-LMPC: Safe Information-Theoretic Learning Model Predictive Control for Iterative Tasks](https://ieeexplore.ieee.org/document/11260933): paper · added 2026-04-14
+
+### Games
+
+- [MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines](https://ryanpo.com/multigen/): web · added 2026-03-07
+- [NitroGen: A Foundation Model for Generalist Gaming Agents](https://nitrogen.minedojo.org): web · added 2025-12-29
+- [BlockAssist is an AI assistant that learns from its user’s actions in Minecraft](https://github.com/gensyn-ai/blockassist): repo · added 2025-12-05
+
+### Robotics
+
+- [HyperDrone Spy is the UI that lets you peek into HyperDrone environments](https://github.com/rl-tools/hyperdrone): repo · added 2026-10-25
+- [Denoising Multi-Robot Trajectories](https://github.com/proroklab/d4orm): repo · added 2026-10-23
+- [SANDO: Safe Autonomous Trajectory Planning for Dynamic Unknown Environments](https://github.com/mit-acl/sando): repo · added 2026-10-09
+- [CrazyFlow Simulation](https://github.com/learnsyslab/crazyflow): repo · added 2026-09-19
+- [Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial](https://arxiv.org/abs/2609.13295): paper · added 2026-09-19
+- [Isaac Lab-Arena](https://github.com/isaac-sim/IsaacLab-Arena): repo · added 2026-09-15
+- [MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots](https://github.com/mit-acl/mighty): repo · added 2026-08-09
+- [Fast Robot Kinematics and Dynamics in JAX](https://github.com/StanfordASL/frax): repo · added 2026-06-15
+- [Implicit Maximum Likelihood Estimation for Real-time Generative Model Predictive Control](https://arxiv.org/pdf/2603.13733): paper · added 2026-06-03
+- [MPC in JAX](https://github.com/iit-DLSLab/mpx): repo · added 2026-05-31 · also in: Control
+- [GTSAM in 5 minutes: pose-graph SLAM from scratch](https://limhyungtae.github.io/Easy_GTSAM_Tutorial/#top): web · added 2026-05-27
+- [RoboManipBaselines](https://isri-aist.github.io/RoboManipBaselines-ProjectPage): web · added 2026-04-20
+- [UW Lab builds upon the robust foundation established by Isaac Lab and NVIDIA Isaac Sim, expanding its framework to integrate a wider range of robotics algorithms, platforms, and environments](https://github.com/UW-Lab/UWLab): repo · added 2026-04-15
+- [URLab -- MuJoCo Physics in Unreal Engine](https://github.com/URLab-Sim/UnrealRoboticsLab): repo · added 2026-04-07
+- [Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers](https://github.com/proroklab/agile-mapf): repo · added 2026-04-07
+- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://github.com/capgym/cap-x): repo · added 2026-04-04
+- [Kimodo: Scaling Controllable Human Motion Generation](https://github.com/nv-tlabs/kimodo): repo · added 2026-03-29
+- [MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation](https://allenai.github.io/MolmoBot/): web · added 2026-03-28
+- [Describe Anything, Anywhere, at Any Moment](https://github.com/MIT-SPARK/DAAAM): repo · added 2026-03-10
+- [MuJoco Simulation on Web Assembly with Neural netwroks](https://github.com/ttktjmt/mjswan): repo · added 2026-03-07
+- [Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching](https://github.com/NVlabs/Fast-FoundationStereo): repo · added 2026-03-07
+- [Robotics codes from scratch](https://rcfs.ch): web · added 2026-03-02
+- [MimicKit - A lightweight suite of motion imitation methods for training controllers](https://github.com/xbpeng/MimicKit): repo · added 2026-02-01
+- [mjlab provides lightweight, modular abstractions for RL robotics research and sim-to-real deployment](https://github.com/mujocolab/mjlab): repo · added 2026-02-01
+- [Project Instinct](https://project-instinct.github.io/): web · added 2026-01-22
+- [Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation](https://arxiv.org/abs/2508.21065): paper · added 2026-01-16
+- [SimWorld An Open-ended Realistic Simulator for Autonomous Agents in Physical and Social Worlds](https://simworld.org): web · added 2025-12-29
+- [The Mesh Navigation Stack: Efficient Mobile Robot Navigation in Uneven Terrain](https://github.com/naturerobots/mesh_navigation): repo · added 2025-12-12
+- [Robotic World Model](https://sites.google.com/view/roboticworldmodel/home): web · added 2025-11-29
+- [roboplan - Modern robot motion planning library based on Pinocchio](https://github.com/open-planning/roboplan): repo · added 2025-11-27
+- [A brief intro to SLAM with code](https://github.com/nstathou/hello-slam): repo · added 2025-11-27
+- [MolmoAct: An Action Reasoning Model that reasons in 3D space](https://allenai.org/blog/molmoact): blog · added 2025-11-01
+- [SLAM Handbook](https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release): repo · added 2025-11-01
+- [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server): repo · added 2025-11-01
+- [openpi robot foundation models](https://github.com/Physical-Intelligence/openpi): repo · added 2025-11-01
+- [ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training](https://github.com/geyan21/ManiFlow_Policy): repo · added 2025-11-01
+- [Robot Learning: A Tutorial](https://arxiv.org/abs/2510.12403): paper · added 2025-10-16
+- [Robot Learning 2025: Foundational Models for Robotics and Scaling DeepRL](https://youtube.com/playlist?list=PLMe2pHxzxHp-UJ1jd-uuGSGK7P7Phtm-f&si=cDL8WDj4PcvuAl1n): video · added 2025-10-15
+- [Neural Robot Dynamics](https://arxiv.org/pdf/2508.15755): paper · added 2025-10-15
+- [A Python based lightweight robot simulator for the development of algorithms in robotics navigation, control, and learning](https://github.com/hanruihua/ir-sim): repo · added 2025-10-12
+- [Safe Flow Matching: Robot Motion Planning with Control Barrier Functions](https://arxiv.org/abs/2504.08661): paper · added 2025-10-12
+- [Dynamics-aware Diffusion Models for Planning and Control](https://arxiv.org/abs/2504.00236): paper · added 2025-10-12
+- [FlowMP: Learning Motion Fields for Robot Planning with Conditional Flow Matching](https://arxiv.org/abs/2503.06135): paper · added 2025-10-12
+
+### Vision-Language-Action Models
+
+- [FLUX 3 Action Base](https://huggingface.co/black-forest-labs/flux-3-action-base): model · added 2026-09-24
+- [MolmoAct2: Action Reasoning Models for Real-world Deployment](https://github.com/allenai/molmoact2): repo · added 2026-06-11
+- [ActionPlan: Future-Aware Streaming Motion Synthesis via Frame-Level Action Planning](https://coral79.github.io/ActionPlan/): web · added 2026-04-15
+- [VLA model interpretability tools](https://github.com/bjrobotnewbie/VLAExplain): repo · added 2026-03-03
+- [Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment](https://cover-vla.github.io/): web · added 2026-02-25
+- [InternVLA-A1: Unifying Understanding, Generation, and Action for Robotic Manipulation​](https://github.com/InternRobotics/InternVLA-A1): repo · added 2026-01-07
+- [mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs](https://arxiv.org/abs/2512.15692): paper · added 2025-12-29
+- [VITRA: Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos](https://github.com/microsoft/VITRA): repo · added 2025-12-15
+- [GigaBrain-0: A World Model-Powered Vision-Language-Action Model](https://github.com/open-gigaai/giga-brain-0): repo · added 2025-12-01
+- [Pelican-VL 1.0: A Foundation Brain Model for Embodied Intelligence](https://pelican-vl.github.io/): web · added 2025-11-16
+
+## Learning Resources
+
+### Blogs
+
+- [You could have invented transformers from memory](https://alexwang.ai/posts/associative-memory/): blog · added 2026-10-28
+- [Diffusion will be everywhere](https://varunneal.github.io/essays/diffusion): blog · added 2026-10-02
+- [The Transformers](https://www.vizuaranewsletter.com/p/the-transformers): blog · added 2026-09-14
+- [KV Cache Compression and Its Infra Problems](https://research.nvidia.com/labs/eai/blogs/kv-cache-compression-and-its-infra-problems/): blog · added 2026-06-16
+- [SFT, RL, and On-Policy Distillation Through a Distributional Lens](https://nrehiew.github.io/blog/sft_rl_opd/): blog · added 2026-06-16
+- [A Hitchhiker’s Guide to ML Training Infrastructure](https://www.sei.cmu.edu/blog/a-hitchhikers-guide-to-ml-training-infrastructure/): blog · added 2026-06-08
+- [Inside the Transformer: The Life of a Token](https://www.aleksagordic.com/blog/transformer): blog · added 2026-05-29
+- [An Intuitive Introduction to Flow-Based Language Generation](https://flow-based-llms.github.io/): blog · added 2026-04-24
+- [Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2504.12501): paper · added 2026-04-10
+- [Optimizers and ODEs](https://jiha-kim.github.io/posts/optimizers-and-odes/): blog · added 2026-03-30
+- [Quantization from the ground up](https://ngrok.com/blog/quantization): blog · added 2026-03-29 · also in: Quantization
+- [JAX-LM: Language Modelling and Distributed Training in JAX](https://www.chuyishang.com/blog/2026/jax-lm/): blog · added 2026-03-27
+- [Ziming Liu's Blog](https://kindxiaoming.github.io/blog/): blog · added 2026-03-09
+- [The DNA of a Transformer](https://vizuaraai.github.io/dna-of-a-transformer/): blog · added 2026-02-27
+- [Everything About Transformers](https://www.krupadave.com/articles/everything-about-transformers?x=v3): blog · added 2026-02-07
+- [The Need For Speed: KV Cache and memory optimization at Inference](https://vectorsandverbs.com/posts/kv-cache/): blog · added 2026-01-22
+- [Optimizing diffusion inference for production-ready speeds - I](https://a-r-r-o-w.github.io/blog/3_blossom/00001_productionizing_diffusion-1): blog · added 2025-12-29
+- [A Gradient-Level Look at PPO/GRPO and CISPO](https://yumoxu.notion.site/a-gradient-level-look-at-ppo-grpo-and-cispo): blog · added 2025-12-29
+- [A short note on optimizing NNs](https://fracapuano.github.io/blog/optimizing-nns): blog · added 2025-12-29
+- [Understanding attention](https://mbernste.github.io/posts/attention/): blog · added 2025-12-22
+- [Can Transformers Do Everything, and Undo It Too?](https://astro-eric.github.io/blogs/surjective/): blog · added 2025-11-28
+- [How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html): blog · added 2025-11-16
+- [Claude Agent Skills: A First Principles Deep Dive](https://leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive): blog · added 2025-11-02
+- [PyTorch internals](https://blog.ezyang.com/2019/05/pytorch-internals/): blog · added 2025-11-02
+- [Agentic software is just software 04 Jun 2025](https://www.livinginthepast.org/blog/agents/): blog · added 2025-11-02
+- [Agent Engineering 101](https://www.ashpreetbedi.com/articles/agent-engineering): blog · added 2025-11-02
+- [Agent Labs Are Eating the Software World](https://www.nibzard.com/agent-labs): blog · added 2025-11-02
+- [Intro to Quantization in LLMs](https://medium.com/@prathamgrover777/intro-to-quantization-in-llms-adfae03bf447): blog · added 2025-11-02
+
+### Books
+
+- [Dive into Deep Learning](https://d2l.ai/): book · added 2026-12-01
+- [Probability and Statistics for Data Science](https://www.ps4ds.net/): book · added 2026-11-30
+- [Data-Driven Modeling & Scientific Computation](https://faculty.washington.edu/kutz/kutz_book_v2.pdf): book · added 2026-11-20
+- [Mathematical theory of deep learning](https://arxiv.org/abs/2407.18384): book · added 2026-11-17
+- [Algorithms for Validation](https://algorithmsbook.com/validation/): book · added 2026-11-14
+- [Deep Learning for Solving and Estimating Dynamic Models in Economics and Finance](https://github.com/sischei/Deep_Learning_for_Solving_And_Estimating_Dynamic_Economic_Models): book · added 2026-11-06
+- [Mathematics of Data Science](https://arxiv.org/abs/2607.11938): book · added 2026-09-14
+- [OPTIMIZATION - A Bootcamp for Machine Learning, Inverse Problems, and Control](https://faculty.washington.edu/sbrunton/OptimizationBootcamp.pdf): book · added 2026-08-14
+- [The Elements of Differentiable Programming](https://arxiv.org/pdf/2403.14606): book · added 2026-08-14
+- [Mathematical Pathways to Machine Learning](https://xxl12.github.io/from_math_to_ml/): book · added 2026-08-10
+- [Mathematical Foundations of Deep Learning](https://arxiv.org/abs/2603.18387): book · added 2026-08-10
+- [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://paperswithcode.co/paper/2606.24937): book · added 2026-06-29
+- [The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer](https://arxiv.org/abs/2605.29713): book · added 2026-06-01
+- [Encyclopedia of Large Language Models and Foundation Models](https://zenodo.org/records/18261143): book · added 2026-02-08
+- [Building LLMs from First Principles](https://ttsugriy.github.io/llm-first-principles): book · added 2026-02-08
+- [Open access books in AI, computing, applied math and related areas](https://github.com/AI-Universeity/Books): book · added 2026-01-08 · DEAD LINK
+- [The Emerging Science of Machine Learning Benchmarks](https://mlbenchmarks.org/): book · added 2025-11-02
+- [The Principles of Diffusion Models](https://www.arxiv.org/abs/2510.21890): book · added 2025-11-01
+- [Neuroevolution](https://neuroevolutionbook.com): book · added 2025-10-16
+- [Learning Deep Representations of Data Distributions](https://ma-lab-berkeley.github.io/deep-representation-learning-book): book · added 2025-10-13
+- [Causal Artificial Intelligence - A Roadmap for Building Causally Intelligent Systems](https://causalai-book.net): book · added 2025-10-13
+- [Introduction to Machine Learning Systems](https://github.com/harvard-edge/cs249r_book): book · added 2025-10-13
+- [Deep Learning and Computational Physics (Lecture Notes)](https://arxiv.org/abs/2301.00942): book · added 2025-10-13
+- [Deep Learning with Python](https://deeplearningwithpython.io): book · added 2025-10-12
+- [Understanding Deep Learning](https://udlbook.github.io/udlbook): book · added 2025-10-12
+- [The Hundred-Page Language Models Book](https://www.thelmbook.com): book · added 2025-10-12
+- [Differential Privacy in Artificial Intelligence: From Theory to Practice](https://www.nowpublishers.com/article/BookDetails/9781638284765): book · added 2025-10-12
+- [Foundations of Large Language Models](https://arxiv.org/abs/2501.09223): book · added 2025-10-12
+
+### Courses
+
+- [Scalable AI](https://scalable-ai.eecs.berkeley.edu/F2026/): course · added 2026-12-02
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering): course · added 2026-11-04
+- [Applied Agentic Software Engineering](https://eecs498-aase.github.io/index.html): course · added 2026-10-17
+- [CS2680 Modern AI Systems: Agents and System Optimizations](https://cs2680.seas.harvard.edu/): course · added 2026-10-10
+- [Discrete Generative Models](https://cis6270.github.io/): course · added 2026-09-22
+- [CS909 Machine Learning Algorithms and Practice](https://warwick.ac.uk/fac/sci/dcs/teaching/material/cs909/): course · added 2026-04-01
+- [Scalable AI](https://scalable-ai.eecs.berkeley.edu): course · added 2026-03-26
+- [Machine Learning for Algorithm Design](https://home.ttic.edu/~avrim/MLforAD25/): course · added 2026-03-07
+- [Numerical Optimization for Data Science and Machine Learning](https://damek.github.io/STAT-4830/toc.html): course · added 2026-01-16
+- [AI Safety](https://boazbk.github.io/mltheoryseminar): course · added 2026-01-16
+- [Advanced Topics of Deep Generative Models](https://jiataogu.me/DeepGenerativeModels/): course · added 2025-12-25
+- [Foundation Models](https://pages.cs.wisc.edu/~fredsala/cs839/fall2025/schedule.html): course · added 2025-12-15
+- [CS146S: The Modern Software Developer](https://themodernsoftware.dev/): course · added 2025-12-12
+- [Introduction to Manifold Learning](https://www.youtube.com/playlist?list=PLqgZEQsU_8E3ofyYLrAQkPAj-L14NM7ZY): course · added 2025-11-09
+- [Mojo🔥 GPU Puzzles](https://puzzles.modular.com/): course · added 2025-10-25
+- [CSE 234: Data Systems for Machine Learning](https://hao-ai-lab.github.io/cse234-w25/index.html): course · added 2025-10-23
+- [CS 189/289A: Intro to Machine Learning](https://eecs189.org/fa25/): course · added 2025-10-23
+- [Natural Language Processing Fall 2025](https://cal-nlp-class.github.io/fa25/): course · added 2025-10-23
+- [CME 295 - Transformers & Large Language Models](https://cme295.stanford.edu/): course · added 2025-10-18
+- [Advanced NLP, Fall 2025](https://github.com/cmu-l3/anlp-fall2025-code): course · added 2025-10-15
+- [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai): course · added 2025-10-12
+- [CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/): course · added 2025-10-12
+- [6.390 - Intro to Machine Learning](https://introml.mit.edu/notes/): course · added 2025-10-12
+- [Generative AI Course](https://www.cs.cmu.edu/~mgormley/courses/10423): course · added 2025-10-12
+- [CS 4/5780: Intro to Machine Learning](https://www.cs.cornell.edu/courses/cs4780/2024sp/#Header): course · added 2025-10-12
+- [Introduction to reinforcement learning and control theory](https://www2.compute.dtu.dk/courses/02465/index.html): course · added 2025-10-11 · also in: Engineering & Dynamics
+
+### People & Profiles
+
+- [A website on building software effectively](https://martinfowler.com/): profile · added 2026-11-04
+- [Brendan Gregg](https://www.brendangregg.com/): profile · added 2026-06-30
+- [GitHub: ruvnet](https://github.com/ruvnet?tab=repositories): profile · added 2026-04-06
+- [GitHub: mit-han-lab](https://github.com/mit-han-lab): profile · added 2026-04-01
+- [GitHub: tw93](https://github.com/tw93): profile · added 2026-03-30
+- [GitHub: HKUDS](https://github.com/HKUDS): profile · added 2026-03-30
+- [GitHub: thu-ml](https://github.com/thu-ml): profile · added 2026-03-30
+- [GitHub: hazyresearch](https://github.com/hazyresearch): profile · added 2026-03-30
+
+### Projects & Demos
+
+- [ML Intern](https://github.com/huggingface/ml-intern/tree/main): repo · added 2026-04-21
+- [3D-City-Model-Generator](https://github.com/Project-PLATEAU/3D-City-Model-Generator): repo · added 2026-04-15
+- [Parking Vehicle Trajectory Planning with Physics-Informed Neural Networks](https://github.com/huyuu/parkingByPINN): repo · added 2026-04-14
+- [Deep-Live-Cam 2.1](https://github.com/hacksider/Deep-Live-Cam): repo · added 2026-03-28
+- [See through walls with WiFi + Ai](https://github.com/ruvnet/RuView): repo · added 2026-03-08
+- [LLM Visualization: A 3D Interactive Walkthrough of GPT-Style Transformers](https://www.webgpu.com/showcase/3d-interactive-llm-visualization-gpt-style-transformers/): web · added 2026-03-03
+- [NanoGPT Slowrun](https://github.com/qlabs-eng/slowrun): repo · added 2026-03-02
+- [Morphology-adaptive muscle-driven locomotion via attention mechanisms](https://github.com/juniorrojas/morphology-adaptive): repo · added 2026-03-02
+- [End-to-end runbook to start a working setup with Qwen3-Coder-Next-NVFP4 on Jetson Thor](https://github.com/pastoriomarco/thor_llm): repo · added 2026-02-26
+- [Chess OCR: From Data to Deployment](https://sbondaryev.dev/articles/chess-ocr): web · added 2026-02-23
+- [World Monitor](https://github.com/koala73/worldmonitor): repo · added 2026-02-23
+- [Building a Gemini-Powered Robotics Simulator in the Browser with MuJoCo WASM](https://dev.to/googleai/building-a-gemini-powered-robotics-simulator-in-the-browser-with-mujoco-wasm-hjj): web · added 2026-02-22
+- [Free Motion Capture for Everyone](https://github.com/freemocap/freemocap): repo · added 2026-02-22 · also in: Computer Vision
+- [Streaming Flux editor: live camera→ editing every frames at interactive FPS based on FLUX.2-Klein-4B](https://github.com/Owen718/flux-stream-editor): repo · added 2026-02-14
+- [Real Deep Research for AI, Robotics and Beyond](https://realdeepresearch.github.io/): web · added 2025-11-01
+- [Bag of words — deploy an AI Analyst in minutes](https://github.com/bagofwords1/bagofwords): repo · added 2025-11-01
+- [DotDB - Vector Database from Scratch](https://github.com/biraj21/vector-db-from-scratch-in-browser): repo · added 2025-10-14
+- [AI for Smell and Taste](https://www.media.mit.edu/projects/ai-for-smell-and-taste/overview/): web · added 2025-10-12
+- [AutoRoaster: A Coffee Roaster Digital Twin](https://autoroaster.com/): web · added 2025-10-12
+- [Gen-AI-Experiments](https://github.com/buildfastwithai/gen-ai-experiments): repo · added 2025-10-12
+
+## Off-topic & Misc
+
+### Non-AI
+
+- [Steinbeck in cathy sine yeni bir bakis 2545442 (cumhuriyet.com.tr)](https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442): web · added 2026-10-11
+- [Susuz yaylada basladi 10 bin agaca ulasti 17 yasindaki ogrencinin projesine dunya capinda odul galeri 836526 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2): web · added 2026-09-24
+- [Portakaldan 60 kat fazla c vitamini bulunuyor bahcesine eken zengin oluyor (sozcu.com.tr)](https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834): web · added 2026-09-24
+- [Klimayi cope attiracak icat sadece tuz yetiyor (sozcu.com.tr)](https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073): web · added 2026-09-24
+- [Tarlalara 25 bin koli yumurta kabugu serpmeye basladilar (sozcu.com.tr)](https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582): web · added 2026-09-24
+- [160 bin evin bataryasini birlestirip dev santral kuracaklar (sozcu.com.tr)](https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114): web · added 2026-09-24
+- [Bakteri dolu nehri tarima kazandirmanin yolunu buldular (sozcu.com.tr)](https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117): web · added 2026-09-24
+- [Ne lityum ne kobalt 60 bin kez sarj edilebilen pil gelistirildi galeri 836650 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650): web · added 2026-09-24
+- [Denize biraktiklari 70 milyon tohum imkansizi basardi (sozcu.com.tr)](https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005): web · added 2026-08-11
+- [20230922 how medellin is beating the heat with green corridors (bbc.com)](https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors): web · added 2026-08-11
+- [Otoyolu baska bir renge boyadilar sicaklik 10 derece birden cakildi (sozcu.com.tr)](https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694): web · added 2026-08-11
+- [D41586 026 02046 x (nature.com)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
+- [Kaldirim taslari tarihe karisiyor betonun yerine gelistirildi (sozcu.com.tr)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
+- [En (groasis.com)](https://www.groasis.com/en): web · added 2026-07-13
+- [Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases](https://github.com/iamgio/quarkdown): repo · added 2026-05-20
+- [Our projects (darsihmad.org)](https://darsihmad.org/our-projects/): web · added 2026-05-19
+- [OSS Insight](https://ossinsight.io/): web · added 2026-04-15
+- [Parameter Estimation for a Li-ion Battery Cell](https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html): blog · added 2026-04-15
+- [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo): repo · added 2026-04-15
+- [Browser-based visual editor for building WebGL, WebGPU, WebXR apps](https://github.com/playcanvas/editor): repo · added 2026-04-01
+- [A large-scale coherent 4D imaging sensor](https://www.nature.com/articles/s41586-026-10183-6): paper · added 2026-03-16
+- [A neutral cyclic aluminium (I) trimer](https://www.nature.com/articles/s41467-026-68432-1): paper · added 2026-03-13
+- [SearXNG is a free internet metasearch engine](https://github.com/searxng/searxng): repo · added 2026-03-10
+- [Ionic liquids slow perovskite degradation](https://techxplore.com/news/2025-12-ionic-liquids-perovskite-degradation-solar.html): web · added 2026-03-03
+- [Backend from first principles](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1): video · added 2025-11-01
+- [Beautiful, Modern & Opinionated Linux by DHH](https://dhh.dk/): web · added 2025-11-01
+- [Building a Simple HTTP Server from Scratch](https://devlogs.xyz/blog/simple-http-server): blog · added 2025-11-01
+- [TypeScript Astrodynamics Software for Non-Engineers](https://github.com/thkruz/keeptrack.space): repo · added 2025-11-01
+- [Geospatial Rendering in Three.js](https://github.com/takram-design-engineering/three-geospatial): repo · added 2025-11-01
+- [Ghidra is a software reverse engineering (SRE) framework](https://github.com/NationalSecurityAgency/ghidra): repo · added 2025-11-01
+- [OpenFreeMap lets you display custom maps on your website and apps for free](https://github.com/hyperknot/openfreemap): repo · added 2025-11-01
+- [A Compiler Writing Journey](https://github.com/DoctorWkt/acwj): repo · added 2025-11-01
+- [Campfire is a web-based chat application](https://github.com/basecamp/once-campfire): repo · added 2025-11-01
+- [A powerful and user-friendly binary analysis platform](https://github.com/angr/angr): repo · added 2025-11-01
+- [Truly independent web browser](https://github.com/LadybirdBrowser/ladybird): repo · added 2025-10-25
+- [Stirling-PDF is a robust, locally hosted web-based PDF manipulation tool using Docker](https://github.com/Stirling-Tools/Stirling-PDF): repo · added 2025-10-13 · also in: Tools
