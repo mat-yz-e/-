@@ -22,7 +22,7 @@ A curated, dated index of AI research and development links (papers, repositorie
 | `SETUP.md` | One-time repository setup for the maintainer | |
 | `.github/workflows/links.yml` | Checks pull requests, rebuilds pages on push, weekly enrichment and link check | |
 | `.github/workflows/pages.yml` | Publishes the site to GitHub Pages on every push to `main` | |
-| `.github/workflows/add-link.yml` | Turns the maintainer's "Add a link" issues into commits on `main` | |
+| `.github/workflows/add-link.yml` | Turns "Add a link" issues from owners, members and collaborators into commits on `main`; can be re-run for an issue number | |
 
 ## Commands
 

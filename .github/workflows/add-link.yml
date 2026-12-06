@@ -2,11 +2,17 @@ name: add-link
 
 # Handles the "Add a link" issue form: adds the links to links.json, rebuilds the pages,
 # commits to main, publishes the site, then replies on the issue and closes it.
-# Only issues opened by the repository owner are processed.
+# Runs for issues opened by the repository's owners, organization members and collaborators.
+# To retry an issue: Actions > add-link > Run workflow, and give the issue number.
 
 on:
   issues:
     types: [opened, reopened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Number of the "Add a link" issue to process
+        required: true
 
 permissions:
   contents: write
@@ -19,24 +25,46 @@ concurrency:
 
 jobs:
   add:
-    if: startsWith(github.event.issue.title, 'Add link') && github.event.issue.user.login == github.repository_owner
+    # Recognise the form by its content, not its title: people often retitle the issue.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (contains(github.event.issue.body, '### URLs (one per line)') &&
+       contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
 
+      - name: Read the issue
+        id: issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number || inputs.issue }}
+        run: |
+          gh api "repos/${{ github.repository }}/issues/$NUMBER" > "$RUNNER_TEMP/issue.json"
+          echo "number=$NUMBER" >> "$GITHUB_OUTPUT"
+          python - "$RUNNER_TEMP/issue.json" <<'PY'
+          import json, os, sys
+          i = json.load(open(sys.argv[1]))
+          ok = ("### URLs (one per line)" in (i.get("body") or "")
+                and i.get("author_association") in ("OWNER", "MEMBER", "COLLABORATOR")
+                and i.get("state") == "open" and "pull_request" not in i)
+          print("Processing" if ok else "Not an open 'Add a link' issue from a member; skipping.")
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"ok={'true' if ok else 'false'}\n")
+          PY
+
       - name: Add the links
         id: add
+        if: steps.issue.outputs.ok == 'true'
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}   # passed as data, never run as code
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set +e
-          python scripts/add.py --from-issue > report.md 2> errors.txt
+          python scripts/add.py --from-issue "$RUNNER_TEMP/issue.json" > "$RUNNER_TEMP/report.md" 2> "$RUNNER_TEMP/errors.txt"
           code=$?
-          cat errors.txt >&2
-          if [ "$code" -ne 0 ] && [ ! -s report.md ]; then cat errors.txt > report.md; fi
+          cat "$RUNNER_TEMP/errors.txt" >&2
+          if [ "$code" -ne 0 ] && [ ! -s "$RUNNER_TEMP/report.md" ]; then cat "$RUNNER_TEMP/errors.txt" > "$RUNNER_TEMP/report.md"; fi
           echo "code=$code" >> "$GITHUB_OUTPUT"
 
       - name: Commit and push
@@ -45,8 +73,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add links.json README.md llms.txt llms-full.txt topics .github/ISSUE_TEMPLATE
-          if git diff --cached --quiet; then echo "Nothing new to add." >> report.md; exit 0; fi
-          git commit -m "Add links from #${{ github.event.issue.number }}"
+          if git diff --cached --quiet; then echo "Nothing new to add." >> "$RUNNER_TEMP/report.md"; exit 0; fi
+          git commit -m "Add links from #${{ steps.issue.outputs.number }}"
           git pull --rebase origin main
           git push origin HEAD:main
           echo "pushed=1" >> "$GITHUB_ENV"
@@ -58,18 +86,19 @@ jobs:
         run: gh workflow run pages.yml --ref main
 
       - name: Reply on the issue
-        if: always()
+        if: always() && steps.issue.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NUMBER: ${{ github.event.issue.number }}
+          NUMBER: ${{ steps.issue.outputs.number }}
           OK: ${{ steps.add.outputs.code == '0' }}
         run: |
-          [ -s report.md ] || echo "Something went wrong before the links were read; see the workflow run." > report.md
+          report="$RUNNER_TEMP/report.md"; reply="$RUNNER_TEMP/reply.md"
+          [ -s "$report" ] || echo "Something went wrong before the links were read; see the workflow run." > "$report"
           if [ "$OK" = "true" ]; then
-            { cat report.md; echo; echo "The site updates in a minute or two: https://mat-yz-e.github.io/-/"; } > reply.md
-            gh issue comment "$NUMBER" --body-file reply.md
-            gh issue close "$NUMBER"
+            { cat "$report"; echo; echo "The site updates in a minute or two: https://mat-yz-e.github.io/-/"; } > "$reply"
+            gh issue comment "$NUMBER" --repo "${{ github.repository }}" --body-file "$reply"
+            gh issue close "$NUMBER" --repo "${{ github.repository }}"
           else
-            { cat report.md; echo; echo "Nothing was added. Edit the issue, then close and reopen it to try again."; } > reply.md
-            gh issue comment "$NUMBER" --body-file reply.md
+            { cat "$report"; echo; echo "Nothing was added. Edit the issue, then close and reopen it to try again."; } > "$reply"
+            gh issue comment "$NUMBER" --repo "${{ github.repository }}" --body-file "$reply"
           fi
