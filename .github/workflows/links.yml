@@ -14,6 +14,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   validate:
     if: github.event_name == 'pull_request'
@@ -23,6 +27,13 @@ jobs:
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - run: python scripts/validate.py
+      - run: python scripts/build.py
+      - name: Generated pages are in sync with links.json
+        run: |
+          git diff --exit-code -- README.md llms.txt llms-full.txt topics \
+            || { echo "::error::Run python scripts/build.py and commit the regenerated pages"; exit 1; }
+      - name: Search smoke test
+        run: python scripts/query.py "flow matching" --limit 1 | grep -q "flow"
 
   build:
     if: github.event_name == 'push'

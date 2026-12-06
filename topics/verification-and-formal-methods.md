@@ -10,7 +10,7 @@
 - [From Zero to QED](https://sdiehl.github.io/zero-to-qed/): web · added 2026-10-09
 - [Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean](https://arxiv.org/abs/2609.15648v1): paper · added 2026-09-18
 - [Formalization that keeps the mathematician in the loop](https://vida-nyu.github.io/Lea/): web · added 2026-08-19
-- [Open Gauss](https://github.com/math-inc/OpenGauss): repo · added 2026-07-23 · DEAD LINK
+- [Open Gauss](https://github.com/math-inc/OpenGauss): repo · added 2026-07-23 · DEAD LINK · Repository removed or made private (checked 2026-12-06); no public replacement found.
 - [LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks](https://github.com/google-deepmind/superhuman/tree/main/leap): repo · added 2026-06-11
 - [The Foundation of Code Verification: The Lax Equivalence Theorem](https://bill-rider.com/2026/05/31/the-foundation-of-code-verification-the-lax-equivalence-theorem/): web · added 2026-06-08
 - [Formalizing Neural Networks in Lean](https://leandojo.org/torchlean.html): web · added 2026-04-15

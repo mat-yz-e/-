@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""One-time (re-runnable) migration: GitHub wiki pages -> links.json.
+"""One-time migration: GitHub wiki pages -> links.json.
+
+WARNING: links.json has been edited since the import (titles fixed, links merged, summaries
+added). Re-running this script overwrites all of that; keep it only as a record of the import.
 
 Usage:
     git clone https://github.com/mat-yz-e/-.wiki.git /tmp/wiki

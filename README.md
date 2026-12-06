@@ -1,6 +1,8 @@
 # AI Research & Development Links
 
-A curated, dated index of 1195 links for AI research and development (489 repositories, 321 papers, 198 web pages, 80 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1197 links for AI research and development (490 repositories, 322 papers, 198 web pages, 80 blog posts, 27 books), with a strong focus on AI for science. Collected since 2025-10; last updated 2026-12-06.
+
+**Search it in the browser:** [https://mat-yz-e.github.io/-/](https://mat-yz-e.github.io/-/)
 
 **Using it with an AI agent:** point the agent at this repo. [`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, [`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it (for example `python scripts/query.py "flow matching" protein --pack`).
 
@@ -30,7 +32,7 @@ A curated, dated index of 1195 links for AI research and development (489 reposi
 
 ## Robotics & Embodied
 
-[Control](topics/control.md) (4) · [Games](topics/games.md) (3) · [Robotics](topics/robotics.md) (43) · [Vision-Language-Action Models](topics/vision-language-action-models.md) (10)
+[Control](topics/control.md) (4) · [Games](topics/games.md) (4) · [Robotics](topics/robotics.md) (43) · [Vision-Language-Action Models](topics/vision-language-action-models.md) (10)
 
 ## Learning Resources
 

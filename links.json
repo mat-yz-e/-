@@ -4030,7 +4030,8 @@
    "why": null,
    "summary": null,
    "status": "dead",
-   "repo": "AI-Universeity/Books"
+   "repo": "AI-Universeity/Books",
+   "note": "Repository removed or made private (checked 2026-12-06); no public replacement found."
   },
   {
    "id": "gh:mattzh72/articraft",
@@ -4638,10 +4639,10 @@
    "repo": "actionstatelabs/android-action-kernel"
   },
   {
-   "id": "gh:agiopen-org/osgym",
-   "title": "OSGym: Super-Scalable Distributed Data Engine for Generalizable Agents",
-   "url": "https://github.com/agiopen-org/osgym",
-   "type": "repo",
+   "id": "arxiv:2511.11672",
+   "title": "OSGym: Scalable Distributed Data Engine for Generalizable Computer Agents",
+   "url": "https://arxiv.org/abs/2511.11672",
+   "type": "paper",
    "section": "Agents & Tools",
    "topics": [
     "Computer Use"
@@ -4649,11 +4650,13 @@
    "added": "2025-12-03",
    "why": null,
    "summary": null,
-   "status": "dead",
-   "repo": "agiopen-org/osgym",
+   "status": "ok",
    "alt_urls": [
-    "https://github.com/onkernel/kernel-oagi"
-   ]
+    "https://github.com/onkernel/kernel-oagi",
+    "https://github.com/agiopen-org/osgym"
+   ],
+   "arxiv": "2511.11672",
+   "note": "The code repository (agiopen-org/osgym) has been removed; this links the paper."
   },
   {
    "id": "gh:microsoft/fara",
@@ -6792,6 +6795,22 @@
    "summary": null,
    "status": "ok",
    "repo": "gensyn-ai/blockassist"
+  },
+  {
+   "id": "gh:yuvdwi/steve",
+   "title": "Steve: \"Cursor for Minecraft\", AI agents that play Minecraft with you",
+   "url": "https://github.com/YuvDwi/Steve",
+   "type": "repo",
+   "section": "Robotics & Embodied",
+   "topics": [
+    "Games"
+   ],
+   "added": "2025-11-12",
+   "why": null,
+   "summary": null,
+   "status": "ok",
+   "repo": "YuvDwi/Steve",
+   "note": "Listed on the old wiki as \"Cursor for Minecraft\", where the link pointed to TabTune by mistake."
   },
   {
    "id": "gh:lexsi-labs/tabtune",
@@ -10227,7 +10246,7 @@
   },
   {
    "id": "url:7ea115c544",
-   "title": "Moritz frenzel 75a11289 genaide phd generativeai activity 7383655669326966784 qW3U (linkedin.com)",
+   "title": "Moritz Frenzel on LinkedIn: post on generative AI and a PhD (#GenAIDE)",
    "url": "https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U",
    "type": "blog",
    "section": "Foundations & Methods",
@@ -10244,7 +10263,7 @@
   },
   {
    "id": "url:6a69833c4c",
-   "title": "115306424727150237 (mathstodon.xyz)",
+   "title": "Terence Tao on using AI to help build a MathOverflow counterexample (Mathstodon)",
    "url": "https://mathstodon.xyz/@tao/115306424727150237",
    "type": "web",
    "section": "Foundations & Methods",
@@ -10254,10 +10273,7 @@
    "added": "2025-10-15",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "arxiv:2506.08321",
@@ -10917,7 +10933,7 @@
   },
   {
    "id": "url:5cd6533183",
-   "title": "Steinbeck in cathy sine yeni bir bakis 2545442 (cumhuriyet.com.tr)",
+   "title": "Steinbeck'in Cathy'sine yeni bir bakış (Cumhuriyet)",
    "url": "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -10927,14 +10943,11 @@
    "added": "2026-10-11",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:14359ebe0c",
-   "title": "Bakteri dolu nehri tarima kazandirmanin yolunu buldular (sozcu.com.tr)",
+   "title": "Bakteri dolu nehri tarıma kazandırmanın yolunu buldular (Sözcü)",
    "url": "https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -10944,14 +10957,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:2395cb9465",
-   "title": "160 bin evin bataryasini birlestirip dev santral kuracaklar (sozcu.com.tr)",
+   "title": "160 bin evin bataryasını birleştirip dev santral kuracaklar (Sözcü)",
    "url": "https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -10961,14 +10971,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:7db0547d6b",
-   "title": "Klimayi cope attiracak icat sadece tuz yetiyor (sozcu.com.tr)",
+   "title": "Klimayı çöpe attıracak icat: Sadece tuz yetiyor (Sözcü)",
    "url": "https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -10978,14 +10985,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:fbb735167d",
-   "title": "Susuz yaylada basladi 10 bin agaca ulasti 17 yasindaki ogrencinin projesine dunya capinda odul galeri 836526 (dunya.com)",
+   "title": "Susuz yaylada başladı, 10 bin ağaca ulaştı: 17 yaşındaki öğrencinin projesine dünya çapında ödül (Dünya)",
    "url": "https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11002,7 +11006,7 @@
   },
   {
    "id": "url:025ca21622",
-   "title": "Ne lityum ne kobalt 60 bin kez sarj edilebilen pil gelistirildi galeri 836650 (dunya.com)",
+   "title": "Ne lityum ne kobalt: 60 bin kez şarj edilebilen pil geliştirildi (Dünya)",
    "url": "https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11012,14 +11016,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:28f749bbf6",
-   "title": "Tarlalara 25 bin koli yumurta kabugu serpmeye basladilar (sozcu.com.tr)",
+   "title": "Tarlalara 25 bin koli yumurta kabuğu serpmeye başladılar (Sözcü)",
    "url": "https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11029,14 +11030,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:b203c8886d",
-   "title": "Portakaldan 60 kat fazla c vitamini bulunuyor bahcesine eken zengin oluyor (sozcu.com.tr)",
+   "title": "Portakaldan 60 kat fazla C vitamini var: Bahçesine eken zengin oluyor (Sözcü)",
    "url": "https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11046,14 +11044,11 @@
    "added": "2026-09-24",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:2616905ff2",
-   "title": "D41586 026 02046 x (nature.com)",
+   "title": "Europe's record heatwave: does the continent have a new climate? (Nature news)",
    "url": "https://www.nature.com/articles/d41586-026-02046-x",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11063,14 +11058,11 @@
    "added": "2026-08-11",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:5b835cac4c",
-   "title": "20230922 how medellin is beating the heat with green corridors (bbc.com)",
+   "title": "How Medellín is beating the heat with green corridors (BBC Future)",
    "url": "https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11080,14 +11072,11 @@
    "added": "2026-08-11",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:50d6b9bdb2",
-   "title": "Otoyolu baska bir renge boyadilar sicaklik 10 derece birden cakildi (sozcu.com.tr)",
+   "title": "Otoyolu başka bir renge boyadılar: Sıcaklığı 10 derece birden düşürdü (Sözcü)",
    "url": "https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11097,14 +11086,11 @@
    "added": "2026-08-11",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:ab3130bcfe",
-   "title": "Denize biraktiklari 70 milyon tohum imkansizi basardi (sozcu.com.tr)",
+   "title": "Denize bıraktıkları 70 milyon tohum imkansızı başardı (Sözcü)",
    "url": "https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11114,14 +11100,11 @@
    "added": "2026-08-11",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:f0f86f70b2",
-   "title": "Kaldirim taslari tarihe karisiyor betonun yerine gelistirildi (sozcu.com.tr)",
+   "title": "Kaldırım taşları tarihe karışıyor: Betonun yerine geliştirildi (Sözcü)",
    "url": "https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11131,14 +11114,11 @@
    "added": "2026-08-04",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:7132f0f819",
-   "title": "En (groasis.com)",
+   "title": "Groasis: Waterboxx planting cocoon for growing trees in arid land with far less water",
    "url": "https://www.groasis.com/en",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11148,10 +11128,7 @@
    "added": "2026-07-13",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "gh:iamgio/quarkdown",
@@ -11170,7 +11147,7 @@
   },
   {
    "id": "url:b7f42737fa",
-   "title": "Our projects (darsihmad.org)",
+   "title": "Fondation Dar Si Hmad: fog water harvesting and agro-ecology projects in Southwest Morocco",
    "url": "https://darsihmad.org/our-projects/",
    "type": "web",
    "section": "Off-topic & Misc",
@@ -11180,10 +11157,7 @@
    "added": "2026-05-19",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "gh:open-telemetry/opentelemetry-demo",
@@ -12324,7 +12298,7 @@
   },
   {
    "id": "url:b246f4d690",
-   "title": "GitHub: ruvnet",
+   "title": "ruvnet: GitHub repositories",
    "url": "https://github.com/ruvnet?tab=repositories",
    "type": "profile",
    "section": "Learning Resources",
@@ -12334,14 +12308,11 @@
    "added": "2026-04-06",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:f39e6cda2b",
-   "title": "GitHub: tw93",
+   "title": "tw93 on GitHub",
    "url": "https://github.com/tw93",
    "type": "profile",
    "section": "Learning Resources",
@@ -12351,14 +12322,11 @@
    "added": "2026-03-30",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:7c808687db",
-   "title": "GitHub: thu-ml",
+   "title": "thu-ml: Tsinghua University machine learning group on GitHub",
    "url": "https://github.com/thu-ml",
    "type": "profile",
    "section": "Learning Resources",
@@ -12368,14 +12336,11 @@
    "added": "2026-03-30",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:697dc76fa9",
-   "title": "GitHub: hazyresearch",
+   "title": "Stanford Hazy Research on GitHub",
    "url": "https://github.com/hazyresearch",
    "type": "profile",
    "section": "Learning Resources",
@@ -12385,14 +12350,11 @@
    "added": "2026-03-30",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:e32a0ad786",
-   "title": "GitHub: HKUDS",
+   "title": "HKU Data Intelligence Lab (HKUDS) on GitHub",
    "url": "https://github.com/HKUDS",
    "type": "profile",
    "section": "Learning Resources",
@@ -12402,14 +12364,11 @@
    "added": "2026-03-30",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "url:27a8ac3e5b",
-   "title": "GitHub: mit-han-lab",
+   "title": "MIT HAN Lab on GitHub",
    "url": "https://github.com/mit-han-lab",
    "type": "profile",
    "section": "Learning Resources",
@@ -12419,10 +12378,7 @@
    "added": "2026-04-01",
    "why": null,
    "summary": null,
-   "status": "ok",
-   "flags": [
-    "title_derived"
-   ]
+   "status": "ok"
   },
   {
    "id": "arxiv:2502.01042",
@@ -17000,7 +16956,8 @@
    "why": null,
    "summary": null,
    "status": "dead",
-   "repo": "math-inc/OpenGauss"
+   "repo": "math-inc/OpenGauss",
+   "note": "Repository removed or made private (checked 2026-12-06); no public replacement found."
   },
   {
    "id": "url:a2caf8d95f",

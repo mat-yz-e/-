@@ -32,11 +32,18 @@ def load(src):
 
 
 def score(e, terms):
-    title = e["title"].lower()
-    rest = " ".join(filter(None, [e.get("why"), e.get("summary"), e.get("note"), " ".join(e["topics"]),
-                                  e.get("repo"), e["url"]])).lower()
+    title = normalize(e["title"])
+    rest = normalize(" ".join(filter(None, [e.get("why"), e.get("summary"), e.get("note"), " ".join(e["topics"]),
+                                            e.get("repo"), e["url"]])))
     matched = [t for t in terms if t in title or t in rest]
     return len(matched), sum(3 * title.count(t) + rest.count(t) for t in terms)
+
+
+def normalize(text):
+    """Lowercase, treat - _ / . as spaces, and drop a plural 's' so that
+    'Flow-Matching', 'flow matching' and 'world models' / 'world model' match."""
+    words = re.sub(r"[-_/.,:;()\[\]\"']+", " ", (text or "").lower()).split()
+    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words)
 
 
 def fmt(e):
@@ -60,7 +67,7 @@ def main():
     a = ap.parse_intermixed_args()
     src = a.file or (os.path.join(ROOT, "links.json") if os.path.exists(os.path.join(ROOT, "links.json")) else RAW)
     entries = load(src)["entries"]
-    terms = [t.lower() for t in a.terms]
+    terms = [normalize(t) for t in a.terms if normalize(t)]
     hits = []
     for e in entries:
         if e.get("status") == "dead" and not a.include_dead:

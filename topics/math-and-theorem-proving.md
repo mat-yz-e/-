@@ -15,8 +15,8 @@
 - [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864): paper · added 2025-11-08
 - [Automated Lean Proofs for Every Type](https://www.galois.com/articles/automated-lean-proofs-for-every-type): web · added 2025-10-17
 - [Mathematical discovery in the age of artificial intelligence](https://www.nature.com/articles/s41567-025-03042-0): paper · added 2025-10-15
-- [Moritz frenzel 75a11289 genaide phd generativeai activity 7383655669326966784 qW3U (linkedin.com)](https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U): blog · added 2025-10-15
-- [115306424727150237 (mathstodon.xyz)](https://mathstodon.xyz/@tao/115306424727150237): web · added 2025-10-15
+- [Moritz Frenzel on LinkedIn: post on generative AI and a PhD (#GenAIDE)](https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U): blog · added 2025-10-15
+- [Terence Tao on using AI to help build a MathOverflow counterexample (Mathstodon)](https://mathstodon.xyz/@tao/115306424727150237): web · added 2025-10-15
 - [Aristotle: IMO-level Automated Theorem Proving](https://arxiv.org/abs/2510.01346): paper · added 2025-10-15
 - [The Math Is Haunted](https://overreacted.io/the-math-is-haunted/): web · added 2025-10-12
 - [The strong Prime Number Theorem](https://github.com/math-inc/strongpnt): repo · added 2025-10-12

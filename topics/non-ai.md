@@ -2,22 +2,22 @@
 
 > Off-topic & Misc · 36 links, newest first · last added 2026-10-11 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [Steinbeck in cathy sine yeni bir bakis 2545442 (cumhuriyet.com.tr)](https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442): web · added 2026-10-11
-- [Susuz yaylada basladi 10 bin agaca ulasti 17 yasindaki ogrencinin projesine dunya capinda odul galeri 836526 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2): web · added 2026-09-24
-- [Portakaldan 60 kat fazla c vitamini bulunuyor bahcesine eken zengin oluyor (sozcu.com.tr)](https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834): web · added 2026-09-24
-- [Klimayi cope attiracak icat sadece tuz yetiyor (sozcu.com.tr)](https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073): web · added 2026-09-24
-- [Tarlalara 25 bin koli yumurta kabugu serpmeye basladilar (sozcu.com.tr)](https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582): web · added 2026-09-24
-- [160 bin evin bataryasini birlestirip dev santral kuracaklar (sozcu.com.tr)](https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114): web · added 2026-09-24
-- [Bakteri dolu nehri tarima kazandirmanin yolunu buldular (sozcu.com.tr)](https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117): web · added 2026-09-24
-- [Ne lityum ne kobalt 60 bin kez sarj edilebilen pil gelistirildi galeri 836650 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650): web · added 2026-09-24
-- [Denize biraktiklari 70 milyon tohum imkansizi basardi (sozcu.com.tr)](https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005): web · added 2026-08-11
-- [20230922 how medellin is beating the heat with green corridors (bbc.com)](https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors): web · added 2026-08-11
-- [Otoyolu baska bir renge boyadilar sicaklik 10 derece birden cakildi (sozcu.com.tr)](https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694): web · added 2026-08-11
-- [D41586 026 02046 x (nature.com)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
-- [Kaldirim taslari tarihe karisiyor betonun yerine gelistirildi (sozcu.com.tr)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
-- [En (groasis.com)](https://www.groasis.com/en): web · added 2026-07-13
+- [Steinbeck'in Cathy'sine yeni bir bakış (Cumhuriyet)](https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442): web · added 2026-10-11
+- [Susuz yaylada başladı, 10 bin ağaca ulaştı: 17 yaşındaki öğrencinin projesine dünya çapında ödül (Dünya)](https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2): web · added 2026-09-24
+- [Portakaldan 60 kat fazla C vitamini var: Bahçesine eken zengin oluyor (Sözcü)](https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834): web · added 2026-09-24
+- [Klimayı çöpe attıracak icat: Sadece tuz yetiyor (Sözcü)](https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073): web · added 2026-09-24
+- [Tarlalara 25 bin koli yumurta kabuğu serpmeye başladılar (Sözcü)](https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582): web · added 2026-09-24
+- [160 bin evin bataryasını birleştirip dev santral kuracaklar (Sözcü)](https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114): web · added 2026-09-24
+- [Bakteri dolu nehri tarıma kazandırmanın yolunu buldular (Sözcü)](https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117): web · added 2026-09-24
+- [Ne lityum ne kobalt: 60 bin kez şarj edilebilen pil geliştirildi (Dünya)](https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650): web · added 2026-09-24
+- [Denize bıraktıkları 70 milyon tohum imkansızı başardı (Sözcü)](https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005): web · added 2026-08-11
+- [How Medellín is beating the heat with green corridors (BBC Future)](https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors): web · added 2026-08-11
+- [Otoyolu başka bir renge boyadılar: Sıcaklığı 10 derece birden düşürdü (Sözcü)](https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694): web · added 2026-08-11
+- [Europe's record heatwave: does the continent have a new climate? (Nature news)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
+- [Kaldırım taşları tarihe karışıyor: Betonun yerine geliştirildi (Sözcü)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
+- [Groasis: Waterboxx planting cocoon for growing trees in arid land with far less water](https://www.groasis.com/en): web · added 2026-07-13
 - [Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases](https://github.com/iamgio/quarkdown): repo · added 2026-05-20
-- [Our projects (darsihmad.org)](https://darsihmad.org/our-projects/): web · added 2026-05-19
+- [Fondation Dar Si Hmad: fog water harvesting and agro-ecology projects in Southwest Morocco](https://darsihmad.org/our-projects/): web · added 2026-05-19
 - [OSS Insight](https://ossinsight.io/): web · added 2026-04-15
 - [Parameter Estimation for a Li-ion Battery Cell](https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html): blog · added 2026-04-15
 - [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo): repo · added 2026-04-15

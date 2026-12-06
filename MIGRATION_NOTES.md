@@ -1,5 +1,18 @@
 # Migration notes
 
+## Status (2026-12-06)
+
+Resolved since the import:
+- 21 of the 23 titles derived from URLs replaced with the pages' real titles.
+- OSGym: the code repository was removed, so the entry now links the paper (arXiv 2511.11672).
+- "Cursor for Minecraft": the real link is Steve (github.com/YuvDwi/Steve), added under Games.
+- The two remaining dead repos (math-inc/OpenGauss, AI-Universeity/Books) have no public replacement; kept with `status: dead` and a note.
+
+Still open (run `python scripts/validate.py` to list them):
+- 2 titles to confirm: a LinkedIn post that cannot be fetched, and a dunya.com gallery whose title was restored from its URL.
+
+The rest of this file is the original import log.
+
 Migrated 1198 unique links from 81 wiki pages into `links.json` on 2026-12-06. Review the items below once; after that, `links.json` is the source of truth.
 
 ## Dead links (repo deleted or private) (3)

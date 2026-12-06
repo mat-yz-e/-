@@ -17,7 +17,7 @@
 - [The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer](https://arxiv.org/abs/2605.29713): book · added 2026-06-01
 - [Encyclopedia of Large Language Models and Foundation Models](https://zenodo.org/records/18261143): book · added 2026-02-08
 - [Building LLMs from First Principles](https://ttsugriy.github.io/llm-first-principles): book · added 2026-02-08
-- [Open access books in AI, computing, applied math and related areas](https://github.com/AI-Universeity/Books): book · added 2026-01-08 · DEAD LINK
+- [Open access books in AI, computing, applied math and related areas](https://github.com/AI-Universeity/Books): book · added 2026-01-08 · DEAD LINK · Repository removed or made private (checked 2026-12-06); no public replacement found.
 - [The Emerging Science of Machine Learning Benchmarks](https://mlbenchmarks.org/): book · added 2025-11-02
 - [The Principles of Diffusion Models](https://www.arxiv.org/abs/2510.21890): book · added 2025-11-01
 - [Neuroevolution](https://neuroevolutionbook.com): book · added 2025-10-16

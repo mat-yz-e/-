@@ -1,6 +1,6 @@
 # AI Research & Development Links (full index)
 
-> All 1198 links, grouped by section and topic, newest first.
+> All 1199 links, grouped by section and topic, newest first.
 
 ## Foundations & Methods
 
@@ -134,8 +134,8 @@
 - [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864): paper · added 2025-11-08
 - [Automated Lean Proofs for Every Type](https://www.galois.com/articles/automated-lean-proofs-for-every-type): web · added 2025-10-17
 - [Mathematical discovery in the age of artificial intelligence](https://www.nature.com/articles/s41567-025-03042-0): paper · added 2025-10-15
-- [Moritz frenzel 75a11289 genaide phd generativeai activity 7383655669326966784 qW3U (linkedin.com)](https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U): blog · added 2025-10-15
-- [115306424727150237 (mathstodon.xyz)](https://mathstodon.xyz/@tao/115306424727150237): web · added 2025-10-15
+- [Moritz Frenzel on LinkedIn: post on generative AI and a PhD (#GenAIDE)](https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U): blog · added 2025-10-15
+- [Terence Tao on using AI to help build a MathOverflow counterexample (Mathstodon)](https://mathstodon.xyz/@tao/115306424727150237): web · added 2025-10-15
 - [Aristotle: IMO-level Automated Theorem Proving](https://arxiv.org/abs/2510.01346): paper · added 2025-10-15
 - [The Math Is Haunted](https://overreacted.io/the-math-is-haunted/): web · added 2025-10-12
 - [The strong Prime Number Theorem](https://github.com/math-inc/strongpnt): repo · added 2025-10-12
@@ -743,7 +743,7 @@
 - [AI Agents for Android Devices](https://github.com/Action-State-Labs/android-action-kernel): repo · added 2026-01-08
 - [Building pi-assistant: A Tool-Calling Voice Assistant for Raspberry Pi](https://alexfi.dev/blog/raspberry-pi-assistant): blog · added 2026-01-01
 - [Open-source library for AI agents to control native Android apps](https://github.com/actionstatelabs/android-action-kernel): repo · added 2025-12-12
-- [OSGym: Super-Scalable Distributed Data Engine for Generalizable Agents](https://github.com/agiopen-org/osgym): repo · added 2025-12-03 · DEAD LINK
+- [OSGym: Scalable Distributed Data Engine for Generalizable Computer Agents](https://arxiv.org/abs/2511.11672): paper · added 2025-12-03 · The code repository (agiopen-org/osgym) has been removed; this links the paper.
 - [Fara-7B: An Efficient Agentic Model for Computer Use](https://github.com/microsoft/fara): repo · added 2025-11-28
 
 ### Document Extraction
@@ -929,7 +929,7 @@
 - [From Zero to QED](https://sdiehl.github.io/zero-to-qed/): web · added 2026-10-09
 - [Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean](https://arxiv.org/abs/2609.15648v1): paper · added 2026-09-18
 - [Formalization that keeps the mathematician in the loop](https://vida-nyu.github.io/Lea/): web · added 2026-08-19
-- [Open Gauss](https://github.com/math-inc/OpenGauss): repo · added 2026-07-23 · DEAD LINK
+- [Open Gauss](https://github.com/math-inc/OpenGauss): repo · added 2026-07-23 · DEAD LINK · Repository removed or made private (checked 2026-12-06); no public replacement found.
 - [LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks](https://github.com/google-deepmind/superhuman/tree/main/leap): repo · added 2026-06-11
 - [The Foundation of Code Verification: The Lax Equivalence Theorem](https://bill-rider.com/2026/05/31/the-foundation-of-code-verification-the-lax-equivalence-theorem/): web · added 2026-06-08
 - [Formalizing Neural Networks in Lean](https://leandojo.org/torchlean.html): web · added 2026-04-15
@@ -1212,6 +1212,7 @@
 - [MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines](https://ryanpo.com/multigen/): web · added 2026-03-07
 - [NitroGen: A Foundation Model for Generalist Gaming Agents](https://nitrogen.minedojo.org): web · added 2025-12-29
 - [BlockAssist is an AI assistant that learns from its user’s actions in Minecraft](https://github.com/gensyn-ai/blockassist): repo · added 2025-12-05
+- [Steve: "Cursor for Minecraft", AI agents that play Minecraft with you](https://github.com/YuvDwi/Steve): repo · added 2025-11-12 · Listed on the old wiki as "Cursor for Minecraft", where the link pointed to TabTune by mistake.
 
 ### Robotics
 
@@ -1322,7 +1323,7 @@
 - [The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer](https://arxiv.org/abs/2605.29713): book · added 2026-06-01
 - [Encyclopedia of Large Language Models and Foundation Models](https://zenodo.org/records/18261143): book · added 2026-02-08
 - [Building LLMs from First Principles](https://ttsugriy.github.io/llm-first-principles): book · added 2026-02-08
-- [Open access books in AI, computing, applied math and related areas](https://github.com/AI-Universeity/Books): book · added 2026-01-08 · DEAD LINK
+- [Open access books in AI, computing, applied math and related areas](https://github.com/AI-Universeity/Books): book · added 2026-01-08 · DEAD LINK · Repository removed or made private (checked 2026-12-06); no public replacement found.
 - [The Emerging Science of Machine Learning Benchmarks](https://mlbenchmarks.org/): book · added 2025-11-02
 - [The Principles of Diffusion Models](https://www.arxiv.org/abs/2510.21890): book · added 2025-11-01
 - [Neuroevolution](https://neuroevolutionbook.com): book · added 2025-10-16
@@ -1369,12 +1370,12 @@
 
 - [A website on building software effectively](https://martinfowler.com/): profile · added 2026-11-04
 - [Brendan Gregg](https://www.brendangregg.com/): profile · added 2026-06-30
-- [GitHub: ruvnet](https://github.com/ruvnet?tab=repositories): profile · added 2026-04-06
-- [GitHub: mit-han-lab](https://github.com/mit-han-lab): profile · added 2026-04-01
-- [GitHub: tw93](https://github.com/tw93): profile · added 2026-03-30
-- [GitHub: HKUDS](https://github.com/HKUDS): profile · added 2026-03-30
-- [GitHub: thu-ml](https://github.com/thu-ml): profile · added 2026-03-30
-- [GitHub: hazyresearch](https://github.com/hazyresearch): profile · added 2026-03-30
+- [ruvnet: GitHub repositories](https://github.com/ruvnet?tab=repositories): profile · added 2026-04-06
+- [MIT HAN Lab on GitHub](https://github.com/mit-han-lab): profile · added 2026-04-01
+- [tw93 on GitHub](https://github.com/tw93): profile · added 2026-03-30
+- [HKU Data Intelligence Lab (HKUDS) on GitHub](https://github.com/HKUDS): profile · added 2026-03-30
+- [thu-ml: Tsinghua University machine learning group on GitHub](https://github.com/thu-ml): profile · added 2026-03-30
+- [Stanford Hazy Research on GitHub](https://github.com/hazyresearch): profile · added 2026-03-30
 
 ### Projects & Demos
 
@@ -1403,22 +1404,22 @@
 
 ### Non-AI
 
-- [Steinbeck in cathy sine yeni bir bakis 2545442 (cumhuriyet.com.tr)](https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442): web · added 2026-10-11
-- [Susuz yaylada basladi 10 bin agaca ulasti 17 yasindaki ogrencinin projesine dunya capinda odul galeri 836526 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2): web · added 2026-09-24
-- [Portakaldan 60 kat fazla c vitamini bulunuyor bahcesine eken zengin oluyor (sozcu.com.tr)](https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834): web · added 2026-09-24
-- [Klimayi cope attiracak icat sadece tuz yetiyor (sozcu.com.tr)](https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073): web · added 2026-09-24
-- [Tarlalara 25 bin koli yumurta kabugu serpmeye basladilar (sozcu.com.tr)](https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582): web · added 2026-09-24
-- [160 bin evin bataryasini birlestirip dev santral kuracaklar (sozcu.com.tr)](https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114): web · added 2026-09-24
-- [Bakteri dolu nehri tarima kazandirmanin yolunu buldular (sozcu.com.tr)](https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117): web · added 2026-09-24
-- [Ne lityum ne kobalt 60 bin kez sarj edilebilen pil gelistirildi galeri 836650 (dunya.com)](https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650): web · added 2026-09-24
-- [Denize biraktiklari 70 milyon tohum imkansizi basardi (sozcu.com.tr)](https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005): web · added 2026-08-11
-- [20230922 how medellin is beating the heat with green corridors (bbc.com)](https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors): web · added 2026-08-11
-- [Otoyolu baska bir renge boyadilar sicaklik 10 derece birden cakildi (sozcu.com.tr)](https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694): web · added 2026-08-11
-- [D41586 026 02046 x (nature.com)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
-- [Kaldirim taslari tarihe karisiyor betonun yerine gelistirildi (sozcu.com.tr)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
-- [En (groasis.com)](https://www.groasis.com/en): web · added 2026-07-13
+- [Steinbeck'in Cathy'sine yeni bir bakış (Cumhuriyet)](https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442): web · added 2026-10-11
+- [Susuz yaylada başladı, 10 bin ağaca ulaştı: 17 yaşındaki öğrencinin projesine dünya çapında ödül (Dünya)](https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2): web · added 2026-09-24
+- [Portakaldan 60 kat fazla C vitamini var: Bahçesine eken zengin oluyor (Sözcü)](https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834): web · added 2026-09-24
+- [Klimayı çöpe attıracak icat: Sadece tuz yetiyor (Sözcü)](https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073): web · added 2026-09-24
+- [Tarlalara 25 bin koli yumurta kabuğu serpmeye başladılar (Sözcü)](https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582): web · added 2026-09-24
+- [160 bin evin bataryasını birleştirip dev santral kuracaklar (Sözcü)](https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114): web · added 2026-09-24
+- [Bakteri dolu nehri tarıma kazandırmanın yolunu buldular (Sözcü)](https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117): web · added 2026-09-24
+- [Ne lityum ne kobalt: 60 bin kez şarj edilebilen pil geliştirildi (Dünya)](https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650): web · added 2026-09-24
+- [Denize bıraktıkları 70 milyon tohum imkansızı başardı (Sözcü)](https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005): web · added 2026-08-11
+- [How Medellín is beating the heat with green corridors (BBC Future)](https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors): web · added 2026-08-11
+- [Otoyolu başka bir renge boyadılar: Sıcaklığı 10 derece birden düşürdü (Sözcü)](https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694): web · added 2026-08-11
+- [Europe's record heatwave: does the continent have a new climate? (Nature news)](https://www.nature.com/articles/d41586-026-02046-x): web · added 2026-08-11
+- [Kaldırım taşları tarihe karışıyor: Betonun yerine geliştirildi (Sözcü)](https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131): web · added 2026-08-04
+- [Groasis: Waterboxx planting cocoon for growing trees in arid land with far less water](https://www.groasis.com/en): web · added 2026-07-13
 - [Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases](https://github.com/iamgio/quarkdown): repo · added 2026-05-20
-- [Our projects (darsihmad.org)](https://darsihmad.org/our-projects/): web · added 2026-05-19
+- [Fondation Dar Si Hmad: fog water harvesting and agro-ecology projects in Southwest Morocco](https://darsihmad.org/our-projects/): web · added 2026-05-19
 - [OSS Insight](https://ossinsight.io/): web · added 2026-04-15
 - [Parameter Estimation for a Li-ion Battery Cell](https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html): blog · added 2026-04-15
 - [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo): repo · added 2026-04-15

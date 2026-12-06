@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Research &amp; Development Links</title>
+<meta name="description" content="Curated, dated index of AI research and development links: papers, repositories, courses, books and tools, strongest in AI for science.">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<link rel="describedby" href="llms.txt">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --accent: #1f5f8b;
+    --chip: #efece5; --dead: #a33a2b; --focus: #1f5f8b33;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ecebe7; --muted: #9c9a94; --line: #2c2b29; --accent: #7fb6dc;
+            --chip: #242321; --dead: #e0806f; --focus: #7fb6dc33; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.45; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); }
+  header nav { margin-top: 10px; font-size: 0.9rem; }
+  header nav a { margin-right: 14px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .controls { position: sticky; top: 0; background: var(--bg); padding: 18px 0 12px; border-bottom: 1px solid var(--line); z-index: 1; }
+  #q { width: 100%; font-size: 1.05rem; padding: 11px 14px; border: 1px solid var(--line); border-radius: 8px;
+       background: transparent; color: var(--fg); }
+  #q:focus, select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--focus); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+  select { font: inherit; font-size: 0.9rem; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+           background: var(--bg); color: var(--fg); max-width: 100%; }
+  label.check { font-size: 0.9rem; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+  #status { color: var(--muted); font-size: 0.9rem; margin: 14px 0 6px; }
+  ol { list-style: none; padding: 0; margin: 0; }
+  li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  li .t { font-weight: 600; }
+  li .m { font-size: 0.85rem; color: var(--muted); margin-top: 3px; }
+  li .m span + span::before { content: " · "; }
+  li .s { font-size: 0.9rem; margin-top: 4px; color: var(--fg); opacity: 0.85;
+          display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .type { background: var(--chip); border-radius: 4px; padding: 1px 6px; font-size: 0.78rem; color: var(--fg); }
+  .dead { color: var(--dead); font-weight: 600; }
+  button#more { margin: 18px 0; font: inherit; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--line);
+                background: var(--chip); color: var(--fg); cursor: pointer; }
+  footer { margin-top: 28px; color: var(--muted); font-size: 0.85rem; }
+  kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 0.8rem; }
+  @media (max-width: 700px) { .controls { position: static; } main { padding-top: 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI Research &amp; Development Links</h1>
+    <p id="lede">A curated, dated index of papers, repositories, courses, books and tools for AI research, strongest in AI for science.</p>
+    <nav>
+      <a href="https://github.com/mat-yz-e/-">GitHub repository</a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="links.json">links.json</a>
+      <a href="https://github.com/mat-yz-e/-/blob/main/AGENTS.md">For agents</a>
+    </nav>
+  </header>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search titles, summaries and topics, e.g. world model, koopman, flow matching" autocomplete="off" aria-label="Search">
+    <div class="row">
+      <select id="section" aria-label="Section"><option value="">All sections</option></select>
+      <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+      <select id="type" aria-label="Type"><option value="">All types</option></select>
+      <select id="since" aria-label="Added">
+        <option value="">Added any time</option>
+        <option value="30">Last 30 days</option>
+        <option value="90">Last 90 days</option>
+        <option value="365">Last 12 months</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="new">Newest first</option>
+        <option value="match">Best match</option>
+      </select>
+      <label class="check"><input type="checkbox" id="dead"> show dead links</label>
+    </div>
+  </div>
+
+  <div id="status" role="status">Loading…</div>
+  <ol id="results"></ol>
+  <button id="more" hidden>Show more</button>
+
+  <footer>
+    Press <kbd>/</kbd> to search. The page reads <a href="links.json">links.json</a>, the same data agents use.
+    Titles and summaries come from the linked pages.
+  </footer>
+</main>
+
+<script>
+(() => {
+  const PAGE = 100;
+  const $ = (id) => document.getElementById(id);
+  const els = { q: $("q"), section: $("section"), topic: $("topic"), type: $("type"), since: $("since"),
+                sort: $("sort"), dead: $("dead"), status: $("status"), results: $("results"), more: $("more") };
+  let data = null, entries = [], shown = PAGE, current = [];
+
+  // Same normalization as scripts/query.py: lowercase, - _ / . as spaces, drop a plural "s".
+  const norm = (s) => (s || "").toLowerCase().replace(/[-_/.,:;()\[\]"']+/g, " ").split(/\s+/).filter(Boolean)
+    .map((w) => (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w)).join(" ");
+
+  const TYPE_NAMES = { paper: "Papers", repo: "Repositories", web: "Web pages", blog: "Blog posts", book: "Books",
+    course: "Courses", model: "Models", demo: "Demos", video: "Videos", profile: "Profiles", dataset: "Datasets" };
+
+  function option(sel, value, label) {
+    const o = document.createElement("option"); o.value = value; o.textContent = label; sel.appendChild(o);
+  }
+
+  function fillTopics() {
+    const keep = els.topic.value;
+    els.topic.length = 1;
+    const sections = els.section.value ? [els.section.value] : Object.keys(data.sections);
+    const counts = {};
+    for (const e of entries) for (const t of e.topics) counts[t] = (counts[t] || 0) + 1;
+    for (const s of sections) for (const t of data.sections[s] || []) if (counts[t]) option(els.topic, t, `${t} (${counts[t]})`);
+    els.topic.value = [...els.topic.options].some((o) => o.value === keep) ? keep : "";
+  }
+
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    els.q.value = p.get("q") || "";
+    for (const k of ["section", "type", "since", "sort"]) if (p.get(k)) els[k].value = p.get(k);
+    fillTopics();
+    if (p.get("topic")) els.topic.value = p.get("topic");
+    els.dead.checked = p.get("dead") === "1";
+  }
+
+  function writeHash() {
+    const p = new URLSearchParams();
+    if (els.q.value.trim()) p.set("q", els.q.value.trim());
+    for (const k of ["section", "topic", "type", "since"]) if (els[k].value) p.set(k, els[k].value);
+    if (els.sort.value !== "new") p.set("sort", els.sort.value);
+    if (els.dead.checked) p.set("dead", "1");
+    const h = p.toString();
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+
+  function search() {
+    const terms = els.q.value.split(/\s+/).map(norm).filter(Boolean);
+    const cutoff = els.since.value ? new Date(Date.now() - els.since.value * 864e5).toISOString().slice(0, 10) : "";
+    const out = [];
+    for (const e of entries) {
+      if (!els.dead.checked && e.status === "dead") continue;
+      if (els.section.value && e.section !== els.section.value) continue;
+      if (els.topic.value && !e.topics.includes(els.topic.value)) continue;
+      if (els.type.value && e.type !== els.type.value) continue;
+      if (cutoff && e.added < cutoff) continue;
+      let score = 0;
+      if (terms.length) {
+        let all = true;
+        for (const t of terms) {
+          const inTitle = e._title.includes(t), inRest = e._rest.includes(t);
+          if (!inTitle && !inRest) { all = false; break; }
+          score += (inTitle ? 3 : 0) + (inRest ? 1 : 0);
+        }
+        if (!all) continue;
+      }
+      out.push([score, e]);
+    }
+    if (els.sort.value === "match" && terms.length) out.sort((a, b) => b[0] - a[0] || (a[1].added < b[1].added ? 1 : -1));
+    else out.sort((a, b) => (a[1].added < b[1].added ? 1 : a[1].added > b[1].added ? -1 : 0));
+    current = out.map((x) => x[1]);
+    shown = PAGE;
+    render();
+    writeHash();
+  }
+
+  function render() {
+    els.results.textContent = "";
+    const frag = document.createDocumentFragment();
+    for (const e of current.slice(0, shown)) {
+      const li = document.createElement("li");
+      const t = document.createElement("div"); t.className = "t";
+      const a = document.createElement("a");
+      a.textContent = e.title;
+      if (/^https:\/\//.test(e.url)) { a.href = e.url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+      t.appendChild(a); li.appendChild(t);
+      const m = document.createElement("div"); m.className = "m";
+      const bits = [];
+      const ty = document.createElement("span"); const badge = document.createElement("span");
+      badge.className = "type"; badge.textContent = e.type; ty.appendChild(badge); bits.push(ty);
+      for (const text of [e.topics.join(", "), "added " + e.added, e.stars != null ? "★ " + e.stars.toLocaleString() : null]) {
+        if (!text) continue; const s = document.createElement("span"); s.textContent = text; bits.push(s);
+      }
+      if (e.status === "dead") { const s = document.createElement("span"); s.className = "dead"; s.textContent = "dead link"; bits.push(s); }
+      bits.forEach((b) => m.appendChild(b)); li.appendChild(m);
+      const text = e.why || e.summary || e.note;
+      if (text) { const s = document.createElement("div"); s.className = "s"; s.textContent = text; li.appendChild(s); }
+      frag.appendChild(li);
+    }
+    els.results.appendChild(frag);
+    const n = current.length;
+    els.status.textContent = n ? `${n.toLocaleString()} link${n === 1 ? "" : "s"}` + (n > shown ? `, showing ${shown}` : "")
+                               : "No links match. Try fewer words or clear a filter.";
+    els.more.hidden = n <= shown;
+  }
+
+  fetch("links.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+    data = d;
+    entries = d.entries.map((e) => Object.assign({}, e, {
+      _title: norm(e.title),
+      _rest: norm([e.why, e.summary, e.note, e.topics.join(" "), e.repo, e.url].filter(Boolean).join(" ")),
+    }));
+    const live = entries.filter((e) => e.status !== "dead");
+    const first = entries.reduce((m, e) => (e.added < m ? e.added : m), "9999");
+    $("lede").textContent = `A curated, dated index of ${live.length.toLocaleString()} links for AI research and development, ` +
+      `strongest in AI for science. Collected since ${first.slice(0, 7)}; updated ${d.updated}.`;
+    for (const s of Object.keys(d.sections)) option(els.section, s, s);
+    const types = {};
+    for (const e of live) types[e.type] = (types[e.type] || 0) + 1;
+    Object.entries(types).sort((a, b) => b[1] - a[1]).forEach(([t, n]) => option(els.type, t, `${TYPE_NAMES[t] || t} (${n})`));
+    readHash();
+    search();
+  }).catch(() => {
+    els.status.textContent = "Could not load links.json. Open this page from the website or a local web server, not as a file.";
+  });
+
+  let timer;
+  els.q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(search, 120); });
+  els.section.addEventListener("change", () => { fillTopics(); search(); });
+  for (const k of ["topic", "type", "since", "sort", "dead"]) els[k].addEventListener("change", search);
+  els.more.addEventListener("click", () => { shown += PAGE; render(); });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "/" && document.activeElement !== els.q) { ev.preventDefault(); els.q.focus(); }
+  });
+})();
+</script>
+</body>
+</html>
