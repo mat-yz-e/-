@@ -1,7 +1,7 @@
 name: add-link
 
 # Handles the "Add a link" issue form: adds the links to links.json, rebuilds the pages,
-# commits to main, publishes the site, then replies on the issue and closes it.
+# commits to main, then replies on the issue and closes it.
 # Runs for issues opened by the repository's owners, organization members and collaborators.
 # To retry an issue: Actions > add-link > Run workflow, and give the issue number.
 
@@ -17,7 +17,6 @@ on:
 permissions:
   contents: write
   issues: write
-  actions: write
 
 concurrency:
   group: add-link
@@ -77,13 +76,6 @@ jobs:
           git commit -m "Add links from #${{ steps.issue.outputs.number }}"
           git pull --rebase origin main
           git push origin HEAD:main
-          echo "pushed=1" >> "$GITHUB_ENV"
-
-      - name: Publish the site
-        if: env.pushed == '1'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run pages.yml --ref main
 
       - name: Reply on the issue
         if: always() && steps.issue.outputs.ok == 'true'
@@ -95,7 +87,7 @@ jobs:
           report="$RUNNER_TEMP/report.md"; reply="$RUNNER_TEMP/reply.md"
           [ -s "$report" ] || echo "Something went wrong before the links were read; see the workflow run." > "$report"
           if [ "$OK" = "true" ]; then
-            { cat "$report"; echo; echo "The library updates in a minute or two: https://mat-yz-e.github.io/-/library/"; } > "$reply"
+            { cat "$report"; echo; echo "They are in the library now: ${{ github.server_url }}/${{ github.repository }}#readme"; } > "$reply"
             gh issue comment "$NUMBER" --repo "${{ github.repository }}" --body-file "$reply"
             gh issue close "$NUMBER" --repo "${{ github.repository }}"
           else

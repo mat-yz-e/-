@@ -1,8 +1,7 @@
 # Causality
 
-> Foundations & Methods · 11 links, newest first · last added 2026-12-07 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Foundations & Methods · 10 links, newest first · last added 2026-03-16 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
-- [aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.](https://github.com/kyutai-labs/aura): repo · added 2026-12-07 · ★75 · AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.
 - [Statistical Inference via Generative Models: Flow Matching and Causal Inference](https://arxiv.org/abs/2603.09009): paper · added 2026-03-16 · Generative AI has achieved remarkable empirical success, but from the perspective of statistics it often remains opaque: its predictions may be accurate, yet the underlying mechanism is difficult to interpret, analyze, and trust.
 - [LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching](https://github.com/caicairay/LeapFactual): repo · added 2026-01-15 · ★2
 - [Probabilistic Modelling is Sufficient for Causal Inference](https://arxiv.org/abs/2512.23408): paper · added 2026-01-03 · Causal inference is a key research area in machine learning, yet confusion reigns over the tools needed to tackle it. There are prevalent claims in the machine learning literature that you need a bespoke causal framework or notation to answer causal questions.

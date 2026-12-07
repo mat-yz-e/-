@@ -19570,9 +19570,9 @@
    "title": "aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.",
    "url": "https://github.com/kyutai-labs/aura",
    "type": "repo",
-   "section": "Foundations & Methods",
+   "section": "Models",
    "topics": [
-    "Causality"
+    "Speech"
    ],
    "added": "2026-12-07",
    "why": null,

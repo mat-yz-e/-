@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI to value</title>
+<meta name="description" content="Work not for the impossible, but for real value.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#14213b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eef1f5" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="AI to value">
+<meta property="og:description" content="Work not for the impossible, but for real value.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213b'/%3E%3Cpath d='M7 11h18M7 16h18M7 21h18' stroke='%23ffb445' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/stix-two-text-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/stix-two-text-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/stix-two-text-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/stix-two-text-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Ink and amber: unformed noise on the left becomes ordered, warm lanes on the right. */
+:root {
+  --bg: #14213b;
+  --noise: #5f708e;
+  --value: #ffb445;
+  --text: #eef1f6;
+  --soft: #bcc6d6;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef1f5;
+    --noise: #8592a8;
+    --value: #b35e00;
+    --text: #14213b;
+    --soft: #3b4862;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "STIX Two Text", "STIX Two", Georgia, "Times New Roman", serif;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+/* A soft pool of background colour behind the words, so they read over the field. */
+.scrim {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 0% 100%, var(--bg) 0%, color-mix(in srgb, var(--bg) 70%, transparent) 45%, transparent 75%);
+}
+main {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  padding: clamp(1.5rem, 6vw, 5rem);
+  padding-bottom: clamp(2rem, 8vh, 5.5rem);
+  pointer-events: none;
+}
+h1 {
+  margin: 0;
+  font-weight: 400;
+  font-size: clamp(3.75rem, 12vw, 10.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+p {
+  margin: clamp(1rem, 2.4vh, 1.6rem) 0 0;
+  max-width: 34ch;
+  text-wrap: balance;
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.9vw, 1.55rem);
+  line-height: 1.4;
+  color: var(--soft);
+}
+/* Tall screens: the field flows downward, so the words sit at the top, over the noise. */
+@media (orientation: portrait) {
+  .scrim { background: radial-gradient(ellipse 95% 55% at 0% 0%, var(--bg) 0%, color-mix(in srgb, var(--bg) 70%, transparent) 50%, transparent 80%); }
+  main { top: 0; bottom: auto; padding-top: clamp(3rem, 9vh, 6rem); }
+}
+::selection { background: var(--value); color: var(--bg); }
+</style>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<div class="scrim" aria-hidden="true"></div>
+<main>
+  <h1>AI to value</h1>
+  <p>Work not for the impossible, but for real value.</p>
+</main>
+<script>
+(() => {
+  "use strict";
+  const canvas = document.querySelector("canvas");
+  const ctx = canvas.getContext("2d", { alpha: false });
+  if (!ctx) return;
+
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const lightScheme = matchMedia("(prefers-color-scheme: light)");
+
+  const SHADES = 8;   // colour steps from noise to value
+  const TAIL = 10;    // positions kept per particle; drawn as a fading tail
+  const pointer = { x: -1e5, y: -1e5 };
+
+  let W = 0, H = 0, U = 0, V = 0, N = 0, gap = 0, tall = false;
+  let px, py, life, age, phase, shade, head = 0, t = 0;
+  let bg = "#000", styles = [], running = false, frame = 0, last = 0;
+  let dprCap = 2, slowFrames = 0, timedFrames = 0, timeSpent = 0;
+
+  function rgb(hex) {
+    const n = parseInt(hex.trim().replace("#", ""), 16);
+    return [n >> 16, (n >> 8) & 255, n & 255];
+  }
+
+  function readColours() {
+    const css = getComputedStyle(document.documentElement);
+    bg = css.getPropertyValue("--bg").trim();
+    const a = rgb(css.getPropertyValue("--noise"));
+    const b = rgb(css.getPropertyValue("--value"));
+    const light = lightScheme.matches;
+    styles = [];
+    for (let s = 0; s < SHADES; s++) {
+      const k = s / (SHADES - 1);
+      const c = a.map((v, j) => Math.round(v + (b[j] - v) * k));
+      const strength = (light ? 0.55 : 0.5) + 0.45 * k;
+      for (let j = 0; j < TAIL - 1; j++) {
+        const fade = 1 - j / (TAIL - 1);
+        styles.push(`rgba(${c[0]},${c[1]},${c[2]},${(strength * fade).toFixed(3)})`);
+      }
+    }
+  }
+
+  // Particles live in flow coordinates: u runs along the flow (left to right on wide screens,
+  // top to bottom on tall ones), v across it. New ones appear in the noise where the flow
+  // starts (or anywhere at all on the first frame).
+  function spawn(i, anywhere) {
+    const x = anywhere ? Math.random() * U : Math.random() * U * 0.3 - 8;
+    const y = Math.random() * V;
+    for (let j = 0; j < TAIL; j++) { px[i * TAIL + j] = x; py[i * TAIL + j] = y; }
+    age[i] = 0;
+    life[i] = 90 + Math.random() * 200;
+    phase[i] = (Math.random() - 0.5) * 1.8;
+  }
+
+  function sizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, dprCap);
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function resize() {
+    W = window.innerWidth;
+    H = window.innerHeight;
+    sizeCanvas();
+    tall = H > W;
+    U = tall ? H : W;
+    V = tall ? W : H;
+    N = Math.round(Math.min(3200, Math.max(1100, (W * H) / 450)));
+    const lanes = Math.max(5, Math.round(V / 78));
+    gap = V / lanes;
+    px = new Float32Array(N * TAIL);
+    py = new Float32Array(N * TAIL);
+    life = new Float32Array(N);
+    age = new Float32Array(N);
+    phase = new Float32Array(N);
+    shade = new Uint8Array(N);
+    head = 0;
+    for (let i = 0; i < N; i++) spawn(i, true);
+  }
+
+  // Move every particle one step. Where the flow starts they follow a drifting noise field;
+  // further along they are pulled into straight, evenly spaced lanes. The pointer stirs
+  // nearby particles back into noise, and the field puts them back in order.
+  function step(dt) {
+    t += 0.006 * dt;
+    const prev = head;
+    head = (head + 1) % TAIL;
+    const a0 = U * 0.28, a1 = U * 0.74;
+    const R = Math.max(110, Math.min(U, V) * 0.17), R2 = R * R;
+    const pu = tall ? pointer.y : pointer.x, pv = tall ? pointer.x : pointer.y;
+    for (let i = 0; i < N; i++) {
+      const o = i * TAIL;
+      const x = px[o + prev], y = py[o + prev];
+      let k = (x - a0) / (a1 - a0);
+      k = k < 0 ? 0 : k > 1 ? 1 : k * k * (3 - 2 * k);
+      const dx = x - pu, dy = y - pv, d2 = dx * dx + dy * dy;
+      let stir = 0;
+      if (d2 < R2) { stir = 1 - d2 / R2; k *= 1 - stir; }
+      const ang = Math.sin(x * 0.0105 + t * 0.6) * Math.cos(y * 0.0125 - t * 0.45) * 2.6
+                + Math.sin((x + y) * 0.0068 + t * 0.3) * 1.2 + phase[i];
+      const jitter = 0.7 * (1 - k);
+      const nvx = Math.cos(ang) * 1.35 + 0.6 + (Math.random() - 0.5) * jitter;
+      const nvy = Math.sin(ang) * 1.35 + (Math.random() - 0.5) * jitter;
+      const lane = (Math.floor(y / gap) + 0.5) * gap;
+      const ovx = 2.3, ovy = (lane - y) * 0.07;
+      let vx = nvx + (ovx - nvx) * k, vy = nvy + (ovy - nvy) * k;
+      if (stir > 0) {
+        vx += (Math.random() - 0.5) * 7 * stir;
+        vy += (Math.random() - 0.5) * 7 * stir;
+      }
+      const nx = x + vx * dt, ny = y + vy * dt;
+      px[o + head] = nx;
+      py[o + head] = ny;
+      shade[i] = Math.min(SHADES - 1, Math.floor(k * SHADES));
+      age[i] += dt;
+      if (nx > U + 30 || nx < -40 || ny < -30 || ny > V + 30 || (k < 0.04 && age[i] > life[i])) {
+        spawn(i, false);
+      }
+    }
+  }
+
+  function draw() {
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    const paths = new Array(SHADES * (TAIL - 1));
+    for (let p = 0; p < paths.length; p++) paths[p] = new Path2D();
+    for (let i = 0; i < N; i++) {
+      const o = i * TAIL, base = shade[i] * (TAIL - 1);
+      for (let j = 0; j < TAIL - 1; j++) {
+        const a = (head - j + TAIL) % TAIL, b = (head - j - 1 + TAIL) % TAIL;
+        const path = paths[base + j];
+        if (tall) {
+          path.moveTo(py[o + a], px[o + a]);
+          path.lineTo(py[o + b], px[o + b]);
+        } else {
+          path.moveTo(px[o + a], py[o + a]);
+          path.lineTo(px[o + b], py[o + b]);
+        }
+      }
+    }
+    for (let p = 0; p < paths.length; p++) {
+      ctx.lineWidth = 1 + 0.45 * Math.floor(p / (TAIL - 1)) / (SHADES - 1);
+      ctx.strokeStyle = styles[p];
+      ctx.stroke(paths[p]);
+    }
+  }
+
+  // If the device can't keep up, draw at lower resolution, then with fewer particles.
+  function adapt(ms) {
+    timeSpent += ms;
+    if (++timedFrames < 90) return;
+    const slow = timeSpent / timedFrames > 24;
+    timedFrames = 0;
+    timeSpent = 0;
+    if (!slow || slowFrames >= 2) return;
+    slowFrames++;
+    if (dprCap > 1 && (window.devicePixelRatio || 1) > 1) { dprCap = 1; sizeCanvas(); }
+    else N = Math.max(500, Math.round(N * 0.6));
+  }
+
+  function tick(now) {
+    if (!running) return;
+    if (last) adapt(now - last);
+    const dt = last ? Math.min(2.5, Math.max(0.25, (now - last) / (1000 / 60))) : 1;
+    last = now;
+    step(dt);
+    draw();
+    frame = requestAnimationFrame(tick);
+  }
+
+  // For people who turn off motion: let the field settle, then draw it once.
+  function still() {
+    for (let s = 0; s < 900; s++) step(1);
+    draw();
+  }
+
+  function start() {
+    stop();
+    if (reduceMotion.matches) { still(); return; }
+    running = true;
+    last = 0;
+    frame = requestAnimationFrame(tick);
+  }
+
+  function stop() {
+    running = false;
+    cancelAnimationFrame(frame);
+  }
+
+  let pending = 0;
+  window.addEventListener("resize", () => {
+    cancelAnimationFrame(pending);
+    pending = requestAnimationFrame(() => { resize(); if (reduceMotion.matches) still(); });
+  });
+
+  window.addEventListener("pointermove", (e) => { pointer.x = e.clientX; pointer.y = e.clientY; }, { passive: true });
+  const away = () => { pointer.x = -1e5; pointer.y = -1e5; };
+  document.addEventListener("pointerleave", away);
+  window.addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse") away(); });
+  window.addEventListener("blur", away);
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stop(); else start();
+  });
+  reduceMotion.addEventListener("change", start);
+  lightScheme.addEventListener("change", () => { readColours(); if (!running) draw(); });
+
+  readColours();
+  resize();
+  start();
+})();
+</script>
+</body>
+</html>

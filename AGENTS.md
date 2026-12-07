@@ -10,9 +10,7 @@ A curated, dated index of AI research and development links (papers, repositorie
 |---|---|---|
 | `links.json` | All links as data (schema below) | yes |
 | `topics/*.md`, `README.md`, `llms.txt`, `llms-full.txt`, `.github/ISSUE_TEMPLATE/add-link.yml` | Rendered pages for people and agents, and the "Add a link" issue form | no, run `scripts/build.py` |
-| `lab.json` | The lab website's content: name, mission, research themes (each a library area via `"section"`, or a list of `"topics"`), people, publications, news; `"draft": true` shows a sample-content banner | yes |
-| `site/` | Website templates and assets: `site.css`, `hero.js` (the home page's live map of the library), `library.js` (search), `library.html`, fonts | yes |
-| `scripts/build_site.py` | Builds the website into `_site/` from `lab.json`, `links.json` and `site/` | |
+| `site/` | The website: one abstract page, "AI to value" (`index.html` with its styles and animation inline, `404.html`, fonts). It does not use the links; the `pages` workflow publishes the folder as it is | yes |
 | `scripts/add.py` | Add links: fills in id, type, section, date, title and summary, then validates and rebuilds | |
 | `scripts/query.py` | Search the index | |
 | `scripts/validate.py` | Schema and duplicate checks | |
@@ -23,7 +21,7 @@ A curated, dated index of AI research and development links (papers, repositorie
 | `MIGRATION_NOTES.md` | Items from the wiki import that the maintainer still has to review | |
 | `SETUP.md` | One-time repository setup for the maintainer | |
 | `.github/workflows/links.yml` | Checks pull requests, rebuilds pages on push, weekly enrichment and link check | |
-| `.github/workflows/pages.yml` | Publishes the site to GitHub Pages on every push to `main` | |
+| `.github/workflows/pages.yml` | Publishes `site/` to GitHub Pages when it changes on `main` | |
 | `.github/workflows/add-link.yml` | Turns "Add a link" issues from owners, members and collaborators into commits on `main`; can be re-run for an issue number | |
 
 ## Commands
@@ -33,14 +31,13 @@ python scripts/add.py <url> [<url> ...] --topic "World Models" [--why "maintaine
 python scripts/add.py --list-topics
 python scripts/validate.py                       # must print "0 errors"
 python scripts/build.py                          # regenerate pages after any change to links.json
-python scripts/build_site.py                     # build the website into _site/ (open _site/index.html through a local server)
 python scripts/query.py "world model" robot      # each argument is one term; all must match
 python scripts/query.py diffusion memorization --any --pack --limit 30   # starter pack by slot
 python scripts/query.py --topic "World Models" --since 2026-09           # what's new in a topic
 python scripts/query.py koopman --json           # machine-readable results
 ```
 
-Python 3.10+, standard library only. Search ignores case, hyphens and a plural "s", so `flow-matching` finds "Flow Matching". The same search runs in the browser at https://mat-yz-e.github.io/-/library/ (part of the lab website at https://mat-yz-e.github.io/-/).
+Python 3.10+, standard library only. Search ignores case, hyphens and a plural "s", so `flow-matching` finds "Flow Matching".
 
 ## Entry schema
 

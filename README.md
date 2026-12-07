@@ -2,17 +2,15 @@
 
 A curated, dated index of 1197 links for AI research and development (488 repositories, 327 papers, 195 web pages, 81 blog posts, 27 books), across all areas of AI. Collected since 2025-10; last updated 2026-12-07.
 
-**Search it in the browser:** [https://mat-yz-e.github.io/-/library/](https://mat-yz-e.github.io/-/library/), part of the [lab website](https://mat-yz-e.github.io/-/).
-
 **Using it with an AI agent:** point the agent at this repo. [`llms.txt`](llms.txt) is the map, [`links.json`](links.json) holds every link as data, [`AGENTS.md`](AGENTS.md) explains the rules, and `scripts/query.py` searches it (for example `python scripts/query.py "world model" robot --any --pack`).
 
 ## Foundations & Methods
 
-[Causality](topics/causality.md) (11) · [CS & Theory](topics/cs-and-theory.md) (11) · [Deep Learning](topics/deep-learning.md) (26) · [Generalization](topics/generalization.md) (20) · [Geometric & Graph Learning](topics/geometric-and-graph-learning.md) (20) · [Machine Learning](topics/machine-learning.md) (10) · [Math & Theorem Proving](topics/math-and-theorem-proving.md) (19) · [Optimization](topics/optimization.md) (10) · [Reinforcement Learning](topics/reinforcement-learning.md) (31)
+[Causality](topics/causality.md) (10) · [CS & Theory](topics/cs-and-theory.md) (11) · [Deep Learning](topics/deep-learning.md) (26) · [Generalization](topics/generalization.md) (20) · [Geometric & Graph Learning](topics/geometric-and-graph-learning.md) (20) · [Machine Learning](topics/machine-learning.md) (10) · [Math & Theorem Proving](topics/math-and-theorem-proving.md) (19) · [Optimization](topics/optimization.md) (10) · [Reinforcement Learning](topics/reinforcement-learning.md) (31)
 
 ## Models
 
-[3D](topics/3d.md) (34) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (35) · [LLMs](topics/llms.md) (40) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (17) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (29) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
+[3D](topics/3d.md) (34) · [Computer Vision](topics/computer-vision.md) (28) · [Embeddings](topics/embeddings.md) (8) · [GenAI (Image & Video)](topics/genai-image-and-video.md) (20) · [Generative Models](topics/generative-models.md) (35) · [LLMs](topics/llms.md) (40) · [Multimodal](topics/multimodal.md) (8) · [Reasoning](topics/reasoning.md) (22) · [Speech](topics/speech.md) (18) · [Tabular](topics/tabular.md) (6) · [Time Series](topics/time-series.md) (16) · [Transformer Architectures](topics/transformer-architectures.md) (29) · [Translation](topics/translation.md) (7) · [Vision-Language Models](topics/vision-language-models.md) (9) · [World Models](topics/world-models.md) (25)
 
 ## Training & Inference
 
@@ -62,6 +60,6 @@ A curated, dated index of 1197 links for AI research and development (488 reposi
 
 ## Adding a link
 
-- **On GitHub (any browser or phone):** [New issue → Add a link](https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste one or more URLs, pick a topic, submit. A bot adds them, publishes the site and closes the issue; you can retitle the issue freely.
+- **On GitHub (any browser or phone):** [New issue → Add a link](https://github.com/mat-yz-e/-/issues/new?template=add-link.yml). Paste one or more URLs, pick a topic, submit. A bot adds them and closes the issue; you can retitle the issue freely.
 - **From a clone:** `python scripts/add.py <url> --topic "<Topic>" [--why "your note"]`. It fills in the rest, checks the index and rebuilds the pages; then commit and push.
 - **With an agent:** ask it to add the link; [AGENTS.md](AGENTS.md) tells it how.

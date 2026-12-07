@@ -1,14 +1,14 @@
 name: pages
 
-# Builds the lab website (scripts/build_site.py: lab.json + links.json + site/) and publishes it,
-# with links.json, llms.txt and the topic pages, to https://mat-yz-e.github.io/-/ .
-# Needs Settings > Pages > Source: "GitHub Actions".
+# Publishes the website, the single page in site/, to https://mat-yz-e.github.io/-/ as it is
+# (no build step). Needs Settings > Pages > Source: "GitHub Actions".
 
 on:
   push:
     branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
   pull_request:
-    paths: ["lab.json", "links.json", "site/**", "scripts/**", ".github/workflows/pages.yml"]
+    paths: ["site/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -28,13 +28,11 @@ jobs:
       - name: Read the Pages settings
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6
-      - name: Rebuild the library pages from links.json
-        run: python3 scripts/validate.py && python3 scripts/build.py
-      - name: Build the website from lab.json, links.json and site/
-        run: python3 scripts/build_site.py _site
+      - name: The page and its fonts are there
+        run: test -s site/index.html && test -s site/404.html && ls site/fonts/*.woff2
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: _site
+          path: site
 
   deploy:
     if: github.event_name != 'pull_request'
