@@ -2,6 +2,8 @@
 
 > Models · 17 links, newest first · last added 2026-06-14 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
+- aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.: repo · added 2026-12-07 · ★75 · AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.
+
 - [Supertonic is a lightning-fast, on-device multilingual text-to-speech system](https://github.com/supertone-oss-archive/supertonic): repo · added 2026-06-14 · ★13758 · Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
 - [WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling](https://github.com/cwx-worst-one/WavTTS): repo · added 2026-06-08 · ★216 · WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling
 - [WavFlow: Audio Generation in Waveform Space](https://github.com/facebookresearch/wavflow): repo · added 2026-05-27 · ★163 · MultiModal Audio Generation in Raw Waveform Space.
