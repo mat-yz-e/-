@@ -478,10 +478,13 @@
    ],
    "added": "2025-12-29",
    "why": null,
-   "summary": null,
+   "summary": "From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
    "status": "ok",
    "repo": "Tencent-Hunyuan/Hunyuan3D-2.1",
-   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title.",
+   "stars": 4666,
+   "archived": false,
+   "last_push": "2025-10-17"
   },
   {
    "id": "url:2fd9582b1e",
@@ -5131,7 +5134,7 @@
   {
    "id": "gh:onkernel/kernel-oagi",
    "title": "kernel-oagi: OpenAGI's Lux computer-use models on Kernel serverless browsers",
-   "url": "https://github.com/onkernel/kernel-oagi",
+   "url": "https://github.com/kernel/kernel-oagi",
    "type": "repo",
    "section": "Agents & Tools",
    "topics": [
@@ -5139,10 +5142,16 @@
    ],
    "added": "2025-12-03",
    "why": null,
-   "summary": null,
+   "summary": "Kernel + OpenAGI template for building computer use agents",
    "status": "ok",
-   "repo": "onkernel/kernel-oagi",
-   "note": "Split from the entry above it in the old wiki, where the two links shared one title."
+   "repo": "kernel/kernel-oagi",
+   "note": "Split from the entry above it in the old wiki, where the two links shared one title.",
+   "alt_urls": [
+    "https://github.com/onkernel/kernel-oagi"
+   ],
+   "stars": 10,
+   "archived": false,
+   "last_push": "2026-11-02"
   },
   {
    "id": "gh:microsoft/fara",
@@ -6978,13 +6987,14 @@
    ],
    "added": "2026-05-29",
    "why": null,
-   "summary": null,
+   "summary": "Reinforcement learning (RL) has shown promising results in active flow control (AFC), yet progress in the field remains difficult to assess as existing studies rely on heterogeneous observation and actuation schemes, numerical setups, and evaluation protocols.",
    "status": "ok",
    "alt_urls": [
     "https://safe-autonomous-systems.github.io/fluidgym/"
    ],
    "arxiv": "2601.15015",
-   "note": "The FluidGym project page moved with the repository; linking the paper (ICML 2026)."
+   "note": "The FluidGym project page moved with the repository; linking the paper (ICML 2026).",
+   "published": "2026-01-21"
   },
   {
    "id": "url:d5109839e1",
@@ -16630,13 +16640,14 @@
    ],
    "added": "2026-03-29",
    "why": null,
-   "summary": null,
+   "summary": "Scheming, the covert pursuit of misaligned goals by AI systems, represents a potentially catastrophic risk, yet scheming research suffers from significant limitations.",
    "status": "ok",
    "alt_urls": [
     "https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/"
    ],
    "arxiv": "2604.09104",
-   "note": "The CLTR report page returns 404 (2026-12-06); linking the paper version. The report found a 4.9-fold rise in monthly incidents."
+   "note": "The CLTR report page returns 404 (2026-12-06); linking the paper version. The report found a 4.9-fold rise in monthly incidents.",
+   "published": "2026-04-10"
   },
   {
    "id": "arxiv:2512.01353",
@@ -16649,13 +16660,14 @@
    ],
    "added": "2026-03-01",
    "why": null,
-   "summary": null,
+   "summary": "Large language models (LLMs) remain vulnerable to jailbreak attacks that bypass safety guardrails to elicit harmful outputs.",
    "status": "ok",
    "alt_urls": [
     "https://cka-agent.github.io/"
    ],
    "arxiv": "2512.01353",
-   "note": "Project site cka-agent.github.io went offline (404, 2026-12-06); linking the paper. Code: github.com/Graph-COM/CKA-Agent."
+   "note": "Project site cka-agent.github.io went offline (404, 2026-12-06); linking the paper. Code: github.com/Graph-COM/CKA-Agent.",
+   "published": "2025-12-01"
   },
   {
    "id": "gh:cisco-ai-defense/mcp-scanner",

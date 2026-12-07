@@ -207,7 +207,7 @@
 - [Utonia: Toward One Encoder for All Point Clouds](https://github.com/Pointcept/Utonia): repo · added 2026-03-09 · ★799 · [ICML'26] Official repository of Utonia: Toward One Encoder for All Point Clouds
 - [tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction](https://cwchenwang.github.io/tttLRM/): web · added 2026-02-26
 - [PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image](https://physx-anything.github.io): web · added 2026-02-21
-- [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1): repo · added 2025-12-29 · Split from the entry above it in the old wiki, where the two links shared one title.
+- [Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1): repo · added 2025-12-29 · ★4666 · From Images to High-Fidelity 3D Assets with Production-Ready PBR Material
 - [TRELLIS.2: Native and Compact Structured Latents for 3D](https://microsoft.github.io/TRELLIS.2/): web · added 2025-12-20
 - [MapAnything: Universal Feed-Forward Metric 3D Reconstruction](https://github.com/facebookresearch/map-anything): repo · added 2025-12-20 · ★3993 · MapAnything: Universal Feed-Forward Metric 3D Reconstruction
 - [Sharp Monocular View Synthesis in Less Than a Second](https://github.com/apple-aiml-research/ml-sharp): repo · added 2025-12-20 · ★9439 · Sharp Monocular View Synthesis in Less Than a Second
@@ -745,7 +745,7 @@
 - [OpenClaw on Jetson](https://www.jetson-ai-lab.com/tutorials/openclaw/): web · added 2026-03-11
 - [Building pi-assistant: A Tool-Calling Voice Assistant for Raspberry Pi](https://alexfi.dev/blog/raspberry-pi-assistant): blog · added 2026-01-01
 - [Open-source library for AI agents to control native Android apps](https://github.com/ethanjlimgit/android-action-kernel): repo · added 2025-12-12 · ★1705
-- [kernel-oagi: OpenAGI's Lux computer-use models on Kernel serverless browsers](https://github.com/onkernel/kernel-oagi): repo · added 2025-12-03 · Split from the entry above it in the old wiki, where the two links shared one title.
+- [kernel-oagi: OpenAGI's Lux computer-use models on Kernel serverless browsers](https://github.com/kernel/kernel-oagi): repo · added 2025-12-03 · ★10 · Kernel + OpenAGI template for building computer use agents
 - [OSGym: Scalable Distributed Data Engine for Generalizable Computer Agents](https://arxiv.org/abs/2511.11672): paper · added 2025-12-03 · Training computer use agents requires full-featured OS sandboxes with GUI environments, which consume substantial hardware resources as the number of sandboxes scales.
 - [Fara-7B: An Efficient Agentic Model for Computer Use](https://github.com/microsoft/fara): repo · added 2025-11-28 · ★6259 · Fara1.5 – A family of frontier computer use agent models
 
@@ -896,8 +896,8 @@
 - [Can Language Models Solve Long-Horizon Software Security Tasks?](https://arxiv.org/pdf/2605.26548): paper · added 2026-06-16 · Finding a real vulnerability in complicated systems is a challenging, long-horizon task that demands reasoning across an entire codebase to produce a working proof-of-concept (PoC). However, such critical security problems remain understudied.
 - [Fully autonomous AI Agents system capable of performing complex penetration testing tasks](https://github.com/vxcontrol/pentagi): repo · added 2026-04-15 · ★35765 · Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 - [Agents of Chaos](https://agentsofchaos.baulab.info/): web · added 2026-03-29
-- [Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence (CLTR)](https://arxiv.org/abs/2604.09104): paper · added 2026-03-29 · The CLTR report page returns 404 (2026-12-06); linking the paper version. The report found a 4.9-fold rise in monthly incidents.
-- [The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search](https://arxiv.org/abs/2512.01353): paper · added 2026-03-01 · Project site cka-agent.github.io went offline (404, 2026-12-06); linking the paper. Code: github.com/Graph-COM/CKA-Agent.
+- [Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence (CLTR)](https://arxiv.org/abs/2604.09104): paper · added 2026-03-29 · Scheming, the covert pursuit of misaligned goals by AI systems, represents a potentially catastrophic risk, yet scheming research suffers from significant limitations.
+- [The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search](https://arxiv.org/abs/2512.01353): paper · added 2026-03-01 · Large language models (LLMs) remain vulnerable to jailbreak attacks that bypass safety guardrails to elicit harmful outputs.
 - [Scan MCP servers for potential threats & security findings](https://github.com/cisco-ai-defense/mcp-scanner): repo · added 2026-02-22 · ★1137 · Scan MCP servers for potential threats & security findings.
 - [RedAmon - An AI-powered agentic red team framework](https://github.com/samugit83/redamon): repo · added 2026-02-10 · ★3641 · Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds.
 - [Llama-3.1-FoundationAI-SecurityLLM-8B-Reasoning](https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning): model · added 2026-02-06
@@ -1076,7 +1076,7 @@
 - [Scaling Nonlinear Optimization: Many Problems One GPU](https://arxiv.org/abs/2606.26341): paper · added 2026-07-22 · Modern GPUs and software frameworks have made sampling-based methods, such as reinforcement learning and model predictive path integral control, increasingly popular in robotics. However, the logic these methods can execute per sample is limited to what has been implemented on the GPU.
 - [NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations](https://dsip-fbk.github.io/neuralgcm-torch/intro.html#): web · added 2026-06-21
 - [An Agentic System for Scalable Articulated 3D Asset Generation](https://github.com/mattzh72/articraft): repo · added 2026-06-12 · ★1548 · Reference code for the articraft paper.
-- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://arxiv.org/abs/2601.15015): paper · added 2026-05-29 · The FluidGym project page moved with the repository; linking the paper (ICML 2026).
+- [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://arxiv.org/abs/2601.15015): paper · added 2026-05-29 · Reinforcement learning (RL) has shown promising results in active flow control (AFC), yet progress in the field remains difficult to assess as existing studies rely on heterogeneous observation and actuation schemes, numerical setups, and evaluation protocols.
 - [eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures](https://e-flesh.com/): web · added 2026-04-29
 - [InCoder-32B: Industrial Code Foundation Model](https://github.com/CSJianYang/Industrial-Coder): repo · added 2026-04-15 · ★1096
 - [AI for Industry Challenge Toolkit](https://github.com/intrinsic-dev/aic): repo · added 2026-04-03 · ★493 · Toolkit for the AI for Industry Challenge
