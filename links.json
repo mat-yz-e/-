@@ -19582,6 +19582,22 @@
    "stars": 75,
    "archived": false,
    "last_push": "2026-11-23"
+  },
+  {
+   "id": "arxiv:2608.01692",
+   "title": "Beckmann Transport Models: From Autonomous Flows to One-Step Maps",
+   "url": "https://arxiv.org/abs/2608.01692",
+   "type": "paper",
+   "section": "Models",
+   "topics": [
+    "Generative Models"
+   ],
+   "added": "2026-12-07",
+   "why": null,
+   "summary": "We propose an instantiation of flow matching that relies on a time-independent velocity field---an autonomous flow---to exactly map between two distributions when the target is supported on a sufficiently lower-dimensional data manifold.",
+   "status": "ok",
+   "arxiv": "2608.01692",
+   "published": "2026-08-03"
   }
  ]
 }

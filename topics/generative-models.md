@@ -1,7 +1,8 @@
 # Generative Models
 
-> Models · 34 links, newest first · last added 2026-11-03 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
+> Models · 35 links, newest first · last added 2026-12-07 · [all topics](../README.md) · generated from [links.json](../links.json), do not edit by hand
 
+- [Beckmann Transport Models: From Autonomous Flows to One-Step Maps](https://arxiv.org/abs/2608.01692): paper · added 2026-12-07 · We propose an instantiation of flow matching that relies on a time-independent velocity field---an autonomous flow---to exactly map between two distributions when the target is supported on a sufficiently lower-dimensional data manifold.
 - [Simplifying and Improving On-Policy Distillation for Few-Step Diffusion](https://zjwfufu.github.io/SMD-Page/): web · added 2026-11-03
 - [Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps](https://tonyauyeung.github.io/scallop/): web · added 2026-10-23
 - [Explorative Modeling](https://explorative-modeling.github.io/): web · added 2026-08-03
