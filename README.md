@@ -1,6 +1,6 @@
 # AI Research & Development Links
 
-A curated, dated index of 1195 links for AI research and development (487 repositories, 326 papers, 195 web pages, 81 blog posts, 27 books), across all areas of AI. Collected since 2025-10; last updated 2026-12-06.
+A curated, dated index of 1196 links for AI research and development (488 repositories, 326 papers, 195 web pages, 81 blog posts, 27 books), across all areas of AI. Collected since 2025-10; last updated 2026-12-07.
 
 **Search it in the browser:** [https://mat-yz-e.github.io/-/library/](https://mat-yz-e.github.io/-/library/), part of the [lab website](https://mat-yz-e.github.io/-/).
 
@@ -8,7 +8,7 @@ A curated, dated index of 1195 links for AI research and development (487 reposi
 
 ## Foundations & Methods
 
-[Causality](topics/causality.md) (10) · [CS & Theory](topics/cs-and-theory.md) (11) · [Deep Learning](topics/deep-learning.md) (26) · [Generalization](topics/generalization.md) (20) · [Geometric & Graph Learning](topics/geometric-and-graph-learning.md) (20) · [Machine Learning](topics/machine-learning.md) (10) · [Math & Theorem Proving](topics/math-and-theorem-proving.md) (19) · [Optimization](topics/optimization.md) (10) · [Reinforcement Learning](topics/reinforcement-learning.md) (31)
+[Causality](topics/causality.md) (11) · [CS & Theory](topics/cs-and-theory.md) (11) · [Deep Learning](topics/deep-learning.md) (26) · [Generalization](topics/generalization.md) (20) · [Geometric & Graph Learning](topics/geometric-and-graph-learning.md) (20) · [Machine Learning](topics/machine-learning.md) (10) · [Math & Theorem Proving](topics/math-and-theorem-proving.md) (19) · [Optimization](topics/optimization.md) (10) · [Reinforcement Learning](topics/reinforcement-learning.md) (31)
 
 ## Models
 
@@ -44,6 +44,7 @@ A curated, dated index of 1195 links for AI research and development (487 reposi
 
 ## Recently added
 
+- [aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.](https://github.com/kyutai-labs/aura): repo · added 2026-12-07 · ★75 · AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.
 - [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo): model · added 2026-12-06
 - [AI tackles 50-year-old challenge in soil science – a new approach to discovering complex Earth processes](https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/ai-tackles-50-year-old-challenge-in-soil-science--a-new-approach-to-discovering-complex-earth-processes/): web · added 2026-12-06
 - [ncm: NCM: Next Concept Modeling](https://github.com/HazyResearch/ncm): repo · added 2026-12-06 · ★2134 · NCM: Next Concept Modeling
@@ -58,7 +59,6 @@ A curated, dated index of 1195 links for AI research and development (487 reposi
 - [Learning to evolve by matching velocities](https://arxiv.org/pdf/2611.00448): paper · added 2026-11-30 · Learning the continuous-time evolution of nonlinear dynamical systems relies on trajectory-based objectives, which require simulating the learned dynamics during training and backpropagating through the numerical scheme, at a cost that grows with the rollout horizon.
 - [The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers](https://github.com/Interactive-Active-AI/NextTransformer): repo · added 2026-11-26 · ★516 · :sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research.
 - [eBPF-based security platform](https://github.com/shirudo-dev/shirudo): repo · added 2026-11-24 · ★2723 · eBPF-based security platform
-- [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/): web · added 2026-11-23
 
 ## Adding a link
 

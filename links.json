@@ -2,7 +2,7 @@
  "schema_version": 1,
  "title": "AI Research & Development Links",
  "source": "https://github.com/mat-yz-e/-/wiki",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sections": {
   "Foundations & Methods": [
    "Causality",
@@ -19564,6 +19564,24 @@
    "stars": 2134,
    "archived": false,
    "last_push": "2026-12-06"
+  },
+  {
+   "id": "gh:kyutai-labs/aura",
+   "title": "aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.",
+   "url": "https://github.com/kyutai-labs/aura",
+   "type": "repo",
+   "section": "Foundations & Methods",
+   "topics": [
+    "Causality"
+   ],
+   "added": "2026-12-07",
+   "why": null,
+   "summary": "AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.",
+   "status": "ok",
+   "repo": "kyutai-labs/aura",
+   "stars": 75,
+   "archived": false,
+   "last_push": "2026-11-23"
   }
  ]
 }
