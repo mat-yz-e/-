@@ -8,7 +8,7 @@ description: Use the curated AI research link index in mat-yz-e/- (about 1,200 d
 ## Where the data is
 
 - **Inside a checkout of the repo:** `links.json` at the root. Search it with `python scripts/query.py`.
-- **Anywhere else:** `https://raw.githubusercontent.com/mat-yz-e/-/main/links.json` (pass it to `query.py --file`, or download and filter it yourself). The map is `llms.txt` at the same place, and each topic has a short page under `topics/`, newest first. The same files are served at `https://mat-yz-e.github.io/-/` (for example `.../links.json` and `.../llms.txt`), with a search page for people at `.../library/`.
+- **Anywhere else:** `https://raw.githubusercontent.com/mat-yz-e/-/main/links.json` (pass it to `query.py --file`, or download and filter it yourself). The map is `llms.txt` at the same place, and each topic has a short page under `topics/`, newest first.
 
 Fields: `id, title, url, type, section, topics, added, why, summary, status` (full schema in `AGENTS.md`). `why` is the maintainer's own judgment, so weigh entries that have one more heavily.
 
